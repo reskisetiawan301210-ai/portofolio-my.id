@@ -342,6 +342,11 @@ function ProjectDetailPage() {
                       <p>
                         Selain itu, mengoptimalkan ukuran bundle JavaScript agar aplikasi dapat dimuat dalam waktu di bawah 2 detik pada jaringan seluler 4G mengajarkan saya pentingnya code-splitting dan penghapusan pustaka dependensi yang tidak esensial.
                       </p>
+                      <div className="detail-callout callout-blue" style={{ marginTop: '1rem' }}>
+                        <p>
+                          <strong>Dokumentasi Rekayasa Terkait:</strong> Pelajari rincian teknis service worker, caching shell PWA, dan penanganan keterbatasan perangkat pada artikel <Link to="/blog/membangun-lifehub-ai-personal-workspace-pwa" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>Studi Kasus Teknis LifeHub AI</Link>, serta metodologi pengembangan mandiri di <Link to="/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>Cara Merancang LifeHub AI sebagai Solo Developer</Link>.
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </Reveal>
@@ -432,6 +437,11 @@ function ProjectDetailPage() {
                           <strong>Komitmen Kualitas:</strong> Setiap fitur diuji secara bertahap untuk memastikan platform ini bukan sekadar konsep tampilan visual, melainkan ruang kerja multi-agent yang benar-benar siap pakai.
                         </p>
                       </div>
+                      <div className="detail-callout callout-purple" style={{ marginTop: '1rem' }}>
+                        <p>
+                          <strong>Riset Arsitektur Terkait:</strong> Baca telaah mendalam mengenai perbandingan sequential pipeline versus shared workspace serta alur koordinasi agen otonom di artikel <Link to="/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent</Link>.
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </Reveal>
@@ -490,7 +500,7 @@ function ProjectDetailPage() {
                       </ul>
                       <div className="detail-callout callout-orange">
                         <p>
-                          <strong>Jembatan ke Software Engineering:</strong> Fondasi logika mikrokontroler ini menjadi modal berharga ketika saya beralih mendalami arsitektur web modern, rekayasa perangkat lunak, dan keamanan siber di sekolah kejuruan.
+                          <strong>Jembatan ke Software Engineering:</strong> Fondasi logika mikrokontroler ini menjadi modal berharga ketika saya beralih mendalami arsitektur web modern, rekayasa perangkat lunak, dan keamanan siber di sekolah kejuruan. Simak narasinya di artikel <Link to="/blog/dari-arduino-ke-software-engineering-iot-cybersecurity" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>Dari Arduino &amp; ESP ke Software Engineering</Link>.
                         </p>
                       </div>
                     </div>

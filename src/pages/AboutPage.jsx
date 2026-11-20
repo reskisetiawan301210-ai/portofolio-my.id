@@ -290,6 +290,21 @@ function AboutPage() {
                 </Link>
               </div>
             </Reveal>
+
+            <Reveal effect="fade-up" delay={420}>
+              <div className="detail-side-card">
+                <span className="side-card-label">FAQ &amp; Filosofi Kerja</span>
+                <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.5, marginBottom: '0.5rem' }}>
+                  Baca jawaban seputar keahlian, status siswa SMK, dan filosofi rekayasa perangkat lunak.
+                </p>
+                <Link to="/blog/faq-reski-setiawan-pendidikan-proyek-keahlian" className="secondary-cta-btn" style={{ justifyContent: 'center', marginBottom: '0.5rem' }}>
+                  Buka FAQ Reski Setiawan ↗
+                </Link>
+                <Link to="/blog/siapa-reski-setiawan-profil-software-engineer-web-developer" className="secondary-cta-btn" style={{ justifyContent: 'center' }}>
+                  Filosofi Rekayasa ↗
+                </Link>
+              </div>
+            </Reveal>
           </aside>
         </div>
 

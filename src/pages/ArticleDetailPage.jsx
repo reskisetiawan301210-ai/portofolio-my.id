@@ -30,9 +30,11 @@ function ArticleDetailPage() {
     return <Navigate to="/blog" replace />
   }
 
-  const relatedArticles = articlesData
-    .filter((a) => a.id !== article.id)
-    .slice(0, 2)
+  const relatedArticles = React.useMemo(() => {
+    const sameCat = articlesData.filter((a) => a.id !== article.id && a.category === article.category)
+    const otherCat = articlesData.filter((a) => a.id !== article.id && a.category !== article.category)
+    return [...sameCat, ...otherCat].slice(0, 3)
+  }, [article.id, article.category])
 
   // Structured Data Schema: BlogPosting / TechArticle
   const blogPostingSchema = {

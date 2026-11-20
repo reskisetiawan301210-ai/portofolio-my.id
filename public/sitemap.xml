@@ -25,7 +25,7 @@
   <!-- 2. HALAMAN PROFIL ENTITAS RESKI SETIAWAN -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/profil</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -127,7 +127,7 @@
   <!-- 6. HALAMAN INDEX BLOG & STUDI KASUS -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -148,7 +148,7 @@
   <!-- 8. HALAMAN PENDIDIKAN & REKAYASA VOKASI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/pendidikan</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -168,20 +168,20 @@
   <!-- Artikel 1: Profil & Rekayasa Software -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/profil-developer.webp</image:loc>
-      <image:title>Tentang Saya: Perjalanan di Dunia Software Development - Reski Setiawan</image:title>
-      <image:caption>Profil perjalanan belajar dan dedikasi rekayasa software Reski Setiawan</image:caption>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/pplg-smk-learning.webp</image:loc>
+      <image:title>Catatan Siswa PPLG SMKN 1 Talaga - Reski Setiawan</image:title>
+      <image:caption>Pengalaman belajar kurikulum kejuruan PPLG dan eksplorasi mandiri Reski Setiawan</image:caption>
     </image:image>
   </url>
 
   <!-- Artikel 2: LifeHub AI Personal Workspace -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/membangun-lifehub-ai-personal-workspace-pwa</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -194,7 +194,7 @@
   <!-- Artikel 3: Arsitektur NEXUS AI OFFICE -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -246,7 +246,7 @@
   <!-- Artikel 7: Siapa Reski Setiawan? -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/siapa-reski-setiawan-profil-software-engineer-web-developer</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -259,11 +259,11 @@
   <!-- Artikel 8: FAQ Reski Setiawan -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/faq-reski-setiawan-pendidikan-proyek-keahlian</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/pplg-smk-learning.webp</image:loc>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/seo-knowledge-graph.webp</image:loc>
       <image:title>FAQ Reski Setiawan: Pertanyaan Populer Seputar Profil, Pendidikan, dan Proyek</image:title>
       <image:caption>Daftar tanya jawab resmi seputar profil, sekolah, sertifikasi, dan karya Reski Setiawan</image:caption>
     </image:image>
@@ -272,7 +272,7 @@
   <!-- Artikel 9: Peran Solo Developer LifeHub AI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>

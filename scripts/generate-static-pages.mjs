@@ -20,8 +20,9 @@ import {
   focusAreasData,
   aboutData,
   educationData,
+  techStackData,
 } from '../src/data/portfolioData.js'
-import { articlesData } from '../src/data/articlesData.js'
+import { articlesData, ARTICLE_CATEGORIES } from '../src/data/articlesData.js'
 import { certificatesData } from '../src/data/certificatesData.js'
 
 const __filename = fileURLToPath(import.meta.url)
@@ -218,6 +219,11 @@ function generatePages() {
         siteConfig.contacts.tiktokOffice.url,
       ].filter(Boolean),
       alumniOf: { '@type': 'EducationalOrganization', name: 'SMP Negeri 1 Talaga' },
+      affiliation: {
+        '@type': 'EducationalOrganization',
+        name: 'SMKN 1 Talaga',
+        department: 'Pengembangan Perangkat Lunak dan Gim (PPLG)',
+      },
     },
     breadcrumb: {
       '@type': 'BreadcrumbList',
@@ -239,11 +245,80 @@ function generatePages() {
           <img src="${SITE_URL}/images/og-image.png" alt="Reski Setiawan – Software Engineer &amp; Web Developer" title="Reski Setiawan" width="1200" height="630" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
           <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Reski Setiawan – Software Engineer &amp; Web Developer asal Majalengka, Jawa Barat</figcaption>
         </figure>
-        <article class="detail-main-col">
-          <p>${escapeHtml(aboutData.p1)}</p>
-          <p>${escapeHtml(aboutData.p2)}</p>
-          <p>Di bidang produk, saya mengembangkan LifeHub AI sebagai platform produktivitas personal terintegrasi PWA, serta meriset konsep koordinasi multi-agent melalui NEXUS AI OFFICE. Berakar dari eksperimen hardware mikrokontroler (Arduino &amp; ESP) sejak kelas 9 SMP, saya terus memperdalam keahlian di bidang software engineering dan keamanan siber.</p>
-        </article>
+        <div class="detail-content-grid">
+          <article class="detail-main-col">
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>01. Siapa Saya &amp; Mengapa Saya Tertarik pada Teknologi</h2>
+              <p>Saya adalah seorang pelajar dan pengembang perangkat lunak dari Jawa Barat, Indonesia. Sejak pertama kali mengenal komputer, saya selalu terpesona pada bagaimana barisan kode instruksi yang logis dapat diterjemahkan menjadi antarmuka interaktif yang membantu ribuan orang menyelesaikan tugas sehari-hari.</p>
+              <p>Saya tertarik pada bagaimana teknologi dapat digunakan untuk menyelesaikan masalah nyata. Bukan sekadar mengejar tren visual yang cepat usang, melainkan merancang sistem yang cepat dimuat, mudah dipahami navigasinya, dan memiliki struktur kode yang bersih.</p>
+              <p><strong>Filosofi Saya:</strong> Produk digital terbaik adalah produk yang benar-benar dipakai dan memberi kemudahan bagi penggunanya. Setiap proyek yang saya kerjakan selalu berawal dari pertanyaan: <em>&quot;Masalah apa yang sedang ingin diselesaikan?&quot;</em></p>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>02. Aktivitas &amp; Proyek yang Sedang Saya Jalankan</h2>
+              <p>Saat ini waktu saya di luar jam sekolah dihabiskan untuk mengembangkan dan memelihara tiga inisiatif utama:</p>
+              <div style="margin-top: 1rem;">
+                <h3>1. <a href="/proyek/lifehub-ai">LifeHub AI Workspace ↗</a></h3>
+                <p>Sebagai solo developer, saya merancang dan mengoperasikan platform personal workspace produktivitas yang menyatukan pencatatan tugas, catatan kilat, dan keuangan harian. Dilengkapi alur Supabase Cloud, Guest Mode tanpa login wajib, dan kapabilitas Progressive Web App (PWA).</p>
+              </div>
+              <div style="margin-top: 1rem;">
+                <h3>2. <a href="/proyek/iot-embedded-automation">Lab IoT &amp; Embedded Systems ↗</a></h3>
+                <p>Eksplorasi mikrokontroler berbasis Arduino dan modul ESP (Internet of Things) sejak awal kelas 9 SMP untuk otomasi fisik, sensor telemetri nirkabel, dan fondasi logika firmware C++.</p>
+              </div>
+              <div style="margin-top: 1rem;">
+                <h3>3. <a href="/proyek/nexus-ai-office">NEXUS AI OFFICE (NEXUS Kantor AI) ↗</a></h3>
+                <p>Sebuah proyek eksplorasi arsitektur konseptual yang meneliti bagaimana beberapa agen kecerdasan buatan dapat bekerja sama secara harmonis di dalam satu shared workspace virtual.</p>
+              </div>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>03. Cara Saya Belajar &amp; Membagi Waktu</h2>
+              <p>Sebagai siswa kelas 10 di <strong>SMKN 1 Talaga</strong>, prioritas utama saya adalah menuntaskan kurikulum kejuruan PPLG dengan baik. Di sekolah, saya belajar bersama guru dan rekan-rekan mengenai dasar-dasar algoritma, perulangan, percabangan logika, pemodelan database, dan etika kerja.</p>
+              <p>Di luar jam sekolah, saya mengatur jadwal belajar mandiri secara teratur:</p>
+              <ul>
+                <li><strong>Membaca Dokumentasi Asli:</strong> Membiasakan diri membaca dokumentasi resmi MDN Web Docs, React Docs, Tailwind CSS, dan Supabase daripada sekadar menyalin kode tanpa paham.</li>
+                <li><strong>Validasi Standar Industri:</strong> Menguji pemahaman melalui program sertifikasi berbobot (freeCodeCamp Responsive Web Design, Dicoding Dasar Pemrograman Web, Cisco Cybersecurity, Fortinet Network Security Expert).</li>
+                <li><strong>Membangun untuk Dipakai:</strong> Setiap konsep baru yang saya pelajari langsung saya aplikasikan pada fitur nyata di LifeHub AI atau proyek eksperimen IoT.</li>
+              </ul>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>04. Arah Pengembangan Diri &amp; Komitmen</h2>
+              <p>Saya memandang perjalanan di dunia rekayasa perangkat lunak sebagai maraton jangka panjang. Oleh karena itu, arah pengembangan diri saya ke depan difokuskan pada:</p>
+              <ul>
+                <li><strong>Memperdalam Rekayasa Perangkat Lunak:</strong> Mempelajari pola desain arsitektur (software architecture patterns), pengujian otomatis, dan optimasi performa skala besar.</li>
+                <li><strong>Eksplorasi AI &amp; Keamanan Siber:</strong> Terus mempelajari bagaimana model kecerdasan buatan dapat diintegrasikan secara aman dan efisien dengan standar keamanan zero-trust.</li>
+                <li><strong>Konsistensi &amp; Integritas:</strong> Menjaga kejujuran dalam setiap karya, tidak pernah mengklaim hal yang belum dikerjakan, dan selalu mengutamakan hasil kerja yang dapat diuji.</li>
+              </ul>
+              <p>Bagi saya, menjadi seorang developer bukan tentang gelar atau klaim kepakaran, melainkan tentang kemampuan memecahkan masalah dengan rendah hati, teliti, dan konsisten menghadirkan solusi yang bermanfaat bagi sesama.</p>
+            </section>
+          </article>
+
+          <aside class="detail-sidebar-col">
+            <div class="detail-side-card" style="margin-bottom: 1.5rem;">
+              <h3>Identitas Resmi</h3>
+              <p><strong>Reski Setiawan</strong> – Siswa Kelas 10 PPLG</p>
+              <p>SMKN 1 Talaga, Majalengka, Jawa Barat, Indonesia.</p>
+            </div>
+            <div class="detail-side-card" style="margin-bottom: 1.5rem;">
+              <h3>Tech Stack Utama</h3>
+              <p>${techStackData.slice(0, 10).map((t) => escapeHtml(t.name)).join(', ')}</p>
+            </div>
+            <div class="detail-side-card" style="margin-bottom: 1.5rem;">
+              <h3>Halaman Terkait</h3>
+              <p><a href="/pendidikan">Baca ulasan pendidikan vokasi PPLG di SMKN 1 Talaga ↗</a></p>
+              <p><a href="/perjalanan">Simak kronologi perjalanan belajar coding ↗</a></p>
+              <p><a href="/blog/faq-reski-setiawan-pendidikan-proyek-keahlian">Buka FAQ Reski Setiawan ↗</a></p>
+              <p><a href="/blog/siapa-reski-setiawan-profil-software-engineer-web-developer">Filosofi Rekayasa Perangkat Lunak ↗</a></p>
+            </div>
+          </aside>
+        </div>
+
+        <section class="detail-cta-block" style="margin-top: 3rem; text-align: center;">
+          <h2>Tertarik Berdiskusi atau Bekerja Sama?</h2>
+          <p>Silakan hubungi saya untuk membahas pembuatan website usaha, kolaborasi proyek, atau sekadar berbagi wawasan seputar dunia pemrograman.</p>
+          <p><a href="/kontak">Hubungi Reski Setiawan ↗</a> · <a href="/proyek">Lihat Karya Pilihan ↗</a></p>
+        </section>
       </div>
     </main>
   `
@@ -271,8 +346,20 @@ function generatePages() {
     '@type': 'Article',
     headline: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
     description: 'Dokumentasi jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga jurusan PPLG, kurikulum pemrograman web, dan pengembangan keterampilan rekayasa software.',
-    author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
+    author: {
+      '@type': 'Person',
+      '@id': `${SITE_URL}/#person`,
+      name: siteConfig.name,
+      jobTitle: siteConfig.role,
+      url: SITE_URL,
+    },
+    publisher: {
+      '@type': 'Person',
+      '@id': `${SITE_URL}/#person`,
+      name: siteConfig.name,
+    },
     url: `${SITE_URL}/pendidikan`,
+    mainEntityOfPage: `${SITE_URL}/pendidikan`,
     breadcrumb: {
       '@type': 'BreadcrumbList',
       itemListElement: [
@@ -287,15 +374,104 @@ function generatePages() {
       <div class="container">
         <header class="detail-header-block">
           <h1 class="detail-title">Pendidikan Saya dan Perjalanan Mempelajari Software Development</h1>
-          <p class="detail-lead">${escapeHtml(educationData.oneLiner)}</p>
+          <p class="detail-lead">Bagaimana saya memadukan kurikulum kejuruan formal di <strong>SMKN 1 Talaga</strong> dengan eksplorasi mandiri di luar jam sekolah untuk membangun perangkat lunak yang fungsional, teruji, dan bernilai nyata.</p>
         </header>
-        <article class="detail-main-col">
-          <p>${escapeHtml(educationData.detail)}</p>
-          <p>${escapeHtml(educationData.provenRole)}</p>
-          <ul>
-            ${educationData.scope.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
-          </ul>
-        </article>
+
+        <div class="detail-content-grid">
+          <article class="detail-main-col">
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>01. Latar Belakang Pendidikan Saya</h2>
+              <p>Saat ini saya merupakan siswa kelas X di <strong>SMKN 1 Talaga</strong>, sebuah sekolah menengah kejuruan di Kabupaten Majalengka, Jawa Barat. Di sekolah ini, saya memilih program keahlian <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong>, yang sebelumnya lebih dikenal sebagai Rekayasa Perangkat Lunak (RPL).</p>
+              <p>Keputusan saya untuk menempuh jalur vokasi berakar dari ketertarikan sejak dini terhadap dunia komputasi. Saya menyadari bahwa saya belajar paling efektif ketika teori langsung diterapkan ke dalam praktik. Di SMK, saya mendapatkan lingkungan yang mendorong pemecahan masalah teknis, logika algoritma terstruktur, serta kebiasaan menulis kode dengan disiplin.</p>
+              <p><strong>Fokus Utama Vokasi:</strong> Pembelajaran tidak hanya ditujukan untuk menghafal sintaks, melainkan melatih cara berpikir komputasional (<em>computational thinking</em>)—bagaimana membedah masalah besar menjadi modul-modul kecil yang dapat diselesaikan oleh mesin.</p>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>02. Apa yang Ingin Saya Pelajari</h2>
+              <p>Ketertarikan saya pada dunia teknologi mencakup beberapa bidang yang saling melengkapi. Namun, saya selalu membedakan dengan jelas antara <strong>kemampuan yang sudah saya praktikkan secara nyata</strong> dan <strong>area yang saat ini masih dalam tahap saya pelajari</strong>:</p>
+
+              <div style="margin-top: 1rem;">
+                <h3>A. Kemampuan yang Sudah Saya Praktikkan dalam Proyek</h3>
+                <ul>
+                  <li><strong>Pengembangan Web Modern:</strong> Membangun antarmuka interaktif dan terstruktur dengan HTML5 semantik, CSS3, Tailwind CSS, JavaScript ES6+, React, dan bundler Vite.</li>
+                  <li><strong>Backend &amp; Basis Data:</strong> Mengelola alur autentikasi dan basis data relasional melalui Supabase, serta memahami struktur MVC pada PHP dan Laravel.</li>
+                  <li><strong>Progressive Web Apps (PWA):</strong> Mengonfigurasi web manifest dan service worker agar aplikasi web dapat diinstal di perangkat pengguna dan tetap dapat diakses saat offline.</li>
+                  <li><strong>SEO Teknis &amp; Web Semantik:</strong> Menerapkan Schema.org JSON-LD, Open Graph, Core Web Vitals, dan struktur hierarki heading untuk keterbacaan optimal oleh mesin pencari.</li>
+                </ul>
+              </div>
+
+              <div style="margin-top: 1rem;">
+                <h3>B. Bidang yang Masih Aktif Saya Pelajari &amp; Eksplorasi</h3>
+                <ul>
+                  <li><strong>Kecerdasan Buatan &amp; AI Agent:</strong> Mempelajari arsitektur sistem multi-agent, integrasi Large Language Models (LLM) melalui API, serta desain ruang kerja bersama (<em>shared workspace</em>).</li>
+                  <li><strong>Robotika &amp; Embedded Systems:</strong> Mengeksplorasi bahasa C++ dan Python untuk mengontrol perangkat mikrokontroler serta membaca sensor fisik.</li>
+                  <li><strong>Keamanan Siber (Cybersecurity):</strong> Memahami konsep dasar proteksi web (OWASP Top 10), praktik autentikasi yang aman, serta enkripsi data sisi klien.</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>03. Belajar di Sekolah dan Secara Mandiri</h2>
+              <p>Bagi saya, pembelajaran formal di sekolah dan eksplorasi mandiri bukanlah dua hal yang terpisah, melainkan dua sayap yang saling menopang:</p>
+              <p><strong>Di sekolah</strong>, bimbingan guru dan kurikulum PPLG memberikan fondasi yang kokoh: pemahaman flowchart, notasi pseudocode, perulangan, percabangan logika, relasi tabel database, dan etika kerja seorang pengembang. Sekolah mengajarkan saya disiplin dan ketelitian dalam mematuhi standar.</p>
+              <p><strong>Secara mandiri</strong>, saya memanfaatkan dokumentasi resmi, kursus daring berstandar industri (seperti Dicoding, freeCodeCamp, SoloLearn, Cisco, dan Fortinet), serta eksperimen kode langsung di komputer. Belajar mandiri memberi saya keleluasaan untuk mencoba framework terkini, memahami ekosistem open-source, dan merasakan langsung bagaimana rasanya memecahkan error tanpa jalan pintas.</p>
+              <p><strong>Prinsip Belajar Saya:</strong> Mengetahui cara kerja sintaks itu penting, tetapi memahami mengapa sebuah solusi dipilih di atas solusi lainnya adalah inti sebenarnya dari rekayasa perangkat lunak.</p>
+              <p style="margin-top: 1rem; font-size: 0.9rem; color: #64748b;">
+                Catatan mendalam mengenai rutinitas belajar dan dinamika praktikum di kelas dapat dibaca pada artikel <a href="/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer">Catatan Siswa PPLG SMKN 1 Talaga</a> dan telaah kurikulum di <a href="/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding">Belajar PPLG: Membangun Fondasi Software Development</a>.
+              </p>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>04. Menghubungkan Pembelajaran dengan Proyek</h2>
+              <p>Saya selalu berusaha memastikan bahwa apa yang saya pelajari tidak berhenti di catatan teori. Saya menuangkannya ke dalam proyek-proyek nyata:</p>
+              <div style="margin-top: 1rem;">
+                <h3><a href="/proyek/lifehub-ai">LifeHub AI Workspace ↗</a></h3>
+                <p>Ketika belajar tentang manajemen state di React, autentikasi Supabase, dan kapabilitas offline PWA, saya membangun LifeHub AI sebagai platform produktivitas yang menyatukan pencatatan tugas, keuangan, dan catatan harian. Proyek ini live dan dapat diakses di <a href="https://lifehub-ai.my.id">lifehub-ai.my.id</a>.</p>
+              </div>
+              <div style="margin-top: 1rem;">
+                <h3><a href="/proyek/nexus-ai-office">NEXUS AI OFFICE (NEXUS Kantor AI) ↗</a></h3>
+                <p>Saat mempelajari orkestrasi alur kerja AI, saya menyusun konsep ruang kerja bersama di mana beberapa agen AI otonom dapat berkolaborasi. Proyek ini merupakan <em>eksplorasi arsitektur konseptual</em> yang saya gunakan sebagai wadah riset desain sistem masa depan.</p>
+              </div>
+              <div style="margin-top: 1rem;">
+                <h3><a href="/proyek/iot-embedded-automation">Lab IoT &amp; Hardware Embedded Systems ↗</a></h3>
+                <p>Berakar dari ketertarikan sejak kelas 9 SMP, saya menguji pemahaman logika sirkuit dan firmware C++ melalui modul ESP32/ESP8266 dan mikrokontroler Arduino untuk otomasi sensor.</p>
+              </div>
+            </section>
+
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>05. Perkembangan dan Tujuan Saya</h2>
+              <p>Saya menyadari sepenuhnya bahwa saya masih berada di tahap awal dari perjalanan panjang di industri perangkat lunak. Saya tidak memposisikan diri sebagai pakar atau ahli serbatahu; saya adalah seorang pelajar yang tekun, konsisten, dan memiliki rasa ingin tahu yang tinggi.</p>
+              <p>Tujuan saya ke depan adalah terus memperdalam fondasi arsitektur perangkat lunak, memperbanyak jam terbang dalam menangani studi kasus nyata, memperluas wawasan di bidang komputasi cerdas, dan suatu hari nanti berkontribusi secara signifikan pada produk teknologi berskala besar yang bermanfaat bagi banyak orang.</p>
+              <p><strong>Kesimpulan:</strong> Pendidikan kejuruan di SMKN 1 Talaga memberikan saya akar dan fondasi yang kokoh, sementara eksplorasi mandiri dan pengerjaan proyek memberikan saya sayap untuk terus terbang maju. Keduanya saling melengkapi dalam membentuk diri saya menjadi calon software engineer yang bertanggung jawab, adaptif, dan berorientasi pada pemecahan masalah nyata.</p>
+            </section>
+          </article>
+
+          <aside class="detail-sidebar-col">
+            <div class="detail-side-card" style="margin-bottom: 1.5rem;">
+              <h3>Identitas Pendidikan</h3>
+              <p><strong>SMKN 1 Talaga</strong> – Kelas 10 · Aktif</p>
+              <p>Program Keahlian: <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong> / RPL.</p>
+              <p>Lokasi: Talaga, Majalengka, Jawa Barat.</p>
+            </div>
+            <div class="detail-side-card" style="margin-bottom: 1.5rem;">
+              <h3>Sertifikasi Pendukung</h3>
+              <p>Memperkuat pembelajaran mandiri dengan 8 sertifikasi industri di bidang web, keamanan jaringan, dan pemrograman.</p>
+              <p><a href="/sertifikat">Lihat 8 Sertifikat Terverifikasi ↗</a></p>
+            </div>
+            <div class="detail-side-card" style="margin-bottom: 1.5rem;">
+              <h3>Proyek Implementasi</h3>
+              <p><a href="/proyek/lifehub-ai">✦ LifeHub AI (Personal Workspace) ↗</a></p>
+              <p><a href="/proyek/nexus-ai-office">✦ NEXUS AI OFFICE (Multi-Agent Concept) ↗</a></p>
+              <p><a href="/proyek/iot-embedded-automation">✦ IoT &amp; Embedded Systems (Arduino &amp; ESP) ↗</a></p>
+            </div>
+          </aside>
+        </div>
+
+        <section class="detail-cta-block" style="margin-top: 3rem; text-align: center;">
+          <h2>Ingin Melihat Karya Nyata Saya?</h2>
+          <p>Jelajahi portofolio lengkap produk digital yang telah saya bangun secara mandiri dan layanan website untuk UMKM.</p>
+          <p><a href="/proyek">Buka Katalog Karya ↗</a> · <a href="/blog">Baca Artikel Teknis ↗</a></p>
+        </section>
       </div>
     </main>
   `
@@ -461,6 +637,24 @@ function generatePages() {
                 ${p.scope.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
               </ul>
               <p>Status: ${escapeHtml(p.status)} | Teknologi: ${escapeHtml(p.tech)}</p>
+              ${p.slug === 'lifehub-ai' ? `
+              <div class="project-related-articles" style="margin-top: 1.5rem; padding: 1.25rem; background: rgba(59, 130, 246, 0.05); border-left: 4px solid #3b82f6; border-radius: 4px;">
+                <h4 style="margin: 0 0 0.5rem 0;">Dokumentasi Rekayasa Terkait:</h4>
+                <p style="margin: 0;">Pelajari rincian teknis service worker, caching shell PWA, dan penanganan keterbatasan perangkat pada artikel <a href="/blog/membangun-lifehub-ai-personal-workspace-pwa">Studi Kasus Teknis LifeHub AI</a>, serta metodologi pengembangan mandiri di <a href="/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer">Cara Merancang LifeHub AI sebagai Solo Developer</a>.</p>
+              </div>
+              ` : ''}
+              ${p.slug === 'nexus-ai-office' ? `
+              <div class="project-related-articles" style="margin-top: 1.5rem; padding: 1.25rem; background: rgba(168, 85, 247, 0.05); border-left: 4px solid #a855f7; border-radius: 4px;">
+                <h4 style="margin: 0 0 0.5rem 0;">Riset Arsitektur Terkait:</h4>
+                <p style="margin: 0;">Baca telaah mendalam mengenai perbandingan sequential pipeline versus shared workspace serta alur koordinasi agen otonom di artikel <a href="/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent">NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent</a>.</p>
+              </div>
+              ` : ''}
+              ${p.slug === 'iot-embedded-automation' ? `
+              <div class="project-related-articles" style="margin-top: 1.5rem; padding: 1.25rem; background: rgba(249, 115, 22, 0.05); border-left: 4px solid #f97316; border-radius: 4px;">
+                <h4 style="margin: 0 0 0.5rem 0;">Evolusi Rekayasa:</h4>
+                <p style="margin: 0;">Simak bagaimana eksperimen mikrokontroler hardware ini menjadi pijakan awal menuju rekayasa web dan keamanan siber pada artikel <a href="/blog/dari-arduino-ke-software-engineering-iot-cybersecurity">Dari Arduino &amp; ESP ke Software Engineering</a>.</p>
+              </div>
+              ` : ''}
             </article>
           </div>
         </main>
@@ -648,6 +842,17 @@ function generatePages() {
     name: 'Kumpulan Artikel & Studi Kasus Reski Setiawan',
     description: 'Dokumentasi perjalanan rekayasa software, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, IoT mikrokontroler, keamanan siber, dan kurikulum PPLG SMKN 1 Talaga.',
     url: `${SITE_URL}/blog`,
+    author: {
+      '@type': 'Person',
+      '@id': `${SITE_URL}/#person`,
+      name: siteConfig.name,
+      jobTitle: siteConfig.role,
+      affiliation: {
+        '@type': 'EducationalOrganization',
+        name: 'SMKN 1 Talaga',
+        department: 'PPLG (Pengembangan Perangkat Lunak dan Gim)',
+      },
+    },
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: articlesData.length,
@@ -677,17 +882,26 @@ function generatePages() {
       <main class="blog-page-wrap">
         <div class="blog-page-container">
           <header class="blog-page-header">
-            <h1 class="blog-header-title">Blog & Studi Kasus Rekayasa Web</h1>
-            <p class="blog-header-subtitle">Dokumentasi perjalanan software development, arsitektur sistem, dan pembelajaran teknologi.</p>
+            <span class="blog-header-slash">/ INSIGHTS &amp; ARTIKEL</span>
+            <h1 class="blog-header-title">Studi Kasus, Esai &amp; Wawasan Teknis</h1>
+            <p class="blog-header-subtitle">Catatan mendalam seputar perancangan produk digital mandiri, arsitektur sistem kecerdasan buatan, eksplorasi web studio, dan pengalaman belajar rekayasa perangkat lunak.</p>
+            <p class="blog-total-badge" style="font-size: 0.9rem; color: #64748b; font-weight: 600; margin-top: 0.5rem;">Total ${articlesData.length} Artikel &amp; Studi Kasus Terbit</p>
           </header>
           <div class="blog-articles-grid">
             ${articlesData
               .map(
                 (a) => `
-              <article class="blog-card">
+              <article class="blog-card" style="margin-bottom: 2.5rem;">
+                ${a.coverImage ? `
+                <figure class="blog-card-media" style="margin: 0 0 1rem 0;">
+                  <img src="${SITE_URL}${a.coverImage}" alt="${escapeHtml(a.title)} - Artikel Reski Setiawan" width="640" height="360" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                </figure>
+                ` : ''}
+                <div class="blog-card-meta-row" style="font-size: 0.85rem; color: #64748b; margin-bottom: 0.5rem;">
+                  <span class="blog-card-tag" style="font-weight: 700; color: #0284c7;">${escapeHtml(a.category)}</span> · <span>${escapeHtml(a.readTime)}</span> · <span>${escapeHtml(a.publishedDate)}</span>
+                </div>
                 <h2><a href="/blog/${a.slug}">${escapeHtml(a.title)}</a></h2>
                 <p>${escapeHtml(a.excerpt)}</p>
-                <p>Kategori: ${escapeHtml(a.category)} | Waktu Baca: ${escapeHtml(a.readTime)}</p>
               </article>
             `
               )
@@ -781,6 +995,22 @@ function generatePages() {
                   <a href="${SITE_URL}/">Software Engineer &amp; Web Developer</a> asal Majalengka, Jawa Barat. Siswa kelas 10 SMKN 1 Talaga konsentrasi PPLG, solo developer LifeHub AI, serta perancang konsep NEXUS AI OFFICE. Pelajari lebih lanjut di <a href="${SITE_URL}/profil">profil lengkap</a> atau jelajahi <a href="${SITE_URL}/proyek">katalog karya</a>.
                 </p>
               </footer>
+              <aside class="article-related-section" aria-label="Artikel terkait" style="margin-top: 3rem;">
+                <h2>Baca Artikel Lainnya</h2>
+                <div class="related-articles-list">
+                  ${articlesData
+                    .filter((rel) => rel.id !== a.id)
+                    .sort((x, y) => (x.category === a.category ? -1 : y.category === a.category ? 1 : 0))
+                    .slice(0, 3)
+                    .map((rel) => `
+                      <article class="related-card" style="margin-bottom: 1.5rem; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px;">
+                        <span class="related-card-category" style="font-size: 0.8rem; color: #10b981; font-weight: 600;">${escapeHtml(rel.category)}</span>
+                        <h3 style="margin: 0.5rem 0;"><a href="/blog/${rel.slug}">${escapeHtml(rel.title)}</a></h3>
+                        <p style="font-size: 0.9rem; color: #64748b; margin: 0;">${escapeHtml(rel.excerpt)}</p>
+                      </article>
+                    `).join('')}
+                </div>
+              </aside>
             </div>
           </div>
         </article>

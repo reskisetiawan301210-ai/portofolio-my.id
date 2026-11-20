@@ -10,14 +10,19 @@ function getCategoryPillClass(category) {
   switch (category) {
     case 'Pendidikan Vokasi':
       return 'pill-accent-emerald'
+    case 'Riset & Eksplorasi AI':
     case 'AI & Workspace':
       return 'pill-accent-purple'
+    case 'Studi Kasus Produk':
     case 'Produk & Software':
       return 'pill-accent-blue'
+    case 'Riset & Keamanan Siber':
     case 'Web Studio & UMKM':
       return 'pill-accent-orange'
     case 'SEO & Rekayasa Web':
       return 'pill-accent-amber'
+    case 'Profil & Karir':
+      return 'pill-accent-emerald'
     default:
       return 'pill-accent-blue'
   }

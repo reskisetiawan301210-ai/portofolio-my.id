@@ -198,6 +198,16 @@ function EducationDetailPage() {
                       <strong>Prinsip Belajar Saya:</strong> Mengetahui cara kerja sintaks itu penting, tetapi memahami mengapa sebuah solusi dipilih di atas solusi lainnya adalah inti sebenarnya dari rekayasa perangkat lunak.
                     </p>
                   </div>
+                  <p style={{ marginTop: '1rem', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+                    Catatan mendalam mengenai rutinitas belajar dan dinamika praktikum di kelas dapat dibaca pada artikel{' '}
+                    <Link to="/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
+                      Catatan Siswa PPLG SMKN 1 Talaga
+                    </Link>{' '}
+                    dan telaah kurikulum di{' '}
+                    <Link to="/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
+                      Belajar PPLG: Membangun Fondasi Software Development
+                    </Link>.
+                  </p>
                 </div>
               </div>
             </Reveal>

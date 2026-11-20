@@ -11,7 +11,7 @@ export const ARTICLE_CATEGORIES = [
   'Profil & Karir',
   'Studi Kasus Produk',
   'Riset & Eksplorasi AI',
-  'Bisnis & Web Studio',
+  'Riset & Keamanan Siber',
   'Pendidikan Vokasi',
   'SEO & Rekayasa Web',
 ]
@@ -20,220 +20,237 @@ export const articlesData = [
   {
     id: 1,
     slug: 'profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer',
-    title: 'Tentang Saya: Perjalanan di Dunia Software Development',
+    title: 'Catatan Siswa PPLG SMKN 1 Talaga: Memadukan Kurikulum Kejuruan dan Eksplorasi Coding Mandiri',
     excerpt:
-      'Mengenal sosok Reski Setiawan: lulusan SMPN 1 Talaga, siswa SMKN 1 Talaga PPLG, solo developer LifeHub AI, serta praktisi IoT Arduino & Cybersecurity.',
-    category: 'Profil & Karir',
+      'Pengalaman nyata Reski Setiawan sebagai siswa kelas 10 PPLG SMKN 1 Talaga: rutinitas belajar algoritma di kelas, praktikum web kejuruan, dan cara membagi waktu untuk eksplorasi mandiri.',
+    category: 'Pendidikan Vokasi',
     publishedDate: '2026-10-15',
-    lastModified: '2026-10-21',
+    lastModified: '2026-11-20',
     readTime: '6 menit',
     author: {
       name: 'Reski Setiawan',
-      role: 'Software Engineer & Web Developer',
-      location: 'Jawa Barat, Indonesia',
+      role: 'Siswa Kelas 10 PPLG SMKN 1 Talaga',
+      location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
-      'Reski Setiawan',
-      'Reski Setiawan SMPN 1 Talaga',
-      'Reski Setiawan SMKN 1 Talaga',
-      'Reski Setiawan PPLG',
-      'Reski Setiawan RPL',
-      'Reski Setiawan Solo Dev',
-      'Reski Setiawan LifeHub AI',
-      'Reski Setiawan NEXUS AI OFFICE',
-      'Reski Setiawan Arduino ESP',
-      'Reski Setiawan Cybersecurity',
-      'SMKN 1 Talaga PPLG',
+      'PPLG SMKN 1 Talaga',
+      'Belajar Coding SMK',
       'Siswa PPLG Majalengka',
+      'Kurikulum PPLG Kelas 10',
+      'Pengalaman Belajar PPLG',
+      'Eksplorasi Belajar Software Engineer',
+      'SMKN 1 Talaga Rekayasa Perangkat Lunak',
+      'Tips Belajar Siswa SMK',
     ],
-    coverImage: '/images/articles/profil-developer.webp',
+    coverImage: '/images/articles/pplg-smk-learning.webp',
     content: `
-## Siapa Itu Reski Setiawan?
+## Realitas Keseharian di Kelas 10 PPLG SMKN 1 Talaga
 
-Halo! Saya **Reski Setiawan**, seorang software engineer, web developer, dan praktisi teknologi muda asal Talaga, Majalengka, Jawa Barat, Indonesia. Saya merupakan alumni **SMP Negeri 1 Talaga (lulusan 2026)** dan saat ini menempuh pendidikan vokasi sebagai **siswa aktif kelas 10 di SMKN 1 Talaga**, mengambil Program Keahlian **Pengembangan Perangkat Lunak dan Gim (PPLG / Rekayasa Perangkat Lunak)**.
+Banyak orang mengira belajar di jurusan **Pengembangan Perangkat Lunak dan Gim (PPLG)** di SMKN 1 Talaga hanya duduk di depan layar komputer sambil mengetik sintaks koding sepanjang hari. Sebagai siswa aktif kelas 10, kenyataannya jauh lebih luas dan menantang dari sekadar menghafal bahasa pemrograman.
 
-Kiprah saya di dunia pemrograman bermula sejak awal kelas 9 SMP dari rasa penasaran terhadap mikrokontroler hardware seperti **Arduino** dan modul **ESP (Internet of Things)**. Ketertarikan mendalam pada logika komputasi tersebut memacu saya untuk memperluas dedikasi ke ranah rekayasa perangkat lunak (*software engineering*), pengembangan web modern, dan keamanan siber (*cybersecurity*).
+Di SMK vokasi, kami dibiasakan untuk melihat masalah nyata terlebih dahulu sebelum menulis satu baris kode pun. Pelajaran dimulai dari bagaimana merancang alur logika yang runtut menggunakan diagram alur (*flowchart*), menuliskan langkah komputasi dalam bentuk *pseudocode*, dan memahami bagaimana mesin mengeksekusi instruksi dari memori.
 
----
-
-## Tiga Inisiatif Utama yang Saya Bangun
-
-Kiprah dan fokus rekayasa saya berpusat pada tiga pilar inovasi:
-
-### 1. LifeHub AI (https://lifehub-ai.my.id/)
-**LifeHub AI** adalah platform personal productivity workspace yang saya kembangkan sepenuhnya secara mandiri (*solo developer*). Platform ini dirancang untuk menyatukan manajemen tugas harian, pencatatan catatan cerdas, dan pengelolaan finansial mikro dalam satu antarmuka yang bersih. 
-
-Beberapa keunggulan teknis yang saya sematkan di LifeHub AI antara lain:
-- **Mode Tamu (Guest Mode):** Pengguna dapat langsung mencoba dan mengelola tugas tanpa kewajiban mendaftar akun di awal.
-- **Progressive Web App (PWA):** Dapat diinstal di layar beranda ponsel (Android/iOS) maupun desktop, dengan kemampuan caching offline.
-- **Autentikasi Terkelola:** Integrasi aman menggunakan Supabase untuk sinkronisasi data lintas perangkat.
-
-### 2. NEXUS AI OFFICE (NEXUS Kantor AI)
-**NEXUS AI OFFICE** adalah proyek eksplorasi arsitektur sistem cerdas yang saya gagas untuk meneliti masa depan kerja digital. Proyek ini memodelkan konsep ruang kerja bersama (*shared workspace*) di mana beberapa agent kecerdasan buatan (AI Agents) saling berkoordinasi, bertukar konteks tugas, dan menyelesaikan alur kerja tanpa tumpang tindih.
-
-### 3. Lab IoT & Sistem Tertanam (Arduino & ESP)
-Berangkat dari ketertarikan sejak kelas 9 SMP, saya terus mengembangkan eksperimen mikrokontroler dan otomasi sensor nirkabel menggunakan modul **ESP32/ESP8266** dan firmware berbasis C++. Fondasi hardware ini memberi saya pemahaman intuitif tentang bagaimana sinyal fisik diubah menjadi data digital.
+Suasana di lab komputer SMKN 1 Talaga menuntut kolaborasi dan diskusi antar-teman. Ketika sebuah kode program mengalami *error* atau *bug*, kami belajar untuk membaca pesan kesalahan dengan tenang, melakukan *debugging* langkah demi langkah, dan saling memeriksa logika teman sebangku. Lingkungan belajar terapan ini melatih kedisiplinan dan mental tahan uji yang sangat penting bagi calon software engineer.
 
 ---
 
-## Pendidikan di SMKN 1 Talaga (Jurusan PPLG)
+## Materi Kejuruan yang Sedang Ditekuni
 
-Menempuh pendidikan vokasi di **SMKN 1 Talaga jurusan PPLG** memberikan landasan penting bagi saya dalam memahami:
-- Logika komputasi dan struktur algoritma perangkat lunak.
-- Pemrograman web modern berbasis standar W3C.
-- Pemahaman basis data relasional dan non-relasional.
-- Disiplin rekayasa sistem, *clean code*, dan etika profesional dunia industri teknologi.
+Pada tahun pertama di jenjang SMK jurusan PPLG, materi pembelajaran berfokus pada fondasi komputasi yang fundamental:
 
-Saya percaya bahwa usia sekolah bukan batasan untuk mulai membangun produk skala industri. Justru dengan memadukan teori kurikulum sekolah dan praktik membangun platform nyata (seperti LifeHub AI), saya dapat terus mempercepat kurva pembelajaran saya.
+1. **Logika & Algoritma Komputasi:** Mengasah cara berpikir komputasional (*computational thinking*). Kami belajar bagaimana memecah masalah besar menjadi modul-modul kecil, menangani percabangan kondisi (*if-else*), dan mengoptimalkan perulangan (*loops*).
+2. **Pemrograman Web Dasar:** Mempelajari Semantic HTML5 untuk menyusun dokumen web yang berstruktur rapi dan aksesibel, CSS3 untuk tata letak responsif, serta dasar-dasar JavaScript untuk manipulasi DOM.
+3. **Basis Data & Integritas Relasional:** Mengenal cara merancang tabel basis data, menentukan *primary key* dan *foreign key*, serta menulis kueri SQL dasar untuk manipulasi data.
+4. **Disiplin Version Control:** Memahami alur kerja Git dasar—bagaimana membuat *commit*, mengelola *branch*, dan mendokumentasikan kode di repositori GitHub.
+
+Fondasi kurikulum formal ini menjadi acuan penting bagi saya agar tidak terbiasa menulis kode secara serampangan. Pembahasan lengkap kurikulum kejuruan ini juga saya rangkum di halaman [Pendidikan Vokasi Resmi](/pendidikan).
 
 ---
 
-## Minat Riset & Pengembangan Masa Depan
+## Manajemen Waktu: Sekolah Kejuruan dan Belajar Mandiri
 
-Selain pengembangan aplikasi web modern (React, Vite, Tailwind CSS, JavaScript, PHP, Laravel), saya aktif mendalami domain teknologi penting:
-- **Cybersecurity:** Mempelajari mitigasi kerentanan web standar OWASP dan arsitektur pertahanan jaringan (telah tersertifikasi Fortinet NSE 3, FortiGate 7.6 Operator, dan Cisco Networking Academy Cybersecurity).
-- **Artificial Intelligence & LLM:** Penerapan API model bahasa, orkestrasi alur multi-agent, dan rekayasa prompt sistem.
-- **Embedded Systems & Robotics:** Bereksperimen dengan bahasa C++ dan Python pada mikrokontroler untuk membaca sensor dan telemetri fisik.
+Tantangan terbesar yang saya hadapi sebagai siswa vokasi adalah membagi waktu. Di siang hari, fokus utama saya sepenuhnya untuk menyerap materi kurikulum, menyelesaikan tugas praktikum sekolah, dan berpartisipasi aktif dalam kegiatan belajar mengajar.
 
-Bagi saya, teknologi adalah sarana memecahkan masalah nyata. Melalui portofolio resmi ini dan seluruh dokumentasi terbuka yang saya bagikan, saya ingin terus menghadirkan karya yang berdampak positif bagi masyarakat dan ekosistem digital Indonesia.
+Sepulang sekolah, saya menyisihkan waktu 2 hingga 3 jam di malam hari untuk belajar mandiri:
+- **Membaca Dokumentasi Asli:** Alih-alih hanya menonton tutorial video secara pasif, saya membiasakan diri membaca dokumentasi resmi framework seperti MDN Web Docs, React Docs, Tailwind CSS, dan Supabase.
+- **Menerapkan Teori ke Proyek Riil:** Teori struktur data dan komponen web yang dipelajari di kelas langsung saya uji penerapannya ke platform yang sedang saya kembangkan, seperti [LifeHub AI Workspace](/proyek/lifehub-ai).
+- **Mengambil Sertifikasi Industri:** Untuk mengukur apakah pemahaman saya sudah selaras dengan standar industri, saya mengikuti program pelatihan terverifikasi di Dicoding, Cisco Networking Academy, dan Fortinet.
+
+---
+
+## Pelajaran Berharga untuk Sesama Rekan Pelajar
+
+Dari pengalaman menjalani semester awal di SMKN 1 Talaga jurusan PPLG, ada beberapa pelajaran penting yang ingin saya bagikan kepada rekan-rekan sesama pelajar:
+
+1. **Jangan Takut Menghadapi Error:** Error bukanlah tanda kegagalan, melainkan petunjuk dari komputer tentang apa yang perlu diperbaiki. Di setiap error yang berhasil dipecahkan, di situlah pemahaman kita bertambah.
+2. **Kembangkan Karya Mandiri:** Jangan membatasi diri hanya pada tugas-tugas yang diberikan guru. Cobalah membuat proyek kecil yang benar-benar bisa dipakai oleh diri sendiri atau keluarga.
+3. **Pahami Logika Sebelum Framework:** Framework teknologi akan terus berganti setiap beberapa tahun, tetapi pemahaman logika komputasi, algoritma, dan struktur data akan tetap relevan sepanjang masa.
+
+Bagi saya, bersekolah di SMKN 1 Talaga jurusan PPLG adalah pilihan tepat yang memberikan pijakan kuat untuk terus bertumbuh di industri teknologi.
     `,
   },
   {
     id: 2,
     slug: 'membangun-lifehub-ai-personal-workspace-pwa',
-    title: 'Membangun LifeHub AI: Dari Konsep hingga Pengembangan Produk',
+    title: 'Studi Kasus Teknis LifeHub AI: Rekayasa PWA, Mode Tamu, dan Sinkronisasi Supabase',
     excerpt:
-      'Studi kasus teknis pembangunan LifeHub AI: perancangan dashboard produktivitas mandiri, integrasi Supabase Auth, mode tamu tanpa hambatan, dan kapabilitas offline Progressive Web App.',
+      'Dokumentasi arsitektur teknis LifeHub AI: implementasi mode tamu tanpa login wajib, sinkronisasi cloud Supabase Auth, caching shell PWA, dan penanganan keterbatasan perangkat.',
     category: 'Studi Kasus Produk',
     publishedDate: '2026-10-14',
-    lastModified: '2026-10-17',
+    lastModified: '2026-11-20',
     readTime: '8 menit',
     author: {
       name: 'Reski Setiawan',
       role: 'Solo Developer of LifeHub AI',
-      location: 'Jawa Barat, Indonesia',
+      location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
-      'LifeHub AI',
-      'LifeHub AI Reski Setiawan',
-      'Personal Workspace PWA',
-      'Supabase Auth React',
-      'Aplikasi Produktivitas Web',
-      'Solo Developer Indonesia',
-      'Progressive Web App Supabase',
+      'LifeHub AI Arsitektur',
+      'Studi Kasus PWA',
+      'Supabase Auth Web',
+      'Guest Mode LocalStorage',
+      'Teknis LifeHub AI',
+      'Aplikasi Web Produktivitas',
+      'Progressive Web App Offline',
     ],
     coverImage: '/images/articles/lifehub-ai.webp',
     content: `
-## Latar Belakang: Mengapa Saya Membangun LifeHub AI?
+## Latar Belakang Masalah & Keputusan Arsitektur
 
-Sebagai seorang pelajar SMK jurusan PPLG sekaligus solo developer yang mengerjakan berbagai proyek, saya sering merasa aplikasi produktivitas yang ada terlalu rumit. Sebagian besar aplikasi meminta login yang berbelit-belit, berukuran besar, atau memecah fitur penting seperti catatan, tugas, dan keuangan ke aplikasi yang terpisah.
+Saat merencanakan pembangunan **LifeHub AI** (dapat diakses di [https://lifehub-ai.my.id/](https://lifehub-ai.my.id/)), masalah utama yang ingin saya pecahkan adalah **friksi akses pada aplikasi produktivitas umum**. 
 
-Dari kegelisahan tersebut, saya memutuskan untuk membangun **LifeHub AI** (dapat diakses di [https://lifehub-ai.my.id/](https://lifehub-ai.my.id/)). Target saya jelas: menghadirkan **ruang kerja pribadi (personal workspace)** yang cepat dibuka, ringan diakses dari ponsel dengan koneksi pas-pasan, dan tidak memaksa pengguna mendaftar jika hanya ingin mencatat tugas harian.
+Banyak aplikasi catatan dan manajemen tugas mewajibkan proses pendaftaran (*sign-up*) yang berbelit-belit, verifikasi email berlapis, atau unduhan aplikasi native berukuran puluhan megabyte sebelum pengguna dapat mencatat satu butir daftar belanja atau tugas harian. Di sisi lain, bagi pengguna di wilayah dengan sinyal internet yang tidak selalu stabil, ketergantungan pada koneksi jaringan terus-menerus sering kali membuat aplikasi gagal dibuka saat dibutuhkan.
 
----
+Dari identifikasi masalah tersebut, saya menetapkan keputusan rekayasa dasar:
+1. **Pemisahan Lapisan Akses:** Pengguna harus bisa langsung menggunakan aplikasi seketika tanpa login (*Zero-Friction Guest Mode*).
+2. **Penyimpanan Lokal Sebagai Prioritas Utama:** Semua mutasi data awal disimpan di penyimpanan peramban klien terlebih dahulu sebelum memerlukan jaringan.
+3. **PWA Standar W3C:** Menggunakan Progressive Web App agar aplikasi dapat diinstal ke layar beranda (*homescreen*) Android, iOS, maupun desktop dengan ukuran sangat ringan.
 
-## Arsitektur Teknis LifeHub AI
-
-Dalam mengembangkan LifeHub AI sebagai *solo dev*, saya memilih tumpukan teknologi modern yang mengutamakan kecepatan dan skalabilitas:
-
-1. **Frontend Core:** JavaScript modern dengan pendekatan modular berbasis komponen UI responsif.
-2. **Styling Engine:** Tailwind CSS untuk tata letak antarmuka mobile-first yang presisi dan minim ukuran CSS akhir.
-3. **Backend & Auth:** Supabase (PostgreSQL terkelola) untuk manajemen sesi pengguna terenkripsi dan sinkronisasi cloud real-time.
-4. **Platform Delivery:** Progressive Web App (PWA) dengan Service Worker dan Web App Manifest standar.
+Spesifikasi produk dan tangkapan layar antarmuka dapat dilihat pada [Katalog Proyek LifeHub AI](/proyek/lifehub-ai). Di artikel ini, saya membedah implementasi kode dan tantangan teknisnya.
 
 ---
 
-## Tiga Fitur Kunci yang Saya Implementasikan
+## Implementasi Teknis: Zero-Friction Guest Mode
 
-### 1. Zero-Friction Guest Mode (Mode Tamu)
-Salah satu prinsip UX penting di LifeHub AI adalah kemudahan akses pertama kali. Saat pengguna membuka situs, mereka langsung diarahkan ke dasbor aktif melalui penyimpanan lokal terenkripsi (*IndexedDB/LocalStorage*). Jika pengguna ingin menyimpan datanya di cloud agar bisa diakses dari laptop, mereka cukup mengaktifkan integrasi akun Supabase kapan saja.
+Untuk mewujudkan mode tamu yang mulus, saya merancang struktur penyimpanan klien berbasis *browser storage* terstruktur:
 
-### 2. Kapabilitas Offline Progressive Web App (PWA)
-Saya mengonfigurasi Service Worker untuk menyimpan cache aset statis (HTML, bundle JS, icon, CSS). Ketika pengguna berada di area dengan sinyal internet tidak stabil (misalnya di pedesaan atau dalam perjalanan), aplikasi tetap dapat dibuka seketika layaknya aplikasi native Android atau iOS.
+- Saat pertama kali membuka aplikasi, sebuah sesi unik lokal dibuat secara otomatis tanpa meminta kredensial apa pun.
+- Objek tugas (*tasks*), catatan kilat (*notes*), dan catatan pengeluaran (*finance logs*) disimpan dalam format JSON terstruktur di memori lokal peramban.
+- Seluruh operasi *Create, Read, Update, Delete (CRUD)* dieksekusi secara instan di sisi klien dengan waktu respons sub-10 milidetik, tanpa latensi panggilan API server.
 
-### 3. Dashboard Cerdas Terintegrasi
-Dashboard LifeHub AI menyatukan tiga fungsi esensial:
-- **Task Management:** Penjadwalan aktivitas dengan penanda prioritas tinggi, sedang, dan rendah.
-- **Smart Notes:** Ruang menulis catatan cepat dengan pencarian instan.
-- **Finance Overview:** Catatan pemasukan dan pengeluaran sederhana untuk membantu budgeting harian.
+Keuntungan terbesar pendekatan ini adalah pengguna dapat langsung merasakan nilai fungsional aplikasi sejak detik pertama, sekaligus memastikan privasi data tetap berada di perangkat pengguna selama mode tamu aktif.
 
 ---
 
-## Tantangan & Pelajaran sebagai Solo Developer
+## Integrasi Supabase Auth & Migrasi Data
 
-Membangun produk dari nol sendirian melatih saya memikirkan seluruh siklus rekayasa perangkat lunak:
-- **State Management:** Memastikan sinkronisasi antara data lokal saat offline dan data cloud saat online tidak memicu konflik penulisan (*data collision*).
-- **Core Web Vitals:** Menjaga waktu First Contentful Paint (FCP) di bawah 1 detik dan Cumulative Layout Shift (CLS) mendekati nol.
-- **Desain Antarmuka:** Menyeimbangkan tampilan minimalis agar tidak membuat pengguna kewalahan (*cognitive overload*).
+Mode tamu sangat cepat, tetapi memiliki keterbatasan: data akan hilang jika pengguna menghapus riwayat peramban atau ingin membuka catatan dari laptop yang berbeda. Solusinya adalah menyediakan opsi sinkronisasi awan (*cloud sync*) opsional menggunakan **Supabase**.
 
-Ke depan, saya sedang mengeksplorasi penambahan asisten cerdas berbasis AI di LifeHub AI untuk membantu pengguna merangkum catatan rapat dan menyusun jadwal harian secara otomatis.
+Tantangan rekayasa yang muncul adalah: *Bagaimana memindahkan data yang sudah dibuat pengguna saat mode tamu ke akun Supabase tanpa terjadi duplikasi atau data hilang?*
+
+Alur logika migrasi yang saya terapkan:
+1. Ketika pengguna menekan tombol *Sinkronkan Akun*, alur Supabase Auth (email dan kata sandi terenkripsi) dijalankan.
+2. Setelah sesi Supabase diverifikasi berhasil (*session token* aktif), sebuah fungsi sinkronisasi membaca *state* data lokal mode tamu.
+3. Data lokal tersebut dipetakan ke baris tabel PostgreSQL di Supabase dengan menyematkan \`user_id\` pengguna yang bersangkutan.
+4. Flag sinkronisasi ditandai sukses, dan aplikasi beralih ke mode sinkronisasi berkala real-time. Jika pengguna kemudian *log out*, data cloud tetap tersimpan aman di server Supabase.
+
+---
+
+## Konfigurasi Progressive Web App (PWA) untuk Akses Offline
+
+Agar LifeHub AI dapat dibuka layaknya aplikasi native, saya mengonfigurasi dua berkas inti standar PWA:
+
+1. **Web App Manifest (\`manifest.json\`):**  
+   Mendeklarasikan metadata aplikasi: nama aplikasi, ikon beresolusi tinggi, tema warna antarmuka (\`theme_color\`), dan mode tampilan \`standalone\` agar browser chrome bar tersembunyi saat dibuka dari layar beranda ponsel.
+2. **Service Worker Caching:**  
+   Service worker didaftarkan untuk mencache aset-aset statis inti (*application shell*): berkas HTML, bundle JavaScript terkompresi, CSS Tailwind, dan ikon aset. Ketika pengguna membuka aplikasi di area blank-spot tanpa internet, service worker langsung menyajikan app shell dari cache lokal, sehingga dasbor tugas tetap terbuka tanpa layar putih (*blank page*).
+
+---
+
+## Keterbatasan Sistem Saat Ini & Pelajaran Rekayasa
+
+Sebagai pengembang mandiri yang membangun platform ini secara mandiri, saya menyadari sejumlah keterbatasan teknis yang masih perlu disempurnakan:
+- **Penyelesaian Konflik Multi-Perangkat:** Jika pengguna mengedit catatan yang sama dari dua perangkat berbeda saat salah satu perangkat offline, sistem saat ini masih mengandalkan prinsip *last-write-wins* sederhana, yang berpotensi menimpa revisi catatan sebelumnya.
+- **Batasan Penyimpanan Gambar:** Saat ini catatan di LifeHub AI difokuskan pada teks ringkas dan belum mendukung unggahan berkas media besar demi menjaga performa penyimpanan Supabase tetap hemat.
+
+Membangun LifeHub AI dari nol memberi saya pelajaran berharga: arsitektur perangkat lunak yang baik bukan tentang menambahkan sebanyak mungkin fitur, melainkan tentang bagaimana menyusun sistem yang handal, cepat diakses, dan menyelesaikan masalah nyata penggunanya.
     `,
   },
   {
     id: 3,
     slug: 'arsitektur-nexus-ai-office-kantor-ai-multi-agent',
-    title: 'NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent',
+    title: 'NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent dan Shared Workspace',
     excerpt:
-      'Eksplorasi arsitektur sistem cerdas: bagaimana multi-agent AI otonom saling berkoordinasi menyelesaikan alur kerja kompleks dalam satu ruang kerja digital terpadu.',
+      'Riset arsitektur sistem cerdas: membandingkan alur sekuensial dengan paradigma shared workspace pada multi-agent AI, prototipe visual dashboard, dan peta jalan pengembangannya.',
     category: 'Riset & Eksplorasi AI',
     publishedDate: '2026-10-13',
-    lastModified: '2026-10-17',
+    lastModified: '2026-11-20',
     readTime: '7 menit',
     author: {
       name: 'Reski Setiawan',
       role: 'System Concept Architect',
-      location: 'Jawa Barat, Indonesia',
+      location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
       'NEXUS AI OFFICE',
-      'NEXUS Kantor AI',
-      'Reski Setiawan NEXUS AI',
-      'Multi-Agent System AI',
+      'Multi-Agent Architecture',
       'Shared Workspace AI',
-      'Arsitektur AI Agent',
-      'Orkestrasi AI Indonesia',
+      'Orkestrasi AI Agent',
+      'Konsep Sistem Cerdas',
+      'Prototipe Antarmuka AI',
+      'Riset Kecerdasan Buatan',
     ],
     coverImage: '/images/articles/nexus-ai-office.webp',
     content: `
-## Mengapa Konsep "Kantor AI" Diperlukan?
+## Masalah pada Alur Multi-Agent Konvensional
 
-Perkembangan teknologi model bahasa besar (LLM) telah membawa AI dari sekadar chatbot tanya-jawab satu arah menjadi entitas cerdas yang mampu bertindak (*agentic workflows*). Namun, ketika sebuah tugas membutuhkan kolaborasi majemuk—misalnya riset data, perencanaan taktis, penulisan kode, dan evaluasi hasil—satu prompt tunggal sering kali kewalahan atau menghasilkan halusinasi.
+Perkembangan teknologi model bahasa besar (LLM) telah mendorong evolusi kecerdasan buatan dari sekadar asisten tanya-jawab satu arah menjadi agen otonom yang mampu mengeksekusi instruksi multitahap (*agentic workflows*). Namun, dalam menangani tugas yang kompleks—seperti riset komprehensif, penyusunan draf arsitektur, verifikasi kode, dan audit sintaks—penggunaan satu prompt tunggal sering kali menghasilkan halusinasi informasi atau kehilangan konteks.
 
-Dari sini lahirlah konsep **NEXUS AI OFFICE** (atau sering saya sebut **NEXUS Kantor AI**). Proyek ini adalah inisiatif riset arsitektural yang saya kembangkan untuk menjawab pertanyaan: *Bagaimana jika beberapa AI agent spesialis bekerja bersama di dalam satu "kantor digital" terpadu dengan peran terbagi secara tegas?*
+Solusi konvensional yang sering digunakan saat ini adalah menghubungkan beberapa agent secara berantai sekuensial ($A \rightarrow B \rightarrow C$). Dalam sistem rantai ini, output dari Agent A menjadi input bagi Agent B, dan seterusnya.
 
----
+Berdasarkan pengamatan dan riset arsitektural yang saya lakukan, metode rantai sekuensial ini memiliki dua kelemahan mendasar:
+1. **Distorsi Konteks Akumulatif:** Seperti permainan pesan berbisik, instruksi asli dari pengguna sering kali terdistorsi saat mencapai agent di ujung rantai.
+2. **Latensi Tinggi (*Blocking Bottleneck*):** Agent C tidak dapat bekerja sama sekali sebelum Agent B menyelesaikan tugasnya secara penuh, menyebabkan inefisiensi waktu pemrosesan secara drastis.
 
-## Filosofi Shared Workspace pada Multi-Agent
-
-Pada sistem konvensional, agent sering kali berkomunikasi secara berantai (rantai sekuensial $A \rightarrow B \rightarrow C$). Kelemahan metode ini adalah konteks awal sering terdistorsi saat tiba di ujung rantai.
-
-Dalam **NEXUS AI OFFICE**, saya mengusulkan arsitektur **Shared Workspace (Ruang Kerja Terbagi)**:
-1. **Central Context Board:** Semua artefak, instruksi kerja, dan temuan disimpan di satu papan kerja bersama yang dapat dibaca oleh seluruh agent sesuai izin aksesnya.
-2. **Specialized Role Nodes:** Agent dibagi berdasarkan peran netral:
-   - *Node Analisis & Perencanaan:* Membedah instruksi pengguna menjadi langkah kerja modular.
-   - *Node Eksekusi & Riset:* Mengumpulkan data dan menyusun draf implementasi.
-   - *Node Verifikasi & Audit:* Memeriksa kesalahan logika, bug kode, atau ketidaksesuaian fakta sebelum hasil akhir diserahkan.
-3. **Event-Driven Synchronization:** Setiap perubahan pada workspace memicu notifikasi berbasis event (*pub/sub*) ke node terkait, meminimalkan latensi tunggu.
+Dari evaluasi permasalahan inilah saya menggagas inisiatif riset **NEXUS AI OFFICE** (atau sering saya sebut **NEXUS Kantor AI**). Deskripsi showcase proyek dapat dilihat pada [Katalog Proyek NEXUS AI OFFICE](/proyek/nexus-ai-office).
 
 ---
 
-## Implementasi Visual & Skema Antarmuka
+## Paradigma Shared Workspace: Ruang Kerja Bersama Multi-Agent
 
-Untuk menguji kelayakan konsep ini, saya merancang antarmuka dashboard monitoring interaktif menggunakan **Vite, React, dan Tailwind CSS**. Dashboard ini memvisualisasikan:
-- Status aktif masing-masing agent (*Idle, Thinking, Collaborating, Reviewing*).
-- Log transaksi pesan antar-node secara transparan.
-- Pratinjau artefak yang sedang dikerjakan bersama secara real-time.
+Alih-alih mengalirkan konteks secara berantai dari satu agen ke agen lain, konsep **NEXUS AI OFFICE** mengusulkan arsitektur **Shared Workspace (Ruang Kerja Terbagi)** yang terpusat.
+
+Filosofi dasarnya memodelkan ruang kerja kantor nyata di dunia fisik:
+- **Central Context Board (Papan Kerja Bersama):** Semua tujuan proyek (*goals*), berkas masukan pengguna, artefak draf kerja, dan log temuan disimpan di satu papan kerja sentral yang dapat dibaca bersama.
+- **Node Agen Spesialis:** Agen dibagi ke dalam beberapa peran yang tegas:
+  - *Node Analisis & Perencana (Planner):* Membedah instruksi pengguna menjadi subtugas modular dan menaruhnya di papan kerja.
+  - *Node Eksekutor & Riset (Worker):* Mengambil subtugas terbuka, mengumpulkan referensi, dan memperbarui draf kerja di papan bersama.
+  - *Node Verifikasi & Audit (Auditor):* Memeriksa kesesuaian draf terhadap batasan awal, mendeteksi potensi bug logika, dan memberikan masukan revisi.
+- **Sinkronisasi Berbasis Event (*Pub/Sub*):** Setiap pembaruan status di papan kerja memicu notifikasi event secara asinkron ke node yang berkepentingan, sehingga beberapa agen dapat bekerja secara paralel tanpa saling mengunci.
 
 ---
 
-## Status dan Arah Eksplorasi Lanjutan
+## Status Implementasi Saat Ini: Prototipe Visual Dashboard
 
-Sebagai proyek riset yang saya jalankan di samping studi PPLG di SMKN 1 Talaga, NEXUS AI OFFICE saat ini berada pada tahap **perancangan arsitektur dan simulasi konsep visual**. Proyek ini membantu saya mendalami:
-- Prinsip orkestrasi model AI terkini.
-- Optimalisasi alokasi *token context window* agar hemat komputasi.
-- Desain antarmuka sistem multi-node yang intuitif bagi manusia (*Human-in-the-Loop*).
+Sebagai pengembang mandiri yang menjalankan proyek riset ini di sela-sela studi kejuruan PPLG di SMKN 1 Talaga, penting bagi saya untuk bersikap jujur dan transparan mengenai apa yang sudah nyata dibangun dan apa yang masih berstatus konsep:
 
-Saya sangat antusias melihat bagaimana konsep ruang kerja cerdas ini akan mendefinisikan cara manusia dan agen AI berkolaborasi di masa depan.
+1. **Yang Sudah Diimplementasikan:**  
+   Saya telah membangun **prototipe dashboard antarmuka visual interaktif** menggunakan tumpukan teknologi modern: **Vite, React, dan Tailwind CSS**. Prototipe ini berhasil memvisualisasikan:
+   - Status pemantauan siklus kerja agent secara transparan (*Idle, Thinking, Collaborating, Reviewing*).
+   - Log simulasi aliran pesan antar-node agen secara real-time.
+   - Antarmuka papan pratinjau artefak kerja bersama yang responsif di berbagai ukuran layar.
+2. **Manfaat Prototipe Saat Ini:**  
+   Prototipe antarmuka ini membantu memvalidasi bagaimana manusia (*Human-in-the-Loop*) dapat mengawasi, menginterupsi, atau menyetujui tindakan yang diambil oleh sistem agen otonom sebelum hasil akhir diserahkan.
+
+---
+
+## Batasan Teknis dan Peta Jalan Riset Lanjutan
+
+Saya membedakan secara tegas antara simulasi antarmuka saat ini dengan implementasi runtime produksi penuh:
+- **Orkestrasi Runtime API:** Pengikatan langsung ke API model bahasa besar komersial dengan penanganan token context window dinamis saat ini masih berada dalam tahap rancangan arsitektur dan belum diimplementasikan secara live pada server produksi.
+- **Basis Data Vektor Persisten:** Penyimpanan memori jangka panjang (*long-term vector memory*) untuk melacak konteks lintas proyek merupakan target pada peta jalan riset tahap berikutnya.
+
+NEXUS AI OFFICE menjadi laboratorium pembelajaran yang sangat berharga bagi saya untuk mendalami prinsip sistem terdistribusi, desain antarmuka komputasi cerdas, dan etika kolaborasi antara manusia dan agen kecerdasan buatan.
     `,
   },
   {
@@ -435,213 +452,224 @@ SEO di masa kini bukan tentang trik atau manipulasi kata kunci. Kunci utama agar
   {
     id: 7,
     slug: 'siapa-reski-setiawan-profil-software-engineer-web-developer',
-    title: 'Siapa Reski Setiawan? Profil Software Engineer Muda dan Web Developer Asal Jawa Barat',
+    title: 'Siapa Reski Setiawan? Filosofi Kerja, Motivasi, dan Perjalanan Rekayasa Perangkat Lunak',
     excerpt:
-      'Menjawab pertanyaan "Siapa Reski Setiawan?": profil lengkap software engineer dan web developer asal Jawa Barat, lulusan SMPN 1 Talaga, siswa PPLG SMKN 1 Talaga, pembuat LifeHub AI, serta praktisi IoT & Cybersecurity.',
+      'Mengenal sudut pandang dan prinsip kerja Reski Setiawan: motivasi memilih software engineering, filosofi membangun produk digital yang bermanfaat, dan integritas pengembang mandiri.',
     category: 'Profil & Karir',
     publishedDate: '2026-10-20',
-    lastModified: '2026-10-21',
+    lastModified: '2026-11-20',
     readTime: '6 menit',
     author: {
       name: 'Reski Setiawan',
       role: 'Software Engineer & Web Developer',
-      location: 'Jawa Barat, Indonesia',
+      location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
       'Siapa Reski Setiawan',
-      'Reski Setiawan',
       'Reski Setiawan Profil',
-      'Reski Setiawan Software Engineer',
-      'Reski Setiawan Web Developer',
-      'Reski Setiawan SMPN 1 Talaga',
-      'Reski Setiawan SMKN 1 Talaga',
-      'Reski Setiawan PPLG',
-      'Reski Setiawan LifeHub AI',
-      'Reski Setiawan Arduino ESP',
-      'Reski Setiawan Cybersecurity',
+      'Filosofi Reski Setiawan',
+      'Software Engineer Majalengka',
+      'Motivasi Belajar Coding',
+      'Prinsip Rekayasa Perangkat Lunak',
+      'Pengembang Web Mandiri',
       'PixelForgeDev',
     ],
     coverImage: '/images/articles/profil-developer.webp',
     content: `
-## Siapa Sebenarnya Reski Setiawan?
+## Mengapa Saya Memilih Rekayasa Perangkat Lunak?
 
-**Reski Setiawan** adalah seorang Software Engineer dan Web Developer muda berkebangsaan Indonesia yang berdomisili di Talaga, Majalengka, Jawa Barat. Ia merupakan alumni **SMP Negeri 1 Talaga (lulusan 2026)** dan saat ini tercatat sebagai siswa aktif kelas 10 di **SMKN 1 Talaga** pada Program Keahlian **Pengembangan Perangkat Lunak dan Gim (PPLG / Rekayasa Perangkat Lunak)**.
+Ketika banyak orang bertanya apa yang mendorong saya mendalami dunia teknologi sejak usia muda, jawaban saya selalu berakar pada satu hal sederhana: **daya cipta tanpa batas**. 
 
-Sebagai pengembang mandiri (*solo developer*), Reski Setiawan memfokuskan dedikasinya pada rekayasa web modern berkinerja tinggi, aplikasi produktif Progressive Web Apps (PWA), eksplorasi IoT mikrokontroler (Arduino & ESP), serta keamanan siber (*cybersecurity*).
+Di dunia rekayasa perangkat lunak (*software engineering*), sebuah laptop sederhana dan sambungan internet cukup untuk merancang alat yang dapat mempermudah pekerjaan sehari-hari. Berdomisili di Talaga, sebuah kota kecamatan di Kabupaten Majalengka, Jawa Barat, tidak menjadi penghalang untuk mempelajari standar teknologi global. Melalui baris kode, jarak geografis menjadi tidak relevan; yang menentukan adalah kualitas logika, ketekunan belajar, dan dampak nyata dari solusi yang dihadirkan.
 
----
-
-## Disambiguasi: Mengenal Reski Setiawan Software Engineer
-
-Di mesin pencari, nama *"Reski Setiawan"* dapat merujuk ke beberapa individu dengan latar belakang profesi yang berbeda di berbagai kota di Indonesia. Untuk menegaskan identitas entitas resmi:
-
-- **Nama Resmi:** Reski Setiawan (juga dikenal dengan nama alias pengembang *PixelForgeDev*).
-- **Profesi Utama:** Software Engineer, Web Developer, dan Inisiator Produk Digital.
-- **Institusi Pendidikan:** Lulusan SMPN 1 Talaga (2026) & Siswa SMKN 1 Talaga, Kabupaten Majalengka, Jawa Barat (Konsentrasi PPLG / RPL).
-- **Website & Portofolio Resmi:** [https://reskisetiawan-dev.my.id](https://reskisetiawan-dev.my.id)
-- **Kanal Media Sosial Terverifikasi:** Instagram [@qariol](https://www.instagram.com/qariol) dan TikTok [@nexus_office3](https://www.tiktok.com/@nexus_office3).
-
-Identitas ini membedakan Reski Setiawan dari praktisi lain yang memiliki kemiripan nama di platform publik.
+Informasi biodata formal dan riwayat institusi pendidikan saya dapat dilihat langsung pada halaman [Profil Resmi Reski Setiawan](/profil). Di artikel ini, saya ingin membagikan prinsip kerja dan sudut pandang yang mendasari setiap proyek yang saya kerjakan.
 
 ---
 
-## Proyek dan Karya Nyata Reski Setiawan
+## Filosofi Kerja: Membangun untuk Dipakai, Bukan Sekadar Tren
 
-Reski Setiawan telah merancang dan membangun sejumlah inisiatif teknologi nyata:
+Dalam ekosistem pengembangan web saat ini, godaan terbesar seorang pengembang adalah terjebak dalam *hype* teknologi baru: menggunakan framework yang paling rumit hanya demi terlihat canggih, atau menambahkan animasi visual berlebihan yang justru memperlambat perangkat pengguna.
 
-1. **LifeHub AI (https://lifehub-ai.my.id/)**  
-   Platform personal workspace produktif yang menggabungkan task management, smart notes, dan micro-financial tracker dengan mode tamu tanpa batas dan kemampuan offline PWA.
-
-2. **NEXUS AI OFFICE (NEXUS Kantor AI)**  
-   Eksplorasi arsitektur sistem kerja cerdas yang memodelkan kolaborasi agen kecerdasan buatan (multi-agent orchestration) dalam menyelesaikan alur kerja digital.
-
-3. **IoT Smart Systems (Arduino & ESP)**  
-   Eksperimen mikrokontroler dan sistem tertanam untuk otomasi fisik dan sensor cerdas nirkabel yang dibangun sejak bangku awal kelas 9 SMP.
+Saya memegang teguh tiga prinsip dasar dalam merancang perangkat lunak:
+1. **Mengutamakan Kebutuhan Pengguna Nyata:** Setiap aplikasi yang saya bangun berawal dari masalah friksi harian. Misalnya, saat membangun platform produktivitas, fokus utama saya adalah bagaimana pengguna dapat membuka aplikasi secepat mungkin tanpa dipaksa mengisi formulir pendaftaran yang panjang.
+2. **Efisiensi Sumber Daya & Kecepatan Akses:** Perangkat lunak yang baik harus dapat diakses dengan mulus di ponsel berspesifikasi rendah dengan jaringan internet terbatas. Oleh karena itu, saya selalu memperhatikan ukuran bundle aset, performa muat awal (*First Contentful Paint*), dan kemudahan navigasi.
+3. **Kode yang Bersih dan Terpelihara (*Maintainability*):** Kode bukan hanya ditulis untuk dimengerti oleh mesin hari ini, melainkan harus mudah dibaca, diuji, dan diperbarui oleh manusia di kemudian hari.
 
 ---
 
-## Keahlian Teknis dan Kredensial Resmi
+## Evolusi Pola Pikir: Dari Mikrokontroler ke Aplikasi Web Modern
 
-Dalam membangun solusi perangkat lunak, Reski Setiawan menguasai ekosistem pengembangan modern:
-- **Frontend & Web:** HTML5 Semantik, CSS3 modern, JavaScript (ES6+), React, Vite, Tailwind CSS, PWA.
-- **Backend & Database:** PHP, Laravel, Supabase, Firebase Realtime Database.
-- **Kredensial Industri:** Memiliki sertifikasi resmi dari lembaga global ternama seperti **Fortinet Training Institute** (NSE 3 Cybersecurity & FortiGate 7.6 Operator), **Cisco Networking Academy** (Cybersecurity), **Dicoding Indonesia** (Dasar AI), **Google & Coursera** (Digital Marketing), **IBM SkillsBuild** (Python for Data Science, AI & Development), dan **freeCodeCamp** (Responsive Web Design).
+Pendekatan rekayasa saya banyak dipengaruhi oleh pengalaman awal belajar mikrokontroler hardware (**Arduino** dan **ESP32/ESP8266**) saat duduk di bangku kelas 9 SMP. 
 
-Dengan fondasi teknis yang kuat dan karya yang terverifikasi, Reski Setiawan terus aktif memajukan inovasi perangkat lunak sejak jenjang pendidikan vokasi.
+Pada mikrokontroler, memori komputasi (*RAM*) sangat terbatas—sering kali hanya beberapa kilobyte. Jika pengembang boros alokasi memori atau salah menyusun loop logika, perangkat akan langsung *crash* atau *hang*. Kebiasaan berhitung hemat memori di tingkat perangkat keras fisik ini membentuk insting saya ketika beralih ke rekayasa perangkat lunak web modern:
+- Saya terbiasa memikirkan efisiensi alur data sebelum mulai mengoding.
+- Saya memprioritaskan keamanan siber sejak awal (*security by design*), memahami bagaimana data dikirim melalui protokol jaringan, dan menerapkan prinsip enkripsi dasar.
+- Saya melihat teknologi web bukan sekadar tampilan visual, melainkan sebuah sistem terdistribusi yang harus tangguh menghadapi kegagalan jaringan.
+
+---
+
+## Disambiguasi dan Komitmen Kejujuran Profesional
+
+Di era digital, nama "Reski Setiawan" dapat merujuk ke berbagai individu di berbagai bidang. Untuk menegaskan identitas profesional saya:
+- **Identitas Pengembang:** Reski Setiawan (sering menggunakan alias *PixelForgeDev* di platform pengembang).
+- **Domain Portofolio Resmi:** [https://reskisetiawan-dev.my.id](https://reskisetiawan-dev.my.id).
+- **Prinsip Integritas:** Saya berkomitmen untuk hanya menampilkan proyek, teknologi, dan sertifikasi yang benar-benar saya kerjakan dan pahami sendiri. Saya tidak pernah mengklaim peran yang tidak saya jalankan atau menambahkan metrik palsu. Seluruh katalog proyek dapat dijelajahi di [Katalog Karya Digital](/proyek), dan jalur komunikasi terbuka melalui [Kontak Resmi](/kontak).
+
+Bagi saya, reputasi seorang software engineer dibangun di atas konsistensi karya nyata yang dapat diuji secara publik, kejujuran dalam mengakui batasan kemampuan saat ini, dan kemauan tanpa henti untuk terus belajar.
     `,
   },
   {
     id: 8,
     slug: 'faq-reski-setiawan-pendidikan-proyek-keahlian',
-    title: 'FAQ Reski Setiawan: Pertanyaan Populer Seputar Profil, Pendidikan, dan Proyek',
+    title: 'FAQ Reski Setiawan: Pertanyaan Umum Seputar Keahlian, Status, dan Proyek',
     excerpt:
-      'Daftar tanya jawab resmi mengenai Reski Setiawan: status pendidikan di SMKN 1 Talaga, karya LifeHub AI, riset IoT & mikrokontroler, serta sertifikasi keahlian teknologi.',
+      'Jawaban ringkas dan faktual atas pertanyaan umum mengenai Reski Setiawan: status pendidikan kejuruan di SMKN 1 Talaga, portofolio LifeHub AI, keahlian teknologi, dan kontak resmi.',
     category: 'Profil & Karir',
     publishedDate: '2026-10-20',
-    lastModified: '2026-10-21',
+    lastModified: '2026-11-20',
     readTime: '5 menit',
     author: {
       name: 'Reski Setiawan',
       role: 'Software Engineer & Web Developer',
-      location: 'Jawa Barat, Indonesia',
+      location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
       'FAQ Reski Setiawan',
       'Tanya Jawab Reski Setiawan',
-      'Reski Setiawan Sekolah Di Mana',
-      'Reski Setiawan SMPN 1 Talaga',
-      'Reski Setiawan SMKN 1 Talaga',
-      'Reski Setiawan PPLG',
-      'LifeHub AI Reski Setiawan',
-      'Sertifikat Reski Setiawan',
+      'Reski Setiawan Sekolah',
+      'Status Reski Setiawan',
+      'Portofolio Reski Setiawan',
+      'Keahlian Reski Setiawan',
+      'Kontak Reski Setiawan',
     ],
-    coverImage: '/images/articles/pplg-smk-learning.webp',
+    coverImage: '/images/articles/seo-knowledge-graph.webp',
     content: `
 ## Tanya Jawab Resmi Seputar Reski Setiawan
 
-Berikut adalah jawaban atas pertanyaan-pertanyaan yang paling sering diajukan mengenai profil, latar belakang, dan karya **Reski Setiawan**:
+Halaman ini menyajikan jawaban ringkas, spesifik, dan faktual atas pertanyaan yang paling sering diajukan seputar identitas, status pendidikan, teknologi yang dikuasai, dan karya digital **Reski Setiawan**:
 
 ---
 
-## Apa Profesi dan Fokus Utama Reski Setiawan?
-
-**Reski Setiawan** adalah seorang Software Engineer dan Web Developer. Fokus keahliannya mencakup rekayasa aplikasi web modern menggunakan React, JavaScript, PHP, dan Laravel, arsitektur Progressive Web Apps (PWA), optimasi SEO berbasis entitas (Entity SEO / Generative Engine Optimization), sistem tertanam IoT (Arduino & ESP), serta integrasi kecerdasan buatan.
-
----
-
-## Di Mana Reski Setiawan Bersekolah dan Apa Jurusannya?
-
-Reski Setiawan adalah alumni **SMP Negeri 1 Talaga (lulusan 2026)** dan saat ini menempuh pendidikan vokasi di **SMKN 1 Talaga**, Kabupaten Majalengka, Jawa Barat. Ia mengambil Program Keahlian **Pengembangan Perangkat Lunak dan Gim (PPLG / Rekayasa Perangkat Lunak)** sebagai siswa kelas 10.
+### Q1: Apa fokus keahlian utama Reski Setiawan?
+**Jawaban:**  
+Fokus utama Reski Setiawan adalah rekayasa perangkat lunak web modern, mencakup pengembangan antarmuka menggunakan **React, Vite, JavaScript modern, dan Tailwind CSS**, backend dengan **PHP, Laravel, dan Supabase**, perancangan aplikasi **Progressive Web Apps (PWA)**, penerapan **SEO teknis & Schema.org semantik**, serta eksperimen otomasi perangkat keras berbasis **Arduino dan ESP (IoT)**.
 
 ---
 
-## Bagaimana Perjalanan Koding Reski Setiawan Bermula?
-
-Reski Setiawan mulai tertarik pada dunia komputasi sejak awal kelas 9 SMP melalui eksperimen mikrokontroler hardware berbasis Arduino dan modul ESP (Internet of Things). Dari pemahaman sirkuit dan firmware C++, ia memperluas eksplorasi ke ranah software engineering, arsitektur web modern, dan keamanan siber (cybersecurity).
-
----
-
-## Apa Saja Produk Digital yang Telah Dibuat oleh Reski Setiawan?
-
-Reski Setiawan telah mempublikasikan beberapa platform dan karya digital mandiri:
-- **LifeHub AI:** Aplikasi ruang kerja produktivitas mandiri yang dapat diakses di [https://lifehub-ai.my.id/](https://lifehub-ai.my.id/).
-- **NEXUS AI OFFICE:** Konsep dan rancangan ruang kerja kolaboratif berbasis agen AI.
-- **IoT & Microcontroller Systems:** Eksperimen hardware mikrokontroler berbasis Arduino dan ESP32/ESP8266 untuk otomasi sensor.
+### Q2: Di mana Reski Setiawan menempuh pendidikan saat ini?
+**Jawaban:**  
+Reski Setiawan adalah siswa aktif kelas 10 di **SMKN 1 Talaga**, Kabupaten Majalengka, Jawa Barat, pada Program Keahlian **Pengembangan Perangkat Lunak dan Gim (PPLG / RPL)**. Sebelumnya, ia menyelesaikan pendidikan menengah pertama di **SMP Negeri 1 Talaga (lulusan 2026)**. Dokumentasi studi lengkap dapat dilihat di [Halaman Pendidikan](/pendidikan).
 
 ---
 
-## Sertifikasi Resmi Apa Saja yang Dimiliki Reski Setiawan?
+### Q3: Apa itu platform LifeHub AI dan apakah dapat diakses secara publik?
+**Jawaban:**  
+**LifeHub AI** adalah platform ruang kerja produktivitas mandiri (*personal workspace*) yang dikembangkan oleh Reski Setiawan sebagai solo developer. Platform ini menyatukan manajemen tugas harian, catatan cerdas, dan pelacak keuangan mikro dengan keunggulan mode tamu (*guest mode*) tanpa login wajib dan kemampuan offline PWA. Platform ini berstatus live dan dapat diakses langsung di [https://lifehub-ai.my.id/](https://lifehub-ai.my.id/). Ulasan proyeknya tersedia di [Katalog Proyek LifeHub AI](/proyek/lifehub-ai).
 
-Reski Setiawan telah menyelesaikan dan memegang sertifikasi kredensial terverifikasi dari:
-1. **Fortinet Training Institute:** NSE 3 Certified in Cybersecurity dan FortiGate 7.6 Operator.
+---
+
+### Q4: Apa status inisiatif proyek NEXUS AI OFFICE?
+**Jawaban:**  
+**NEXUS AI OFFICE** adalah proyek eksplorasi arsitektur sistem cerdas yang saat ini berada pada tahap perancangan konsep dan prototipe dashboard visual interaktif. Proyek ini memodelkan bagaimana beberapa agen AI otonom dapat saling berkoordinasi di dalam satu *shared workspace*. Rincian konsepnya dapat dibaca di [Showcase Proyek NEXUS AI OFFICE](/proyek/nexus-ai-office).
+
+---
+
+### Q5: Sertifikasi resmi apa saja yang telah diverifikasi?
+**Jawaban:**  
+Reski Setiawan memegang 8 sertifikasi profesional resmi terverifikasi:
+1. **Fortinet:** Network Security Associate (NSE 3 Certified) dan FortiGate 7.6 Operator.
 2. **Cisco Networking Academy:** Introduction to Cybersecurity.
-3. **Dicoding Indonesia:** Belajar Dasar AI.
-4. **Google & Coursera:** The Fundamentals of Digital Marketing.
+3. **Dicoding Indonesia:** Belajar Dasar Pemrograman Web & Belajar Dasar AI.
+4. **freeCodeCamp:** Responsive Web Design Certification.
 5. **IBM SkillsBuild:** Python for Data Science, AI & Development.
-6. **freeCodeCamp:** Responsive Web Design Certification.
-7. **SoloLearn:** Python 3 Tutorial Course.
-5. **IBM SkillsBuild:** Python for Data Science, AI & Development.
-6. **freeCodeCamp:** Responsive Web Design Certification.
-7. **SoloLearn:** Python 3 Tutorial Course.
+6. **Google & Coursera:** The Fundamentals of Digital Marketing.
+7. **SoloLearn:** Python 3 Tutorial Course.  
+Bukti kredensial lengkap dapat ditinjau di [Halaman Kredensial & Sertifikat](/sertifikat).
 
 ---
 
-## Bagaimana Cara Mengakses Portofolio dan Menghubungi Reski Setiawan?
+### Q6: Apakah Reski Setiawan menerima jasa pembuatan website?
+**Jawaban:**  
+Ya. Reski Setiawan menerima kerja sama pembuatan website untuk keperluan bisnis, UMKM, profil instansi, dan landing page performa tinggi melalui inisiatif studio web AURA GLOBAL. Informasi detail mengenai paket dan cakupan pekerjaan dapat dibaca di [Direktori Layanan Web](/layanan).
 
-Portofolio resmi Reski Setiawan dapat diakses langsung melalui domain utama **[https://reskisetiawan-dev.my.id](https://reskisetiawan-dev.my.id)**. Untuk komunikasi, diskusi proyek, atau kolaborasi teknis, Reski Setiawan dapat dihubungi melalui email \`reskisetiawan301210@gmail.com\` serta media sosial Instagram [@qariol](https://www.instagram.com/qariol).
+---
+
+### Q7: Bagaimana jalur resmi untuk menghubungi Reski Setiawan?
+**Jawaban:**  
+Untuk keperluan diskusi teknis, kerja sama proyek web, atau kolaborasi, Anda dapat menghubungi langsung melalui:
+- **Email:** \`reskisetiawan301210@gmail.com\`
+- **Instagram:** [@qariol](https://www.instagram.com/qariol)
+- **TikTok (Riset & Edukasi):** [@nexus_office3](https://www.tiktok.com/@nexus_office3)
+- **Formulir Pesan:** Tersedia di [Halaman Kontak Resmi](/kontak).
     `,
   },
   {
     id: 9,
     slug: 'cara-reski-setiawan-merancang-lifehub-ai-solo-developer',
-    title: 'Mengenal Peran Solo Developer: Cara Reski Setiawan Merancang LifeHub AI dari Nol',
+    title: 'Manajemen Produk Solo Developer: Bagaimana Saya Merancang dan Merilis LifeHub AI',
     excerpt:
-      'Catatan teknis Reski Setiawan dalam merancang, memprogram, dan meluncurkan platform LifeHub AI secara mandiri sebagai siswa vokasi PPLG SMKN 1 Talaga.',
+      'Metodologi kerja mandiri Reski Setiawan dalam merancang LifeHub AI: menentukan batasan fitur MVP, desain antarmuka rendah beban kognitif, dan kedisiplinan deployment.',
     category: 'Studi Kasus Produk',
     publishedDate: '2026-10-20',
-    lastModified: '2026-10-20',
+    lastModified: '2026-11-20',
     readTime: '6 menit',
     author: {
       name: 'Reski Setiawan',
-      role: 'Software Engineer & Web Developer',
-      location: 'Jawa Barat, Indonesia',
+      role: 'Solo Developer of LifeHub AI',
+      location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
-      'LifeHub AI Reski Setiawan',
-      'Solo Developer Reski Setiawan',
-      'Pengembangan LifeHub AI',
-      'Supabase PWA',
-      'Reski Setiawan Karya',
-      'Arsitektur Web Modern',
+      'Solo Developer Workflow',
+      'Merancang Produk Digital',
+      'LifeHub AI Solo Dev',
+      'Manajemen MVP',
+      'Desain Antarmuka Minimalis',
+      'Pengembangan Produk Mandiri',
     ],
     coverImage: '/images/articles/lifehub-ai.webp',
     content: `
-## Latar Belakang Pengembangan LifeHub AI
+## Menentukan Ruang Lingkup MVP: Melawan Godaan Feature Creep
 
-Sebagai seorang siswa jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) di SMKN 1 Talaga, **Reski Setiawan** mempraktikkan teori rekayasa perangkat lunak langsung ke dalam produk riil. Lahirlah **LifeHub AI** ([https://lifehub-ai.my.id/](https://lifehub-ai.my.id/)), sebuah platform produktivitas all-in-one yang dibangun secara mandiri (*solo developer*).
+Sebagai seorang solo developer yang membangun platform secara mandiri di samping tugas sekolah di SMKN 1 Talaga, tantangan terbesar bukanlah menulis baris kodenya, melainkan **menentukan apa yang TIDAK perlu dibuat**.
 
-Tujuan utama Reski Setiawan dalam membangun LifeHub AI adalah menciptakan platform kerja harian yang cepat, ringan, bebas distraksi, dan dapat diakses dari perangkat apa pun tanpa hambatan registrasi yang kaku.
+Saat merancang [LifeHub AI](https://lifehub-ai.my.id/), ada godaan besar untuk langsung memasukkan puluhan fitur canggih: kalender kompleks, integrasi email pihak ketiga, grafik analitik keuangan rumit, hingga asisten AI generatif. Namun, mencoba membuat terlalu banyak hal sekaligus sebagai pengembang tunggal adalah jalan tercepat menuju proyek yang terbengkalai (*burnout*).
 
----
+Saya menerapkan prinsip disiplin **Minimum Viable Product (MVP)**:
+- Saya membatasi rilis awal hanya pada tiga pilar fungsional paling penting: **manajemen tugas harian**, **catatan kilat**, dan **pelacak pengeluaran mikro**.
+- Fitur apa pun yang tidak berkontribusi langsung pada pencatatan cepat dalam kurun waktu kurang dari 30 detik saya coret dari daftar prioritas tahap awal.
+- Keputusan ini memungkinkan saya menyelesaikan prototipe fungsional dalam waktu terukur dan segera meluncurkannya ke domain publik untuk diuji coba langsung.
 
-## Arsitektur Teknis yang Dipilih oleh Reski Setiawan
-
-Dalam proses perancangannya, Reski Setiawan mengimplementasikan standar arsitektur perangkat lunak modern:
-
-1. **Progressive Web App (PWA) Standalone:**  
-   LifeHub AI dapat diinstal langsung ke perangkat seluler layaknya aplikasi native tanpa membebani penyimpanan perangkat, didukung oleh service worker untuk caching offline.
-
-2. **Guest Mode Tanpa Friksi:**  
-   Pengguna dapat langsung mengelola catatan dan daftar tugas sejak detik pertama membuka website tanpa harus mendaftarkan akun di awal.
-
-3. **Backend & Cloud Database:**  
-   Penyimpanan cloud terintegrasi dengan backend modern (Supabase) untuk sinkronisasi data yang aman dan terenkripsi saat pengguna ingin mencadangkan datanya.
+Ulasan sisi arsitektur dan konfigurasi PWA dapat dibaca secara terpisah pada artikel teknis [Studi Kasus Teknis LifeHub AI](/blog/membangun-lifehub-ai-personal-workspace-pwa).
 
 ---
 
-## Pembelajaran Utama bagi Pengembang Mandiri
+## Prinsip Desain Antarmuka: Minimalkan Beban Kognitif
 
-Melalui pembangunan LifeHub AI, Reski Setiawan membuktikan bahwa siswa vokasi tingkat awal mampu mengeksekusi siklus hidup pengembangan perangkat lunak (*software development life cycle*) secara utuh: mulai dari riset kebutuhan pengguna, perancangan antarmuka, penulisan logika kode, hingga tahap deployment dan pemeliharaan server produksi.
+Ketika pengguna membuka aplikasi produktivitas, mereka biasanya berada dalam kondisi terburu-buru: ingin segera mencatat ide yang terlintas di jalan, mengingat tugas yang harus diselesaikan sore hari, atau mencatat pengeluaran harian.
+
+Dari pemahaman tersebut, saya merancang antarmuka LifeHub AI dengan pedoman:
+1. **Akses Langsung ke Kolom Input:** Pengguna tidak boleh dipaksa mengklik lebih dari dua kali hanya untuk mulai mengetik tugas baru.
+2. **Hirarki Visual yang Bersih:** Menggunakan kontras tipografi yang jelas dan palet warna netral berbasis Tailwind CSS agar mata pengguna tidak cepat lelah saat membuka aplikasi berulang kali dalam sehari.
+3. **Responsivitas Ponsel yang Tangguh:** Karena sebagian besar pencatatan pribadi dilakukan dari genggaman ponsel, setiap tombol aksi dan area ketuk (*touch target*) disesuaikan dengan ergonomi jempol layar sentuh.
+
+---
+
+## Manajemen Waktu dan Disiplin Rilis
+
+Mengembangkan produk digital sebagai siswa SMK menuntut kedisiplinan manajemen waktu yang ketat. Di pagi hingga siang hari, energi saya dicurahkan untuk mengikuti kegiatan belajar kejuruan PPLG di SMKN 1 Talaga.
+
+Untuk menjaga keberlanjutan proyek tanpa mengorbankan nilai akademik:
+- Saya menerapkan sistem pencatatan *bug tracker* sederhana untuk mencatat masalah teknis yang ditemukan saat aplikasi digunakan sehari-hari.
+- Setiap sesi koding di malam hari dibatasi hanya untuk menyelesaikan satu tugas kecil terdefinisi (misalnya: merapikan transisi modal atau memperbaiki fungsi filter tanggal).
+- Menghindari perombakan kode massal (*refactor overload*) tanpa rencana pengujian yang jelas.
+
+---
+
+## Pelajaran Utama Menjadi Pengembang Mandiri
+
+Menjalani siklus pengembangan produk secara mandiri—mulai dari survei kebutuhan, pembuatan wireframe, penulisan kode frontend, konfigurasi database Supabase, hingga pemeliharaan DNS dan deployment server—memberikan pemahaman holistik tentang siklus hidup perangkat lunak (*software development lifecycle*).
+
+Pengalaman ini membuktikan bahwa batas antara pelajar dan praktisi industri bukanlah usia atau gelar, melainkan **kedisiplinan mengeksekusi ide menjadi produk riil yang berfungsi stabil dan bermanfaat bagi penggunanya**.
     `,
   },
 ]
