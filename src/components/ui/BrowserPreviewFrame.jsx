@@ -5,9 +5,14 @@ import './BrowserPreviewFrame.css'
 function BrowserPreviewFrame({
   title,
   imageSrc,
+  fallbackSrc,
   alt,
+  imgWidth = 1440,
+  imgHeight = 900,
   isConcept = false,
+  mediaStyle = 'browser',
   loading = 'lazy',
+  fetchPriority,
   aspectRatio = '16/10',
   minHeight = '220px',
   className = '',
@@ -16,6 +21,84 @@ function BrowserPreviewFrame({
   const [hasError, setHasError] = useState(false)
 
   const showImage = Boolean(imageSrc) && !hasError
+  const isWebp = typeof imageSrc === 'string' && imageSrc.endsWith('.webp')
+  const imgFallback = fallbackSrc || imageSrc
+
+  if (mediaStyle === 'mobile') {
+    return (
+      <div
+        className={`browser-preview-frame media-style-mobile ${className}`}
+        style={{ aspectRatio, minHeight }}
+      >
+        <div className="mobile-stage-backdrop">
+          {showImage ? (
+            <div className="mobile-device-shell">
+              <picture>
+                {isWebp && <source srcSet={imageSrc} type="image/webp" />}
+                <img
+                  src={imgFallback}
+                  alt={alt || `Tangkapan layar ${title}`}
+                  width={imgWidth}
+                  height={imgHeight}
+                  loading={loading}
+                  fetchPriority={fetchPriority}
+                  decoding={loading === 'eager' ? 'sync' : 'async'}
+                  className="mobile-device-img"
+                  onError={() => setHasError(true)}
+                />
+              </picture>
+            </div>
+          ) : (
+            <div className="browser-fallback-canvas">
+              <div className="canvas-center-content">
+                <div className="canvas-monogram">
+                  {title ? title.slice(0, 2).toUpperCase() : 'PR'}
+                </div>
+                <h4 className="canvas-title">{title}</h4>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    )
+  }
+
+  if (mediaStyle === 'photo') {
+    return (
+      <div
+        className={`browser-preview-frame media-style-photo ${className}`}
+        style={{ aspectRatio, minHeight }}
+      >
+        <div className="photo-stage-canvas">
+          {showImage ? (
+            <picture>
+              {isWebp && <source srcSet={imageSrc} type="image/webp" />}
+              <img
+                src={imgFallback}
+                alt={alt || `Foto ${title}`}
+                width={imgWidth}
+                height={imgHeight}
+                loading={loading}
+                fetchPriority={fetchPriority}
+                decoding={loading === 'eager' ? 'sync' : 'async'}
+                className="photo-stage-img"
+                onError={() => setHasError(true)}
+              />
+            </picture>
+          ) : (
+            <div className="browser-fallback-canvas">
+              <div className="canvas-center-content">
+                <div className="canvas-monogram">
+                  {title ? title.slice(0, 2).toUpperCase() : 'PR'}
+                </div>
+                <h4 className="canvas-title">{title}</h4>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div
@@ -37,20 +120,24 @@ function BrowserPreviewFrame({
           children
         ) : showImage ? (
           <div className="browser-screen-media">
-            <img
-              src={imageSrc}
-              alt={alt || `Tangkapan layar ${title}`}
-              width="1440"
-              height="900"
-              loading={loading}
-              className="browser-preview-img"
-              onError={() => setHasError(true)}
-            />
+            <picture>
+              {isWebp && <source srcSet={imageSrc} type="image/webp" />}
+              <img
+                src={imgFallback}
+                alt={alt || `Tangkapan layar ${title}`}
+                width={imgWidth}
+                height={imgHeight}
+                loading={loading}
+                fetchPriority={fetchPriority}
+                decoding={loading === 'eager' ? 'sync' : 'async'}
+                className="browser-preview-img"
+                onError={() => setHasError(true)}
+              />
+            </picture>
           </div>
         ) : isConcept ? (
           <NexusConceptVisual />
         ) : (
-          /* Fallback bersih bila gambar belum tersedia atau gagal dimuat */
           <div className="browser-fallback-canvas">
             <div className="canvas-center-content">
               <div className="canvas-monogram">

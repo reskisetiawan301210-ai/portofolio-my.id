@@ -1,0 +1,319 @@
+.omni-download-section {
+  margin-top: 2.5rem;
+}
+
+.omni-download-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.omni-download-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.omni-download-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-blue, #0284c7);
+  margin-bottom: 0.35rem;
+}
+
+.omni-download-title {
+  font-family: var(--font-heading, inherit);
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.omni-version-badge {
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--radius-pill, 9999px);
+  background: var(--accent-blue-soft, rgba(2, 132, 199, 0.08));
+  border: 1px solid var(--accent-blue-border, rgba(2, 132, 199, 0.25));
+  color: var(--accent-blue, #0284c7);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.omni-download-intro {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 68ch;
+}
+
+/* Coming soon & Invite boxes */
+.omni-coming-soon-box,
+.omni-invite-box {
+  padding: 1.4rem 1.5rem;
+  border-radius: 14px;
+  background: var(--bg-secondary, #f4f5f7);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.omni-coming-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-pill, 9999px);
+  background: #0f1115;
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.omni-coming-soon-box p,
+.omni-invite-text {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* 3 APK Cards Grid */
+.omni-apk-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.omni-apk-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+  padding: 1.35rem;
+  border-radius: 16px;
+  background: var(--bg-primary, #fbfbfb);
+  border: 1px solid var(--border-light);
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.omni-apk-card:hover {
+  border-color: var(--border-medium);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-subtle);
+}
+
+.omni-apk-recommended {
+  border-color: rgba(15, 17, 21, 0.35);
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 17, 21, 0.06);
+}
+
+.omni-apk-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.omni-apk-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.omni-apk-badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.omni-apk-badge.badge-primary {
+  background: #0f1115;
+  color: #ffffff;
+}
+
+.omni-apk-badge.badge-neutral {
+  background: var(--bg-secondary, #f4f5f7);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+}
+
+.omni-apk-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.omni-apk-desc {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.omni-apk-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.omni-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+
+.omni-meta-label {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.omni-meta-value {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.omni-sha-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.2rem;
+}
+
+.omni-sha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.omni-copy-btn {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent-blue, #0284c7);
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  background: var(--accent-blue-soft, rgba(2, 132, 199, 0.08));
+}
+
+.omni-copy-btn:hover {
+  background: rgba(2, 132, 199, 0.16);
+}
+
+.omni-sha-code {
+  display: block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  background: var(--bg-secondary, #f4f5f7);
+  padding: 0.45rem 0.55rem;
+  border-radius: 8px;
+  word-break: break-all;
+}
+
+.omni-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-pill, 9999px);
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.omni-download-btn.btn-primary {
+  background: #0f1115;
+  color: #ffffff;
+}
+
+.omni-download-btn.btn-primary:hover {
+  background: #232730;
+  transform: translateY(-1px);
+  color: #ffffff;
+}
+
+.omni-download-btn.btn-secondary {
+  background: #ffffff;
+  color: var(--text-primary);
+  border: 1px solid var(--border-medium);
+}
+
+.omni-download-btn.btn-secondary:hover {
+  border-color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+/* Guides */
+.omni-guide-callout {
+  padding: 1.35rem 1.5rem;
+  border-radius: 14px;
+  border-left: 4px solid var(--accent-blue, #0284c7);
+  background: var(--accent-blue-soft, rgba(2, 132, 199, 0.06));
+}
+
+.omni-guide-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+}
+
+.omni-guide-sub {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 0 0 0.55rem 0;
+}
+
+.omni-guide-list,
+.omni-install-steps {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.omni-install-guide {
+  padding: 1.35rem 1.5rem;
+  border-radius: 14px;
+  background: var(--bg-secondary, #f4f5f7);
+  border: 1px solid var(--border-light);
+}
+
+@media (max-width: 960px) {
+  .omni-apk-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .omni-guide-callout,
+  .omni-install-guide,
+  .omni-coming-soon-box {
+    padding: 1.1rem 1.15rem;
+  }
+}

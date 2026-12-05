@@ -145,7 +145,16 @@ function AboutPage() {
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', marginTop: '1rem' }}>
                     <div style={{ padding: '1.25rem', borderRadius: '12px', background: 'var(--bg-secondary)', border: '1px solid var(--border-light)' }}>
                       <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-                        1. <Link to="/proyek/lifehub-ai" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>LifeHub AI Workspace ↗</Link>
+                        1. <Link to="/proyek/omnisphere" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>OmniSphere ↗</Link>
+                      </h3>
+                      <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
+                        Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.
+                      </p>
+                    </div>
+
+                    <div style={{ padding: '1.25rem', borderRadius: '12px', background: 'var(--bg-secondary)', border: '1px solid var(--border-light)' }}>
+                      <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
+                        2. <Link to="/proyek/lifehub-ai" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>LifeHub AI Workspace ↗</Link>
                       </h3>
                       <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
                         Sebagai solo developer, saya merancang dan mengoperasikan platform personal workspace produktivitas yang menyatukan pencatatan tugas, catatan kilat, dan keuangan harian. Dilengkapi alur Supabase Cloud, Guest Mode tanpa login wajib, dan kapabilitas Progressive Web App (PWA).
@@ -154,16 +163,16 @@ function AboutPage() {
 
                     <div style={{ padding: '1.25rem', borderRadius: '12px', background: 'var(--bg-secondary)', border: '1px solid var(--border-light)' }}>
                       <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-                        2. <Link to="/proyek/iot-embedded-automation" style={{ color: 'var(--accent-orange)', textDecoration: 'none' }}>Lab IoT &amp; Embedded Systems ↗</Link>
+                        3. <Link to="/proyek/aleksa-robot-ai" style={{ color: 'var(--accent-orange)', textDecoration: 'none' }}>ALEKSA, Robot Asisten Suara AI ↗</Link>
                       </h3>
                       <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
-                        Eksplorasi mikrokontroler berbasis Arduino dan modul ESP (Internet of Things) sejak awal kelas 9 SMP untuk otomasi fisik, sensor telemetri nirkabel, dan fondasi logika firmware C++.
+                        Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.
                       </p>
                     </div>
 
                     <div style={{ padding: '1.25rem', borderRadius: '12px', background: 'var(--bg-secondary)', border: '1px solid var(--border-light)' }}>
                       <h3 style={{ fontSize: '1.05rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-                        3. <Link to="/proyek/nexus-ai-office" style={{ color: 'var(--accent-purple)', textDecoration: 'none' }}>NEXUS AI OFFICE (NEXUS Kantor AI) ↗</Link>
+                        4. <Link to="/proyek/nexus-ai-office" style={{ color: 'var(--accent-purple)', textDecoration: 'none' }}>NEXUS AI OFFICE (NEXUS Kantor AI) ↗</Link>
                       </h3>
                       <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
                         Sebuah proyek eksplorasi arsitektur konseptual yang meneliti bagaimana beberapa agen kecerdasan buatan dapat bekerja sama secara harmonis di dalam satu shared workspace virtual.

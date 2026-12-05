@@ -24,3 +24,16 @@ dist-ssr
 *.sw?
 .tmp/
 
+# Secrets, environment files, Android binaries & signing keys
+.env
+.env.*
+!.env.example
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+

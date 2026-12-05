@@ -249,12 +249,23 @@ function EducationDetailPage() {
 
                     <div style={{ padding: '1.25rem', borderRadius: '12px', background: 'var(--bg-secondary)', border: '1px solid var(--border-light)' }}>
                       <h4 style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
-                        <Link to="/proyek/iot-embedded-automation" style={{ color: 'var(--accent-orange)', textDecoration: 'none' }}>
-                          Lab IoT &amp; Hardware Embedded Systems ↗
+                        <Link to="/proyek/omnisphere" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>
+                          OmniSphere (Aplikasi Musik Android) ↗
                         </Link>
                       </h4>
                       <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
-                        Berakar dari ketertarikan sejak kelas 9 SMP, saya menguji pemahaman logika sirkuit dan firmware C++ melalui modul ESP32/ESP8266 dan mikrokontroler Arduino untuk otomasi sensor.
+                        Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.
+                      </p>
+                    </div>
+
+                    <div style={{ padding: '1.25rem', borderRadius: '12px', background: 'var(--bg-secondary)', border: '1px solid var(--border-light)' }}>
+                      <h4 style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
+                        <Link to="/proyek/aleksa-robot-ai" style={{ color: 'var(--accent-orange)', textDecoration: 'none' }}>
+                          ALEKSA, Robot Asisten Suara AI ↗
+                        </Link>
+                      </h4>
+                      <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
+                        Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.
                       </p>
                     </div>
                   </div>
@@ -329,14 +340,17 @@ function EducationDetailPage() {
               <div className="detail-side-card">
                 <span className="side-card-label">Proyek Implementasi</span>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+                  <Link to="/proyek/omnisphere" className="tech-pill pill-accent-blue" style={{ textDecoration: 'none', display: 'block' }}>
+                    ✦ OmniSphere (Aplikasi Musik Android)
+                  </Link>
                   <Link to="/proyek/lifehub-ai" className="tech-pill pill-accent-blue" style={{ textDecoration: 'none', display: 'block' }}>
                     ✦ LifeHub AI (Personal Workspace)
                   </Link>
                   <Link to="/proyek/nexus-ai-office" className="tech-pill pill-accent-purple" style={{ textDecoration: 'none', display: 'block' }}>
                     ✦ NEXUS AI OFFICE (Multi-Agent Concept)
                   </Link>
-                  <Link to="/proyek/iot-embedded-automation" className="tech-pill pill-accent-orange" style={{ textDecoration: 'none', display: 'block' }}>
-                    ✦ IoT &amp; Embedded Systems (Arduino &amp; ESP)
+                  <Link to="/proyek/aleksa-robot-ai" className="tech-pill pill-accent-orange" style={{ textDecoration: 'none', display: 'block' }}>
+                    ✦ ALEKSA, Robot Asisten Suara AI
                   </Link>
                 </div>
               </div>
