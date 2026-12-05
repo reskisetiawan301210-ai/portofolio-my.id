@@ -53,7 +53,7 @@ p {
 
 /* Offset for fixed / sticky header */
 section[id] {
-  scroll-margin-top: 90px;
+  scroll-margin-top: 104px;
 }
 
 /* Container: Content stays comfortable with clamp(16px, 5vw, 80px) */

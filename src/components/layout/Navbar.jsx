@@ -92,7 +92,7 @@ function Navbar() {
     <header
       className={`navbar-header ${isMounted ? 'navbar-entered' : ''} ${
         isScrolled ? 'navbar-scrolled' : ''
-      }`}
+      } ${!isHomePage ? 'navbar-subpage' : ''}`}
     >
       <div className="container navbar-container">
         {/* Sisi Kiri: Logo Teks 2 Baris "RESKI SETIAWAN" Tebal Sesuai Gambar 1 */}

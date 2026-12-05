@@ -4,10 +4,11 @@
   left: 0;
   right: 0;
   width: 100%;
-  z-index: 100;
+  z-index: 200;
+  isolation: isolate;
   padding: 1.25rem 0;
   background: transparent;
-  border-bottom: none;
+  border-bottom: 1px solid transparent;
   box-shadow: none;
   opacity: 0;
   transform: translateY(-12px);
@@ -24,14 +25,17 @@
   transform: translateY(0);
 }
 
+.navbar-subpage {
+  background: #f3f7f7;
+  border-bottom: 1px solid rgba(15, 17, 21, 0.06);
+}
+
 .navbar-scrolled {
   position: fixed;
-  background: rgba(243, 247, 247, 0.94);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: #f3f7f7;
   padding: 0.85rem 0;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  border-bottom: 1px solid rgba(15, 17, 21, 0.08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
 }
 
 .navbar-container {
