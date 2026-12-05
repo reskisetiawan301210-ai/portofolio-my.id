@@ -71,8 +71,10 @@ function buildHtmlPage(template, pageMeta) {
   html = html.replace(/<meta property="og:description" content=".*?" \/>/i, `<meta property="og:description" content="${escapeHtml(description)}" />`)
   html = html.replace(/<meta property="og:url" content=".*?" \/>/i, `<meta property="og:url" content="${canonicalUrl}" />`)
   html = html.replace(/<meta property="og:image" content=".*?" \/>/i, `<meta property="og:image" content="${imageUrl}" />`)
+  html = html.replace(/<meta property="og:image:alt" content=".*?" \/>/i, `<meta property="og:image:alt" content="${escapeHtml(title)}" />`)
 
   // 5. Replace Twitter
+  html = html.replace(/<meta name="twitter:url" content=".*?" \/>/i, `<meta name="twitter:url" content="${canonicalUrl}" />`)
   html = html.replace(/<meta name="twitter:title" content=".*?" \/>/i, `<meta name="twitter:title" content="${escapeHtml(title)}" />`)
   html = html.replace(/<meta name="twitter:description" content=".*?" \/>/i, `<meta name="twitter:description" content="${escapeHtml(description)}" />`)
   html = html.replace(/<meta name="twitter:image" content=".*?" \/>/i, `<meta name="twitter:image" content="${imageUrl}" />`)
@@ -193,7 +195,7 @@ function generatePages() {
 
   writeRoute('/', {
     title: 'Reski Setiawan – Software Engineer & Web Developer',
-    description: 'Website portofolio resmi Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga yang berfokus pada rekayasa perangkat lunak dan teknologi web.',
+    description: 'Portofolio resmi Reski Setiawan, Software Engineer & Web Developer dari Majalengka. Membangun aplikasi Android OmniSphere, web modern, dan robot AI ALEKSA.',
     path: '/',
     contentHtml: homeContent,
   })
@@ -433,8 +435,12 @@ function generatePages() {
                 <p>Saat mempelajari orkestrasi alur kerja AI, saya menyusun konsep ruang kerja bersama di mana beberapa agen AI otonom dapat berkolaborasi. Proyek ini merupakan <em>eksplorasi arsitektur konseptual</em> yang saya gunakan sebagai wadah riset desain sistem masa depan.</p>
               </div>
               <div style="margin-top: 1rem;">
-                <h3><a href="/proyek/iot-embedded-automation">Lab IoT &amp; Hardware Embedded Systems ↗</a></h3>
-                <p>Berakar dari ketertarikan sejak kelas 9 SMP, saya menguji pemahaman logika sirkuit dan firmware C++ melalui modul ESP32/ESP8266 dan mikrokontroler Arduino untuk otomasi sensor.</p>
+                <h3><a href="/proyek/omnisphere">OmniSphere – Pemutar Musik Android ↗</a></h3>
+                <p>Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.</p>
+              </div>
+              <div style="margin-top: 1rem;">
+                <h3><a href="/proyek/aleksa-robot-ai">ALEKSA, Robot Asisten Suara AI ↗</a></h3>
+                <p>Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.</p>
               </div>
             </section>
 
@@ -460,9 +466,10 @@ function generatePages() {
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Proyek Implementasi</h3>
+              <p><a href="/proyek/omnisphere">✦ OmniSphere (Aplikasi Musik Android) ↗</a></p>
               <p><a href="/proyek/lifehub-ai">✦ LifeHub AI (Personal Workspace) ↗</a></p>
               <p><a href="/proyek/nexus-ai-office">✦ NEXUS AI OFFICE (Multi-Agent Concept) ↗</a></p>
-              <p><a href="/proyek/iot-embedded-automation">✦ IoT &amp; Embedded Systems (Arduino &amp; ESP) ↗</a></p>
+              <p><a href="/proyek/aleksa-robot-ai">✦ ALEKSA, Robot Asisten Suara AI ↗</a></p>
             </div>
           </aside>
         </div>
@@ -523,7 +530,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'Karya & Proyek Digital – Reski Setiawan',
-    description: 'Katalog karya dan proyek digital Reski Setiawan: platform LifeHub AI Workspace, eksplorasi IoT mikrokontroler Arduino/ESP, dan konsep NEXUS AI OFFICE.',
+    description: 'Katalog proyek Reski Setiawan: OmniSphere (Flutter Android), AURA GLOBAL Web Studio, LifeHub AI Workspace, NEXUS AI OFFICE, dan robot AI ALEKSA.',
     url: `${SITE_URL}/proyek`,
     mainEntity: {
       '@type': 'ItemList',
@@ -533,7 +540,7 @@ function generatePages() {
         position: idx + 1,
         url: `${SITE_URL}/proyek/${p.slug}`,
         name: p.title,
-        description: p.summary,
+        description: p.oneLiner,
       })),
     },
     breadcrumb: {
@@ -547,15 +554,15 @@ function generatePages() {
 
   writeRoute('/proyek', {
     title: 'Karya & Proyek Digital – Reski Setiawan',
-    description: 'Katalog karya dan proyek digital Reski Setiawan: platform LifeHub AI Workspace, eksplorasi IoT mikrokontroler Arduino/ESP, dan konsep NEXUS AI OFFICE.',
+    description: 'Katalog proyek Reski Setiawan: OmniSphere (Flutter Android), AURA GLOBAL Web Studio, LifeHub AI Workspace, NEXUS AI OFFICE, dan robot AI ALEKSA.',
     path: '/proyek',
     schema: projectsSchema,
     contentHtml: `
       <main class="detail-page-wrap">
         <div class="container">
           <header class="detail-header-block">
-            <h1 class="detail-title">Katalog Karya & Proyek Digital</h1>
-            <p class="detail-lead">Daftar produk, website bisnis, dan eksplorasi sistem yang saya kembangkan dengan standar rekayasa modern.</p>
+            <h1 class="detail-title">Katalog Karya &amp; Proyek Digital</h1>
+            <p class="detail-lead">Daftar aplikasi Android, website bisnis, produk digital, dan proyek AI yang saya kembangkan.</p>
           </header>
           <div class="projects-list">
             ${projectsData
@@ -564,12 +571,12 @@ function generatePages() {
               <article class="project-item" style="margin-bottom: 2.5rem;">
                 ${p.image ? `
                 <figure class="project-media-figure" style="margin: 0 0 1rem 0;">
-                  <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Rekayasa Perangkat Lunak oleh Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
-                  <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(p.title)}: ${escapeHtml(p.oneLiner)} oleh Reski Setiawan</figcaption>
+                  <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="${p.imageWidth || 1200}" height="${p.imageHeight || 675}" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                  <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(p.title)}: ${escapeHtml(p.oneLiner)}</figcaption>
                 </figure>
                 ` : ''}
                 <h2><a href="/proyek/${p.slug}">${escapeHtml(p.title)}</a></h2>
-                <p>${escapeHtml(p.summary)}</p>
+                <p>${escapeHtml(p.oneLiner)}</p>
                 <p>Teknologi: ${escapeHtml(p.tech)}</p>
               </article>
             `
@@ -583,23 +590,33 @@ function generatePages() {
 
   // 5. DETAIL SETIAP PROYEK (/proyek/:slug)
   for (const p of projectsData) {
-    const sType = p.isConcept ? 'CreativeWork' : 'SoftwareApplication'
+    const sType = p.schemaType || (p.isConcept ? 'CreativeWork' : 'SoftwareApplication')
+    const ogImg = p.ogImage || p.image || '/images/og-image.png'
+    const pageTitle =
+      p.slug === 'omnisphere'
+        ? 'OmniSphere – Pemutar Musik Android | Reski Setiawan'
+        : p.slug === 'aleksa-robot-ai'
+          ? 'ALEKSA, Robot Asisten Suara AI | Reski Setiawan'
+          : `${p.title} | Reski Setiawan`
+
     const pSchema = {
       '@context': 'https://schema.org',
       '@type': sType,
       name: p.title,
       description: p.oneLiner,
       url: `${SITE_URL}/proyek/${p.slug}`,
-      image: p.image
-        ? {
-            '@type': 'ImageObject',
-            url: `${SITE_URL}${p.image}`,
-            contentUrl: `${SITE_URL}${p.image}`,
-            caption: `${p.title} - Karya Rekayasa Perangkat Lunak oleh Reski Setiawan`,
-          }
-        : `${SITE_URL}/images/og-image.png`,
+      image: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}${ogImg}`,
+        contentUrl: `${SITE_URL}${ogImg}`,
+        caption: `${p.title} - Karya Proyek Reski Setiawan`,
+      },
       author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
       creator: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
+      ...(sType === 'SoftwareApplication' && {
+        applicationCategory: p.applicationCategory || 'MultimediaApplication',
+        operatingSystem: p.operatingSystem || 'Android',
+      }),
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -610,11 +627,16 @@ function generatePages() {
       },
     }
 
+    const otherProjectLinks = projectsData
+      .filter((other) => other.slug !== p.slug)
+      .map((other) => `<li><a href="/proyek/${other.slug}">${escapeHtml(other.title)}</a> — ${escapeHtml(other.oneLiner)}</li>`)
+      .join('')
+
     writeRoute(`/proyek/${p.slug}`, {
-      title: `${p.title} – Proyek Digital | Reski Setiawan`,
+      title: pageTitle,
       description: p.oneLiner,
       path: `/proyek/${p.slug}`,
-      image: p.image,
+      image: ogImg,
       schema: pSchema,
       contentHtml: `
         <main class="detail-page-wrap">
@@ -626,35 +648,60 @@ function generatePages() {
             <article class="detail-main-col">
               ${p.image ? `
               <figure class="detail-hero-figure" style="margin: 0 0 2rem 0;">
-                <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Proyek Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
-                <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Pratinjau antarmuka ${escapeHtml(p.title)} karya Reski Setiawan</figcaption>
+                <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Proyek Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="${p.imageWidth || 1200}" height="${p.imageHeight || 675}" loading="eager" style="max-width: 100%; height: auto; border-radius: 12px; display: block;" />
+                <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(p.title)} — ${escapeHtml(p.oneLiner)}</figcaption>
               </figure>
               ` : ''}
-              <p>${escapeHtml(p.summary)}</p>
-              <p>${escapeHtml(p.provenRole)}</p>
-              <h3>Ruang Lingkup & Rekayasa:</h3>
-              <ul>
-                ${p.scope.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
-              </ul>
+              <section>
+                <h2>Ringkasan Proyek</h2>
+                <p>${escapeHtml(p.summary)}</p>
+              </section>
+              ${p.features && p.features.length > 0 ? `
+              <section>
+                <h2>Fitur Unggulan</h2>
+                <ul>
+                  ${p.features.slice(0, 6).map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              ${p.provenRole ? `
+              <section>
+                <h2>Peran &amp; Rekayasa</h2>
+                <p>${escapeHtml(p.provenRole)}</p>
+              </section>
+              ` : ''}
+              ${p.scope && p.scope.length > 0 ? `
+              <section>
+                <h2>Ruang Lingkup</h2>
+                <ul>
+                  ${p.scope.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
               <p>Status: ${escapeHtml(p.status)} | Teknologi: ${escapeHtml(p.tech)}</p>
+              ${p.slug === 'omnisphere' ? `
+              <section>
+                <h2>Unduh OmniSphere (Android)</h2>
+                <p>Tersedia pilihan arsitektur Universal (Disarankan, cocok untuk semua HP), arm64-v8a (8a untuk HP Android 64-bit), dan armeabi-v7a (7a untuk HP 32-bit). Tidak yakin HP-mu yang mana? Pilih Universal.</p>
+                <p>Petunjuk pemasangan: unduh lewat Google Chrome, buka berkas APK dari notifikasi unduhan, izinkan pemasangan dari sumber tidak dikenal untuk aplikasi pembuka file, dan pilih Tetap instal bila peringatan Play Protect muncul.</p>
+              </section>
+              ` : ''}
               ${p.slug === 'lifehub-ai' ? `
               <div class="project-related-articles" style="margin-top: 1.5rem; padding: 1.25rem; background: rgba(59, 130, 246, 0.05); border-left: 4px solid #3b82f6; border-radius: 4px;">
-                <h4 style="margin: 0 0 0.5rem 0;">Dokumentasi Rekayasa Terkait:</h4>
-                <p style="margin: 0;">Pelajari rincian teknis service worker, caching shell PWA, dan penanganan keterbatasan perangkat pada artikel <a href="/blog/membangun-lifehub-ai-personal-workspace-pwa">Studi Kasus Teknis LifeHub AI</a>, serta metodologi pengembangan mandiri di <a href="/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer">Cara Merancang LifeHub AI sebagai Solo Developer</a>.</p>
+                <h3 style="margin: 0 0 0.5rem 0;">Dokumentasi Rekayasa Terkait:</h3>
+                <p style="margin: 0;">Pelajari rincian teknis pada artikel <a href="/blog/membangun-lifehub-ai-personal-workspace-pwa">Studi Kasus Teknis LifeHub AI</a> dan <a href="/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer">Cara Merancang LifeHub AI sebagai Solo Developer</a>.</p>
               </div>
               ` : ''}
               ${p.slug === 'nexus-ai-office' ? `
               <div class="project-related-articles" style="margin-top: 1.5rem; padding: 1.25rem; background: rgba(168, 85, 247, 0.05); border-left: 4px solid #a855f7; border-radius: 4px;">
-                <h4 style="margin: 0 0 0.5rem 0;">Riset Arsitektur Terkait:</h4>
-                <p style="margin: 0;">Baca telaah mendalam mengenai perbandingan sequential pipeline versus shared workspace serta alur koordinasi agen otonom di artikel <a href="/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent">NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent</a>.</p>
+                <h3 style="margin: 0 0 0.5rem 0;">Riset Arsitektur Terkait:</h3>
+                <p style="margin: 0;">Baca telaah arsitektur di artikel <a href="/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent">NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent</a>.</p>
               </div>
               ` : ''}
-              ${p.slug === 'iot-embedded-automation' ? `
-              <div class="project-related-articles" style="margin-top: 1.5rem; padding: 1.25rem; background: rgba(249, 115, 22, 0.05); border-left: 4px solid #f97316; border-radius: 4px;">
-                <h4 style="margin: 0 0 0.5rem 0;">Evolusi Rekayasa:</h4>
-                <p style="margin: 0;">Simak bagaimana eksperimen mikrokontroler hardware ini menjadi pijakan awal menuju rekayasa web dan keamanan siber pada artikel <a href="/blog/dari-arduino-ke-software-engineering-iot-cybersecurity">Dari Arduino &amp; ESP ke Software Engineering</a>.</p>
-              </div>
-              ` : ''}
+              <section style="margin-top: 2rem;">
+                <h2>Karya Lainnya</h2>
+                <ul>${otherProjectLinks}</ul>
+              </section>
             </article>
           </div>
         </main>
@@ -1157,6 +1204,30 @@ function generatePages() {
       </main>
     `,
   })
+
+  // 14. STATIC 404 PAGE (dist/404.html)
+  const notFoundHtml = buildHtmlPage(baseTemplate, {
+    title: '404 – Halaman Tidak Ditemukan | Reski Setiawan',
+    description: 'Halaman yang Anda tuju tidak ditemukan atau tautan telah berpindah alamat.',
+    path: '/404',
+    contentHtml: `
+      <main class="detail-page-wrap">
+        <div class="container">
+          <div class="notfound-wrap">
+            <h1 class="detail-title">Halaman Tidak Ditemukan</h1>
+            <p class="detail-lead">Halaman yang Anda tuju tidak tersedia atau tautan telah berpindah alamat.</p>
+            <p><a href="/">Kembali ke Beranda</a> · <a href="/proyek">Lihat Proyek</a></p>
+          </div>
+        </div>
+      </main>
+    `,
+  }).replace(
+    /<meta name="robots" content=".*?" \/>/i,
+    '<meta name="robots" content="noindex, nofollow" />'
+  )
+  fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf-8')
+  count++
+  console.log('  [OK] Generated static HTML: /404 -> dist/404.html')
 
   function writeRoute(routePath, meta) {
     const html = buildHtmlPage(baseTemplate, meta)

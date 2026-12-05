@@ -13,10 +13,11 @@ const expectedRoutes = [
   '/pendidikan',
   '/perjalanan',
   '/proyek',
+  '/proyek/omnisphere',
   '/proyek/aura-global',
   '/proyek/lifehub-ai',
   '/proyek/nexus-ai-office',
-  '/proyek/iot-embedded-automation',
+  '/proyek/aleksa-robot-ai',
   '/layanan',
   '/layanan/website-bisnis-umkm',
   '/layanan/redesain-kustomisasi-web',
@@ -122,6 +123,16 @@ for (const route of expectedRoutes) {
       if (!parsed['@context'] || (!parsed['@type'] && !parsed['@graph'])) {
         console.error(`❌ Route ${route}: JSON-LD missing @context, @type, or @graph`)
         errorCount++
+      }
+      if (route === '/proyek/omnisphere') {
+        if (parsed['@type'] !== 'SoftwareApplication' || parsed.operatingSystem !== 'Android') {
+          console.error(`❌ Route ${route}: Expected SoftwareApplication with operatingSystem Android`)
+          errorCount++
+        }
+        if (parsed.aggregateRating || parsed.offers) {
+          console.error(`❌ Route ${route}: Must not include fabricated rating or offers`)
+          errorCount++
+        }
       }
     } catch (err) {
       console.error(`❌ Route ${route}: JSON-LD JSON parse error: ${err.message}`)

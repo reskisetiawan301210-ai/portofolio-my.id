@@ -1,5 +1,5 @@
 import React, { Suspense } from 'react'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import ScrollToTop from './components/common/ScrollToTop'
@@ -64,6 +64,12 @@ function App() {
 
             {/* Detail Layanan */}
             <Route path="/layanan/:slug" element={<ServiceDetailPage />} />
+
+            {/* Redirect rute proyek lama ke ALEKSA agar URL terindeks tidak 404 */}
+            <Route
+              path="/proyek/iot-embedded-automation"
+              element={<Navigate to="/proyek/aleksa-robot-ai" replace />}
+            />
 
             {/* Detail Proyek */}
             <Route path="/proyek/:slug" element={<ProjectDetailPage />} />

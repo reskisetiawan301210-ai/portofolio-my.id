@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/tentang",
+      "destination": "/profil",
+      "statusCode": 301
+    },
+    {
+      "source": "/proyek/iot-embedded-automation",
+      "destination": "/proyek/aleksa-robot-ai",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
@@ -6,4 +18,3 @@
     }
   ]
 }
-

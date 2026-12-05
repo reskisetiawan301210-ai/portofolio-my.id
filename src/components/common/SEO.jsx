@@ -143,6 +143,15 @@ function SEO({
       creator: [
         {
           '@type': 'SoftwareApplication',
+          name: 'OmniSphere',
+          applicationCategory: 'MultimediaApplication',
+          operatingSystem: 'Android',
+          url: `${siteConfig.siteUrl}/proyek/omnisphere`,
+          description:
+            'Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.',
+        },
+        {
+          '@type': 'SoftwareApplication',
           name: 'LifeHub AI',
           applicationCategory: 'ProductivityApplication',
           operatingSystem: 'Web, Progressive Web App',
@@ -154,6 +163,12 @@ function SEO({
           name: 'NEXUS AI OFFICE',
           alternateName: 'NEXUS Kantor AI',
           description: 'Eksplorasi konsep arsitektur sistem ruang kerja bersama kolaborasi multi-agent AI.',
+        },
+        {
+          '@type': 'CreativeWork',
+          name: 'ALEKSA, Robot Asisten Suara AI',
+          url: `${siteConfig.siteUrl}/proyek/aleksa-robot-ai`,
+          description: 'Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.',
         },
       ],
       address: {
@@ -403,9 +418,13 @@ function SEO({
       <meta property="og:locale" content="id_ID" />
       {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
       {absoluteImageUrl && <meta property="og:image" content={absoluteImageUrl} />}
+      {absoluteImageUrl && <meta property="og:image:width" content="1200" />}
+      {absoluteImageUrl && <meta property="og:image:height" content="630" />}
+      {absoluteImageUrl && <meta property="og:image:alt" content={finalTitle} />}
 
       {/* Twitter Cards */}
       <meta name="twitter:card" content="summary_large_image" />
+      {canonicalUrl && <meta name="twitter:url" content={canonicalUrl} />}
       <meta name="twitter:title" content={finalTitle} />
       <meta name="twitter:description" content={finalDesc} />
       {absoluteImageUrl && <meta name="twitter:image" content={absoluteImageUrl} />}

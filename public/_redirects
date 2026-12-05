@@ -1,7 +1,6 @@
-# Redirect permanen konsolidasi profil
-/tentang    /profil    301
+# Redirect permanen (301) untuk konsolidasi URL tanpa merusak indeks pencarian
+/tentang                         /profil                  301
+/proyek/iot-embedded-automation  /proyek/aleksa-robot-ai  301
 
 # SPA fallback
-/*          /index.html   200
-
-
+/*                               /index.html              200
