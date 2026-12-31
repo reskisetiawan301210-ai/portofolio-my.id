@@ -84,10 +84,10 @@ function App() {
             <Route path="/area-fokus/:slug" element={<FocusAreaDetailPage />} />
 
             {/* Rute Mandiri Halaman Utama */}
-            <Route path="/tentang" element={<AboutPage />} />
+            <Route path="/tentang" element={<Navigate to="/profil" replace />} />
             <Route path="/profil" element={<AboutPage />} />
             <Route path="/perjalanan" element={<JourneyPage />} />
-            <Route path="/pengalaman" element={<JourneyPage />} />
+            <Route path="/pengalaman" element={<Navigate to="/perjalanan" replace />} />
             <Route path="/proyek" element={<ProjectsPage />} />
             <Route path="/layanan" element={<ServicesPage />} />
             <Route path="/blog" element={<BlogPage />} />

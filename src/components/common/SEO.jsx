@@ -405,8 +405,8 @@ function SEO({
         />
       )}
 
-      {/* Canonical URL: HANYA dirender jika domain produksi sah terpasang */}
-      {isProdDomain && canonicalUrl && (
+      {/* Canonical URL: HANYA dirender jika domain produksi sah terpasang dan halaman boleh diindeks */}
+      {!noIndex && isProdDomain && canonicalUrl && (
         <link rel="canonical" href={canonicalUrl} />
       )}
 
@@ -416,7 +416,7 @@ function SEO({
       <meta property="og:description" content={finalDesc} />
       <meta property="og:site_name" content="Reski Setiawan Portofolio" />
       <meta property="og:locale" content="id_ID" />
-      {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+      {!noIndex && canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
       {absoluteImageUrl && <meta property="og:image" content={absoluteImageUrl} />}
       {absoluteImageUrl && <meta property="og:image:width" content="1200" />}
       {absoluteImageUrl && <meta property="og:image:height" content="630" />}
@@ -424,7 +424,7 @@ function SEO({
 
       {/* Twitter Cards */}
       <meta name="twitter:card" content="summary_large_image" />
-      {canonicalUrl && <meta name="twitter:url" content={canonicalUrl} />}
+      {!noIndex && canonicalUrl && <meta name="twitter:url" content={canonicalUrl} />}
       <meta name="twitter:title" content={finalTitle} />
       <meta name="twitter:description" content={finalDesc} />
       {absoluteImageUrl && <meta name="twitter:image" content={absoluteImageUrl} />}

@@ -1,6 +1,7 @@
 import React from 'react'
-import { useParams, Link, Navigate } from 'react-router-dom'
+import { useParams, Link } from 'react-router-dom'
 import SEO from '../components/common/SEO'
+import NotFoundPage from './NotFoundPage'
 import { articlesData } from '../data/articlesData'
 import siteConfig from '../config/site'
 import './ArticleDetailPage.css'
@@ -26,72 +27,73 @@ function ArticleDetailPage() {
   const { slug } = useParams()
   const article = articlesData.find((a) => a.slug === slug)
 
-  if (!article) {
-    return <Navigate to="/blog" replace />
-  }
-
   const relatedArticles = React.useMemo(() => {
+    if (!article) return []
     const sameCat = articlesData.filter((a) => a.id !== article.id && a.category === article.category)
     const otherCat = articlesData.filter((a) => a.id !== article.id && a.category !== article.category)
     return [...sameCat, ...otherCat].slice(0, 3)
-  }, [article.id, article.category])
+  }, [article])
 
   // Structured Data Schema: BlogPosting / TechArticle
-  const blogPostingSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': `${siteConfig.siteUrl}/blog/${article.slug}`,
-    },
-    url: `${siteConfig.siteUrl}/blog/${article.slug}`,
-    headline: article.title,
-    description: article.excerpt,
-    image: `${siteConfig.siteUrl}${article.coverImage}`,
-    datePublished: article.publishedDate,
-    dateModified: article.lastModified,
-    author: {
-      '@type': 'Person',
-      '@id': `${siteConfig.siteUrl}/#person`,
-      name: article.author.name,
-      jobTitle: article.author.role,
-      url: `${siteConfig.siteUrl}/profil`,
-      sameAs: [
-        siteConfig.contacts.linkedin?.url,
-        siteConfig.contacts.instagram.url,
-        siteConfig.contacts.tiktokOffice.url,
-      ].filter(Boolean),
-      affiliation: {
-        '@type': 'EducationalOrganization',
-        name: 'SMKN 1 Talaga',
-        department: 'PPLG (Pengembangan Perangkat Lunak dan Gim)',
+  const blogPostingSchema = React.useMemo(() => {
+    if (!article) return null
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': `${siteConfig.siteUrl}/blog/${article.slug}`,
       },
-      alumniOf: {
-        '@type': 'EducationalOrganization',
-        name: 'SMKN 1 Talaga',
+      url: `${siteConfig.siteUrl}/blog/${article.slug}`,
+      headline: article.title,
+      description: article.excerpt,
+      image: `${siteConfig.siteUrl}${article.coverImage}`,
+      datePublished: article.publishedDate,
+      dateModified: article.lastModified,
+      author: {
+        '@type': 'Person',
+        '@id': `${siteConfig.siteUrl}/#person`,
+        name: article.author.name,
+        jobTitle: article.author.role,
+        url: `${siteConfig.siteUrl}/profil`,
+        sameAs: [
+          siteConfig.contacts.linkedin?.url,
+          siteConfig.contacts.instagram.url,
+          siteConfig.contacts.tiktokOffice.url,
+        ].filter(Boolean),
+        affiliation: {
+          '@type': 'EducationalOrganization',
+          name: 'SMKN 1 Talaga',
+          department: 'PPLG (Pengembangan Perangkat Lunak dan Gim)',
+        },
+        alumniOf: {
+          '@type': 'EducationalOrganization',
+          name: 'SMKN 1 Talaga',
+        },
       },
-    },
-    publisher: {
-      '@type': 'Person',
-      '@id': `${siteConfig.siteUrl}/#person`,
-      name: siteConfig.name,
-      url: `${siteConfig.siteUrl}/profil`,
-    },
-    keywords: article.keywords.join(', '),
-    articleSection: article.category,
-    inLanguage: 'id-ID',
-    breadcrumb: {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
-        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${siteConfig.siteUrl}/blog` },
-        { '@type': 'ListItem', position: 3, name: article.title, item: `${siteConfig.siteUrl}/blog/${article.slug}` },
-      ],
-    },
-  }
+      publisher: {
+        '@type': 'Person',
+        '@id': `${siteConfig.siteUrl}/#person`,
+        name: siteConfig.name,
+        url: `${siteConfig.siteUrl}/profil`,
+      },
+      keywords: article.keywords.join(', '),
+      articleSection: article.category,
+      inLanguage: 'id-ID',
+      breadcrumb: {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: `${siteConfig.siteUrl}/blog` },
+          { '@type': 'ListItem', position: 3, name: article.title, item: `${siteConfig.siteUrl}/blog/${article.slug}` },
+        ],
+      },
+    }
+  }, [article])
 
   // Sinkronisasi structured data untuk navigasi SPA tanpa menduplikasi script statis di DOM
   React.useEffect(() => {
+    if (!blogPostingSchema) return
     const existingStatic = document.getElementById('schema-jsonld')
     if (existingStatic) {
       existingStatic.textContent = JSON.stringify(blogPostingSchema)
@@ -107,7 +109,11 @@ function ArticleDetailPage() {
         dynamicTag.textContent = JSON.stringify(blogPostingSchema)
       }
     }
-  }, [article.slug])
+  }, [blogPostingSchema])
+
+  if (!article) {
+    return <NotFoundPage />
+  }
 
   // Helper untuk merender markdown sederhana menjadi JSX
   const renderMarkdown = (content) => {

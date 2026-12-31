@@ -1,15 +1,17 @@
 import fs from 'node:fs'
+import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
-const distDir = path.resolve(__dirname, '../dist')
+const rootDir = path.resolve(__dirname, '..')
+const distDir = path.join(rootDir, 'dist')
+const vercelConfig = JSON.parse(fs.readFileSync(path.join(rootDir, 'vercel.json'), 'utf8'))
 
 const expectedRoutes = [
   '/',
   '/profil',
-  '/tentang',
   '/pendidikan',
   '/perjalanan',
   '/proyek',
@@ -43,14 +45,111 @@ const expectedRoutes = [
   '/kontak',
 ]
 
-console.log(`Checking ${expectedRoutes.length} expected routes in dist/...\n`)
+const expectedRedirects = [
+  { source: '/tentang', status: 301, destination: '/profil' },
+  { source: '/pengalaman', status: 301, destination: '/perjalanan' },
+  { source: '/proyek/iot-embedded-automation', status: 301, destination: '/proyek/aleksa-robot-ai' },
+]
+
+const nonexistentPaths = [
+  '/tidak-ada-xyz-999',
+  '/blog/artikel-palsu',
+  '/proyek/proyek-palsu',
+  '/layanan/layanan-palsu',
+  '/foo/bar/baz',
+]
+
+function contentTypeFor(filePath) {
+  const ext = path.extname(filePath).toLowerCase()
+  const types = {
+    '.html': 'text/html; charset=utf-8',
+    '.css': 'text/css; charset=utf-8',
+    '.js': 'text/javascript; charset=utf-8',
+    '.json': 'application/json; charset=utf-8',
+    '.xml': 'application/xml; charset=utf-8',
+    '.webp': 'image/webp',
+    '.png': 'image/png',
+    '.jpg': 'image/jpeg',
+    '.jpeg': 'image/jpeg',
+    '.svg': 'image/svg+xml',
+    '.txt': 'text/plain; charset=utf-8',
+  }
+  return types[ext] || 'application/octet-stream'
+}
+
+function createVercelEmulationServer() {
+  const redirectMap = new Map((vercelConfig.redirects || []).map((r) => [r.source, r]))
+  const hasCatchAllRewrite = (vercelConfig.rewrites || []).some(
+    (rw) => rw.source === '/(.*)' && rw.destination === '/index.html'
+  )
+
+  return http.createServer((req, res) => {
+    const reqUrl = new URL(req.url || '/', 'http://127.0.0.1')
+    const pathname = reqUrl.pathname
+
+    // 1. Explicit redirects (Vercel checks redirects first)
+    const directRedirect = redirectMap.get(pathname)
+    if (directRedirect) {
+      res.writeHead(directRedirect.statusCode || 301, { Location: directRedirect.destination })
+      res.end()
+      return
+    }
+
+    // 2. trailingSlash: false -> 308 redirect for non-root trailing slashes
+    if (vercelConfig.trailingSlash === false && pathname.length > 1 && pathname.endsWith('/')) {
+      const stripped = pathname.replace(/\/+$/, '') || '/'
+      res.writeHead(308, { Location: stripped })
+      res.end()
+      return
+    }
+
+    // 3. Resolve static file or directory index.html inside dist/
+    const relPath = pathname.replace(/^\/+/, '')
+    const candidates = pathname === '/'
+      ? [path.join(distDir, 'index.html')]
+      : [
+          path.join(distDir, relPath),
+          path.join(distDir, relPath, 'index.html'),
+          ...(vercelConfig.cleanUrls ? [path.join(distDir, `${relPath}.html`)] : []),
+        ]
+
+    for (const candidate of candidates) {
+      if (candidate.startsWith(distDir) && fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
+        res.writeHead(200, { 'Content-Type': contentTypeFor(candidate) })
+        fs.createReadStream(candidate).pipe(res)
+        return
+      }
+    }
+
+    // 4. Catch-all SPA rewrite (only if present in vercel.json)
+    if (hasCatchAllRewrite) {
+      const indexHtml = path.join(distDir, 'index.html')
+      res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' })
+      fs.createReadStream(indexHtml).pipe(res)
+      return
+    }
+
+    // 5. Native 404.html fallback with HTTP 404
+    const notFoundPath = path.join(distDir, '404.html')
+    if (fs.existsSync(notFoundPath)) {
+      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' })
+      fs.createReadStream(notFoundPath).pipe(res)
+      return
+    }
+
+    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' })
+    res.end('Not Found')
+  })
+}
+
+console.log(`Checking ${expectedRoutes.length} expected sitemap routes in dist/...\n`)
 
 let errorCount = 0
-let report = []
+const report = []
 
 for (const route of expectedRoutes) {
-  let filePath = route === '/' 
-    ? path.join(distDir, 'index.html') 
+  const filePath = route === '/'
+    ? path.join(distDir, 'index.html')
     : path.join(distDir, route.replace(/^\//, ''), 'index.html')
 
   if (!fs.existsSync(filePath)) {
@@ -82,9 +181,7 @@ for (const route of expectedRoutes) {
     errorCount++
   } else {
     const canonicalHref = canonicalMatches[0].match(/href="(.*?)"/)[1]
-    const expectedCanonical = route === '/tentang' 
-      ? 'https://reskisetiawan-dev.my.id/profil'
-      : (route === '/' ? 'https://reskisetiawan-dev.my.id/' : `https://reskisetiawan-dev.my.id${route}`)
+    const expectedCanonical = route === '/' ? 'https://reskisetiawan-dev.my.id/' : `https://reskisetiawan-dev.my.id${route}`
     if (canonicalHref !== expectedCanonical) {
       console.error(`❌ Route ${route}: Mismatched canonical! Got ${canonicalHref}, expected ${expectedCanonical}`)
       errorCount++
@@ -159,7 +256,125 @@ for (const route of expectedRoutes) {
   })
 }
 
-console.log('--- Summary Table ---')
+// Check 8: Redirect alias routes must NOT exist as static HTML files in dist/
+for (const forbidden of ['tentang/index.html', 'pengalaman/index.html']) {
+  const fp = path.join(distDir, forbidden)
+  if (fs.existsSync(fp)) {
+    console.error(`❌ Redirect route should not exist as static file: dist/${forbidden}`)
+    errorCount++
+  } else {
+    console.log(`✓ Confirmed absent: dist/${forbidden}`)
+  }
+}
+
+// Check 9: dist/404.html static integrity
+const notFoundFile = path.join(distDir, '404.html')
+if (!fs.existsSync(notFoundFile)) {
+  console.error('❌ Missing dist/404.html')
+  errorCount++
+} else {
+  const nfHtml = fs.readFileSync(notFoundFile, 'utf8')
+  const nfH1Count = (nfHtml.match(/<h1[\s>]/gi) || []).length
+  const nfHasNoIndex = /<meta\s+name="robots"\s+content="noindex,\s*nofollow"\s*\/?>/i.test(nfHtml)
+  const nfHasCanonical = /<link\s+rel="canonical"/i.test(nfHtml)
+  const nfHasJsonLd = /type=["']application\/ld\+json["']/i.test(nfHtml)
+  const nfHasOgUrl = /property=["']og:url["']/i.test(nfHtml)
+  const nfHasTwitterUrl = /name=["']twitter:url["']/i.test(nfHtml)
+
+  if (!nfHasNoIndex) { console.error('❌ dist/404.html missing noindex, nofollow'); errorCount++ }
+  if (nfHasCanonical) { console.error('❌ dist/404.html must NOT have canonical tag'); errorCount++ }
+  if (nfHasJsonLd) { console.error('❌ dist/404.html must NOT have JSON-LD'); errorCount++ }
+  if (nfHasOgUrl) { console.error('❌ dist/404.html must NOT have og:url'); errorCount++ }
+  if (nfHasTwitterUrl) { console.error('❌ dist/404.html must NOT have twitter:url'); errorCount++ }
+  if (nfH1Count !== 1) { console.error(`❌ dist/404.html expected 1 <h1>, found ${nfH1Count}`); errorCount++ }
+  console.log('✓ Checked dist/404.html static metadata')
+}
+
+// Check 10: Embedded HTTP server tests emulating vercel.json
+console.log('\n--- HTTP Server Validation (Vercel Emulation) ---')
+const server = createVercelEmulationServer()
+await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve))
+const { port } = server.address()
+const baseUrl = `http://127.0.0.1:${port}`
+const homeTitle = (fs.readFileSync(path.join(distDir, 'index.html'), 'utf8').match(/<title>(.*?)<\/title>/i) || [])[1] || ''
+
+try {
+  // 10a. All 33 valid routes -> 200
+  for (const route of expectedRoutes) {
+    const res = await fetch(`${baseUrl}${route}`, { redirect: 'manual' })
+    const html = await res.text()
+    const expectedCanonical = route === '/' ? 'https://reskisetiawan-dev.my.id/' : `https://reskisetiawan-dev.my.id${route}`
+    const canon = (html.match(/<link\s+rel="canonical"\s+href="(.*?)"\s*\/?>/i) || [])[1]
+    const robots = (html.match(/<meta\s+name="robots"\s+content="(.*?)"\s*\/?>/i) || [])[1] || ''
+    if (res.status !== 200) {
+      console.error(`❌ HTTP ${route}: expected 200, got ${res.status}`)
+      errorCount++
+    } else if (canon !== expectedCanonical) {
+      console.error(`❌ HTTP ${route}: expected canonical ${expectedCanonical}, got ${canon}`)
+      errorCount++
+    } else if (!robots.includes('index') || robots.includes('noindex')) {
+      console.error(`❌ HTTP ${route}: invalid robots "${robots}"`)
+      errorCount++
+    }
+  }
+  console.log(`✓ Checked HTTP 200 + canonical + robots for all ${expectedRoutes.length} sitemap routes`)
+
+  // 10b. Redirects -> 301 single-hop to 200
+  for (const redir of expectedRedirects) {
+    const res = await fetch(`${baseUrl}${redir.source}`, { redirect: 'manual' })
+    const loc = res.headers.get('location')
+    if (res.status !== redir.status || loc !== redir.destination) {
+      console.error(`❌ Redirect ${redir.source}: expected ${redir.status} -> ${redir.destination}, got ${res.status} -> ${loc}`)
+      errorCount++
+      continue
+    }
+    const destRes = await fetch(`${baseUrl}${loc}`, { redirect: 'manual' })
+    if (destRes.status !== 200) {
+      console.error(`❌ Redirect destination ${loc} from ${redir.source}: expected 200 (single hop), got ${destRes.status}`)
+      errorCount++
+    } else {
+      console.log(`✓ Redirect ${redir.source} -> ${res.status} -> ${loc} -> 200 (1 hop)`)
+    }
+  }
+
+  // 10c. Trailing slash -> 308 -> 200
+  const tsRes = await fetch(`${baseUrl}/profil/`, { redirect: 'manual' })
+  const tsLoc = tsRes.headers.get('location')
+  if (tsRes.status !== 308 || tsLoc !== '/profil') {
+    console.error(`❌ Trailing slash /profil/: expected 308 -> /profil, got ${tsRes.status} -> ${tsLoc}`)
+    errorCount++
+  } else {
+    const tsDest = await fetch(`${baseUrl}${tsLoc}`, { redirect: 'manual' })
+    if (tsDest.status !== 200) {
+      console.error(`❌ Trailing slash dest ${tsLoc}: expected 200, got ${tsDest.status}`)
+      errorCount++
+    } else {
+      console.log(`✓ Trailing slash /profil/ -> 308 -> /profil -> 200`)
+    }
+  }
+
+  // 10d. Nonexistent paths -> genuine HTTP 404
+  for (const nfPath of nonexistentPaths) {
+    const res = await fetch(`${baseUrl}${nfPath}`, { redirect: 'manual' })
+    const html = await res.text()
+    const title = (html.match(/<title>(.*?)<\/title>/i) || [])[1] || ''
+    const hasNoIndex = /<meta\s+name="robots"\s+content="noindex,\s*nofollow"\s*\/?>/i.test(html)
+    const hasCanon = /<link\s+rel="canonical"/i.test(html)
+    if (res.status !== 404) {
+      console.error(`❌ Nonexistent ${nfPath}: expected 404, got ${res.status}`)
+      errorCount++
+    } else if (!hasNoIndex || hasCanon || title === homeTitle) {
+      console.error(`❌ Nonexistent ${nfPath}: bad 404 payload (noindex=${hasNoIndex}, hasCanon=${hasCanon}, title="${title}")`)
+      errorCount++
+    } else {
+      console.log(`✓ Nonexistent ${nfPath} -> 404 (noindex, no canonical, not homepage)`)
+    }
+  }
+} finally {
+  await new Promise((resolve) => server.close(resolve))
+}
+
+console.log('\n--- Summary Table ---')
 console.table(report.map(r => ({
   Route: r.route,
   'Word Count': r.wordCount,
@@ -167,7 +382,7 @@ console.table(report.map(r => ({
 })))
 
 if (errorCount === 0) {
-  console.log(`\n🎉 ALL ${expectedRoutes.length} ROUTES PASSED VALIDATION! (0 errors)\n`)
+  console.log(`\n🎉 ALL CHECKS PASSED! (${expectedRoutes.length} valid routes, 3 redirects, trailing slash, 5 404 tests — 0 errors)\n`)
 } else {
   console.error(`\n❌ Validation finished with ${errorCount} errors.\n`)
   process.exit(1)

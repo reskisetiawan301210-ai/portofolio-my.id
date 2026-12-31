@@ -11,7 +11,6 @@ function NotFoundPage() {
       <SEO
         title="404 – Halaman Tidak Ditemukan | Reski Setiawan"
         description="Halaman yang Anda tuju tidak ditemukan atau tautan telah berpindah alamat."
-        path="/404"
         noIndex={true}
       />
 

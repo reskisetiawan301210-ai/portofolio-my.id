@@ -1,4 +1,6 @@
 {
+  "trailingSlash": false,
+  "cleanUrls": true,
   "redirects": [
     {
       "source": "/tentang",
@@ -6,15 +8,14 @@
       "statusCode": 301
     },
     {
+      "source": "/pengalaman",
+      "destination": "/perjalanan",
+      "statusCode": 301
+    },
+    {
       "source": "/proyek/iot-embedded-automation",
       "destination": "/proyek/aleksa-robot-ai",
       "statusCode": 301
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
     }
   ]
 }

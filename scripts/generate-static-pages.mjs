@@ -325,15 +325,6 @@ function generatePages() {
     </main>
   `
 
-  writeRoute('/tentang', {
-    title: 'Profil Reski Setiawan – Software Engineer & Web Developer',
-    description: 'Profil personal dan latar belakang Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga yang berfokus pada rekayasa perangkat lunak dan teknologi web.',
-    path: '/tentang',
-    canonical: `${SITE_URL}/profil`,
-    schema: profileSchema,
-    contentHtml: aboutContent,
-  })
-
   writeRoute('/profil', {
     title: 'Profil Reski Setiawan – Software Engineer & Web Developer',
     description: 'Profil personal dan latar belakang Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga yang berfokus pada rekayasa perangkat lunak dan teknologi web.',
@@ -1221,10 +1212,14 @@ function generatePages() {
         </div>
       </main>
     `,
-  }).replace(
-    /<meta name="robots" content=".*?" \/>/i,
-    '<meta name="robots" content="noindex, nofollow" />'
-  )
+  })
+    .replace(
+      /<meta name="robots" content=".*?" \/>/i,
+      '<meta name="robots" content="noindex, nofollow" />'
+    )
+    .replace(/\s*<link rel="canonical" href=".*?" \/>/i, '')
+    .replace(/\s*<meta property="og:url" content=".*?" \/>/i, '')
+    .replace(/\s*<meta name="twitter:url" content=".*?" \/>/i, '')
   fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf-8')
   count++
   console.log('  [OK] Generated static HTML: /404 -> dist/404.html')
