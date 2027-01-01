@@ -5,6 +5,7 @@ import SectionHeader from '../components/common/SectionHeader'
 import Reveal from '../components/common/Reveal'
 import { servicesData } from '../data/portfolioData'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function ServicesPage() {
@@ -17,6 +18,7 @@ function ServicesPage() {
     url: `${siteConfig.siteUrl}/layanan`,
     provider: {
       '@type': 'Person',
+      '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
       jobTitle: siteConfig.role,
       url: siteConfig.siteUrl,
@@ -42,6 +44,8 @@ function ServicesPage() {
     },
   }
 
+  useJsonLd(servicesSchema)
+
   return (
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
@@ -49,11 +53,6 @@ function ServicesPage() {
         description="Layanan pembuatan website profesional untuk portofolio, bisnis, profil usaha, dan optimasi web modern oleh Reski Setiawan."
         path="/layanan"
         image="/images/og-image.png"
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesSchema) }}
       />
 
       <div className="container">

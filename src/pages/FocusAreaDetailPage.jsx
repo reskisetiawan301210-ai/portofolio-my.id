@@ -5,11 +5,45 @@ import SectionHeader from '../components/common/SectionHeader'
 import Reveal from '../components/common/Reveal'
 import { focusAreasData } from '../data/portfolioData'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function FocusAreaDetailPage() {
   const { slug } = useParams()
   const area = focusAreasData.find((a) => a.slug === slug)
+
+  const areaSchema = area
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: area.title,
+        description: area.oneLiner,
+        url: `${siteConfig.siteUrl}/area-fokus/${area.slug}`,
+        image: area.image ? `${siteConfig.siteUrl}${area.image}` : `${siteConfig.siteUrl}/images/og-image.png`,
+        author: {
+          '@type': 'Person',
+          '@id': `${siteConfig.siteUrl}/#person`,
+          name: siteConfig.name,
+          jobTitle: siteConfig.role,
+          url: siteConfig.siteUrl,
+        },
+        publisher: {
+          '@type': 'Person',
+          '@id': `${siteConfig.siteUrl}/#person`,
+          name: siteConfig.name,
+        },
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
+            { '@type': 'ListItem', position: 2, name: 'Area Fokus', item: `${siteConfig.siteUrl}/#certificates` },
+            { '@type': 'ListItem', position: 3, name: area.title, item: `${siteConfig.siteUrl}/area-fokus/${area.slug}` },
+          ],
+        },
+      }
+    : null
+
+  useJsonLd(areaSchema)
 
   if (!area) {
     return (
@@ -34,43 +68,13 @@ function FocusAreaDetailPage() {
     )
   }
 
-  const areaSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: area.title,
-    description: area.oneLiner,
-    url: `${siteConfig.siteUrl}/area-fokus/${area.slug}`,
-    author: {
-      '@type': 'Person',
-      name: siteConfig.name,
-      jobTitle: siteConfig.role,
-      url: siteConfig.siteUrl,
-    },
-    publisher: {
-      '@type': 'Person',
-      name: siteConfig.name,
-    },
-    breadcrumb: {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
-        { '@type': 'ListItem', position: 2, name: 'Area Fokus', item: `${siteConfig.siteUrl}/#certificates` },
-        { '@type': 'ListItem', position: 3, name: area.title, item: `${siteConfig.siteUrl}/area-fokus/${area.slug}` },
-      ],
-    },
-  }
-
   return (
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
         title={`${area.title} – Jalur Belajar Reski Setiawan`}
         description={area.oneLiner}
         path={`/area-fokus/${area.slug}`}
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(areaSchema) }}
+        image={area.image}
       />
 
       <div className="container">

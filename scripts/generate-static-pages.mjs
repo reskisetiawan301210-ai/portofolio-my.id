@@ -12,7 +12,7 @@ import fs from 'fs'
 import path from 'path'
 import { fileURLToPath } from 'url'
 
-import siteConfig, { SITE_URL } from '../src/config/site.js'
+import siteConfig, { SITE_URL, getVerifiedSameAs } from '../src/config/site.js'
 import {
   projectsData,
   servicesData,
@@ -219,31 +219,25 @@ function generatePages() {
     contentHtml: homeContent,
   })
 
-  // 1. PROFIL ENTITAS RESKI SETIAWAN (/profil & alias /tentang)
+  // 1. PROFIL ENTITAS RESKI SETIAWAN (/profil)
   const profileSchema = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: 'Profil Reski Setiawan – Software Engineer & Web Developer',
-    description: 'Profil personal dan latar belakang Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga yang berfokus pada rekayasa perangkat lunak dan teknologi web.',
+    name: 'Profil Reski Setiawan – Software Developer & Web Developer',
+    description: 'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL.',
     url: `${SITE_URL}/profil`,
     mainEntity: {
       '@type': 'Person',
       '@id': `${SITE_URL}/#person`,
       name: siteConfig.name,
-      alternateName: 'PixelForgeDev',
       jobTitle: siteConfig.role,
       url: SITE_URL,
       image: `${SITE_URL}/images/og-image.png`,
-      sameAs: [
-        siteConfig.contacts.linkedin?.url,
-        siteConfig.contacts.instagram.url,
-        siteConfig.contacts.tiktokOffice.url,
-      ].filter(Boolean),
-      alumniOf: { '@type': 'EducationalOrganization', name: 'SMP Negeri 1 Talaga' },
+      sameAs: getVerifiedSameAs(),
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Pengembangan Perangkat Lunak dan Gim (PPLG)',
+        department: 'Rekayasa Perangkat Lunak (RPL)',
       },
     },
     breadcrumb: {
@@ -1085,11 +1079,7 @@ function generatePages() {
         name: a.author.name,
         jobTitle: a.author.role,
         url: `${SITE_URL}/profil`,
-        sameAs: [
-          siteConfig.contacts.linkedin?.url,
-          siteConfig.contacts.instagram.url,
-          siteConfig.contacts.tiktokOffice.url,
-        ].filter(Boolean),
+        sameAs: getVerifiedSameAs(),
       },
       publisher: {
         '@type': 'Person',
@@ -1277,11 +1267,7 @@ function generatePages() {
       '@id': `${SITE_URL}/#person`,
       name: siteConfig.name,
       email: siteConfig.contacts.email,
-      sameAs: [
-        siteConfig.contacts.linkedin?.url,
-        siteConfig.contacts.instagram.url,
-        siteConfig.contacts.tiktokOffice.url,
-      ].filter(Boolean),
+      sameAs: getVerifiedSameAs(),
     },
     breadcrumb: {
       '@type': 'BreadcrumbList',
@@ -1309,6 +1295,7 @@ function generatePages() {
               <h2>Kanal Komunikasi Terverifikasi</h2>
               <ul>
                 <li><strong>Email Utama:</strong> <a href="mailto:${siteConfig.contacts.email}">${siteConfig.contacts.email}</a> — kanal utama untuk diskusi proyek, tawaran kolaborasi, atau pertanyaan teknis.</li>
+                ${siteConfig.contacts.github ? `<li><strong>GitHub:</strong> <a href="${siteConfig.contacts.github.url}">${escapeHtml(siteConfig.contacts.github.handle)}</a> — repositori kode sumber dan proyek perangkat lunak.</li>` : ''}
                 ${siteConfig.contacts.linkedin ? `<li><strong>LinkedIn Profesional:</strong> <a href="${siteConfig.contacts.linkedin.url}">${escapeHtml(siteConfig.contacts.linkedin.handle)}</a> — profil profesional dan jaringan karir rekayasa perangkat lunak.</li>` : ''}
                 <li><strong>Instagram Personal:</strong> <a href="${siteConfig.contacts.instagram.url}">${escapeHtml(siteConfig.contacts.instagram.handle)}</a> — pembaruan dan komunikasi personal.</li>
                 <li><strong>TikTok Utama (NEXUS Office):</strong> <a href="${siteConfig.contacts.tiktokOffice.url}">${escapeHtml(siteConfig.contacts.tiktokOffice.handle)}</a> — eksplorasi teknologi AI, coding, dan keseharian pengembang mandiri.</li>

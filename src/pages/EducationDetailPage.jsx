@@ -4,6 +4,7 @@ import SEO from '../components/common/SEO'
 import SectionHeader from '../components/common/SectionHeader'
 import Reveal from '../components/common/Reveal'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function EducationDetailPage() {
@@ -12,15 +13,17 @@ function EducationDetailPage() {
     '@type': 'Article',
     headline: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
     description:
-      'Dokumentasi jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga jurusan PPLG, kurikulum pemrograman web, dan pengembangan keterampilan rekayasa software.',
+      'Ringkasan jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL) serta penerapannya dalam proyek pengembangan perangkat lunak.',
     author: {
       '@type': 'Person',
+      '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
       jobTitle: siteConfig.role,
       url: siteConfig.siteUrl,
     },
     publisher: {
       '@type': 'Person',
+      '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
     },
     url: `${siteConfig.siteUrl}/pendidikan`,
@@ -34,18 +37,15 @@ function EducationDetailPage() {
     },
   }
 
+  useJsonLd(educationSchema)
+
   return (
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
         title="Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan"
-        description="Dokumentasi jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga jurusan PPLG, kurikulum pemrograman web, dan pengembangan keterampilan rekayasa software."
+        description="Ringkasan jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL) serta penerapannya dalam proyek pengembangan perangkat lunak."
         path="/pendidikan"
         image="/images/og-image.png"
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(educationSchema) }}
       />
 
       <div className="container">

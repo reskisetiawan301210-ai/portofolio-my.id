@@ -9,6 +9,7 @@ import { useLanguage } from '../context/LanguageContext'
 import { projectsData } from '../data/portfolioData'
 import omnisphereConfig from '../config/omnisphereConfig'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function ProjectDetailPage() {
@@ -18,6 +19,60 @@ function ProjectDetailPage() {
 
   const currentIndex = projectsData.findIndex((p) => p.slug === slug)
   const project = projectsData[currentIndex]
+
+  const schemaType = project
+    ? project.schemaType || (project.isConcept ? 'CreativeWork' : 'SoftwareApplication')
+    : 'CreativeWork'
+  const ogPreviewImage = project ? project.ogImage || project.image || '/images/og-image.png' : '/images/og-image.png'
+
+  const projectSchema = project
+    ? {
+        '@context': 'https://schema.org',
+        '@type': schemaType,
+        name: project.title,
+        description: project.oneLiner,
+        url: `${siteConfig.siteUrl}/proyek/${project.slug}`,
+        image: {
+          '@type': 'ImageObject',
+          url: `${siteConfig.siteUrl}${ogPreviewImage}`,
+          contentUrl: `${siteConfig.siteUrl}${ogPreviewImage}`,
+          caption: `${project.title} – Dokumentasi Proyek Reski Setiawan`,
+          creditText: siteConfig.name,
+          creator: { '@id': `${siteConfig.siteUrl}/#person` },
+        },
+        author: {
+          '@type': 'Person',
+          '@id': `${siteConfig.siteUrl}/#person`,
+          name: siteConfig.name,
+          jobTitle: siteConfig.role,
+          url: siteConfig.siteUrl,
+        },
+        creator: {
+          '@type': 'Person',
+          '@id': `${siteConfig.siteUrl}/#person`,
+          name: siteConfig.name,
+        },
+        ...(schemaType === 'SoftwareApplication' && {
+          applicationCategory: project.applicationCategory || 'MultimediaApplication',
+          operatingSystem: project.operatingSystem || 'Android',
+        }),
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
+            { '@type': 'ListItem', position: 2, name: 'Karya', item: `${siteConfig.siteUrl}/proyek` },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: project.title,
+              item: `${siteConfig.siteUrl}/proyek/${project.slug}`,
+            },
+          ],
+        },
+      }
+    : null
+
+  useJsonLd(projectSchema)
 
   if (!project) {
     return (
@@ -56,53 +111,6 @@ function ProjectDetailPage() {
   const features = isEn && project.featuresEn ? project.featuresEn : project.features || []
   const otherProjects = projectsData.filter((p) => p.slug !== project.slug)
 
-  const schemaType =
-    project.schemaType || (project.isConcept ? 'CreativeWork' : 'SoftwareApplication')
-  const ogPreviewImage = project.ogImage || project.image || '/images/og-image.png'
-
-  const projectSchema = {
-    '@context': 'https://schema.org',
-    '@type': schemaType,
-    name: project.title,
-    description: project.oneLiner,
-    url: `${siteConfig.siteUrl}/proyek/${project.slug}`,
-    image: {
-      '@type': 'ImageObject',
-      url: `${siteConfig.siteUrl}${ogPreviewImage}`,
-      contentUrl: `${siteConfig.siteUrl}${ogPreviewImage}`,
-      caption: `${project.title} – Dokumentasi Proyek Reski Setiawan`,
-    },
-    author: {
-      '@type': 'Person',
-      '@id': `${siteConfig.siteUrl}/#person`,
-      name: siteConfig.name,
-      jobTitle: siteConfig.role,
-      url: siteConfig.siteUrl,
-    },
-    creator: {
-      '@type': 'Person',
-      '@id': `${siteConfig.siteUrl}/#person`,
-      name: siteConfig.name,
-    },
-    ...(schemaType === 'SoftwareApplication' && {
-      applicationCategory: project.applicationCategory || 'MultimediaApplication',
-      operatingSystem: project.operatingSystem || 'Android',
-    }),
-    breadcrumb: {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
-        { '@type': 'ListItem', position: 2, name: 'Karya', item: `${siteConfig.siteUrl}/proyek` },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: project.title,
-          item: `${siteConfig.siteUrl}/proyek/${project.slug}`,
-        },
-      ],
-    },
-  }
-
   const seoTitle =
     project.slug === 'omnisphere'
       ? 'OmniSphere – Pemutar Musik Android | Reski Setiawan'
@@ -137,11 +145,6 @@ function ProjectDetailPage() {
         description={project.oneLiner}
         path={`/proyek/${project.slug}`}
         image={ogPreviewImage}
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectSchema) }}
       />
 
       <div className="container">

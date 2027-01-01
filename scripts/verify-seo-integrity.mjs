@@ -221,6 +221,16 @@ for (const route of expectedRoutes) {
         console.error(`❌ Route ${route}: JSON-LD missing @context, @type, or @graph`)
         errorCount++
       }
+      if (route === '/') {
+        const personNode = (parsed['@graph'] || []).find((n) => n['@type'] === 'Person')
+        if (!personNode || personNode['@id'] !== 'https://reskisetiawan-dev.my.id/#person') {
+          console.error(`❌ Route /: Missing canonical Person @id`)
+          errorCount++
+        } else if (!(personNode.sameAs || []).includes('https://github.com/reskisetiawan301210-ai')) {
+          console.error(`❌ Route /: Person sameAs missing verified GitHub profile`)
+          errorCount++
+        }
+      }
       if (route === '/proyek/omnisphere') {
         if (parsed['@type'] !== 'SoftwareApplication' || parsed.operatingSystem !== 'Android') {
           console.error(`❌ Route ${route}: Expected SoftwareApplication with operatingSystem Android`)

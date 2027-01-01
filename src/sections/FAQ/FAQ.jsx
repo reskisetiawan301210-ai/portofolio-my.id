@@ -8,32 +8,32 @@ const FAQ_ITEMS_ID = [
   {
     question: 'Siapa itu Reski Setiawan?',
     answer:
-      'Reski Setiawan adalah Software Engineer dan Web Developer muda asal Majalengka, Jawa Barat. Saat ini, ia menempuh pendidikan di SMKN 1 Talaga kelas 10 program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG / RPL). Dalam dunia teknologi, Reski berfokus pada rekayasa web modern, arsitektur perangkat lunak, serta eksplorasi sistem cerdas dan keamanan siber.',
+      'Reski Setiawan adalah Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Ia berfokus pada pengembangan aplikasi web modern, aplikasi Android, eksperimen perangkat keras ESP32-S3, serta keamanan siber.',
   },
   {
     question: 'Apa yang membedakan Reski Setiawan dari individu lain dengan nama serupa?',
     answer:
-      'Reski Setiawan (juga dikenal dengan alias pengembang PixelForgeDev) secara spesifik adalah praktisi teknologi rekayasa web modern (React, PWA, Supabase), eksplorasi IoT mikrokontroler, dan riset arsitektur multi-agent AI asal Jawa Barat. Seluruh rekam jejak resmi, karya perangkat lunak, dan sertifikasinya dikelola mandiri melalui website resmi https://reskisetiawan-dev.my.id.',
+      'Reski Setiawan secara spesifik adalah pengembang web dan perangkat lunak asal Majalengka, Jawa Barat di balik aplikasi Android OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Seluruh rekam jejak, karya, dan sertifikasinya dipublikasikan melalui https://reskisetiawan-dev.my.id dan GitHub @reskisetiawan301210-ai.',
   },
   {
     question: 'Bagaimana perjalanan awal Reski Setiawan di dunia pemrograman?',
     answer:
-      'Reski mulai tertarik dan mendalami dunia koding sejak awal kelas 9 SMP melalui eksperimen mikrokontroler dan perangkat keras seperti Arduino dan modul ESP (Internet of Things). Dari pemahaman logika sistem tersebut, ia memperluas fokus ke rekayasa perangkat lunak, web development modern, dan cybersecurity.',
+      'Reski mulai mendalami pemrograman melalui eksperimen mikrokontroler dan perangkat keras seperti Arduino serta modul ESP (Internet of Things). Dari pemahaman logika sistem tertanam tersebut, ia memperluas fokus ke pengembangan aplikasi web modern, aplikasi Android Flutter, dan keamanan siber.',
   },
   {
     question: 'Proyek dan karya apa saja yang telah dibangun oleh Reski Setiawan?',
     answer:
-      'Karya utama yang dikembangkan secara mandiri meliputi LifeHub AI (personal productivity workspace dengan PWA dan Supabase di https://lifehub-ai.my.id/), konsep sistem cerdas multi-agent NEXUS AI OFFICE, serta berbagai proyek eksperimen sistem cerdas terhubung (IoT).',
+      'Karya yang dikembangkan meliputi aplikasi pemutar musik Android OmniSphere (Flutter), AURA GLOBAL Web Studio (https://auraglobal.my.id/), platform ruang kerja produktivitas LifeHub AI (https://lifehub-ai.my.id/), konsep sistem multi-agent NEXUS AI OFFICE, serta robot asisten suara AI ALEKSA berbasis ESP32-S3.',
   },
   {
     question: 'Sertifikasi industri apa saja yang dimiliki oleh Reski Setiawan?',
     answer:
-      'Reski Setiawan memegang 8 kredensial industri terverifikasi dari Fortinet (NSE 3 Cybersecurity & FortiGate 7.6 Operator), Cisco Networking Academy (Introduction to Cybersecurity), Dicoding Indonesia (Belajar Dasar AI), Google & Coursera (Digital Marketing), IBM SkillsBuild (Python for Data Science & AI), dan freeCodeCamp (Responsive Web Design).',
+      'Reski Setiawan memegang 8 sertifikasi terverifikasi dari Fortinet (NSE 3 Cybersecurity & FortiGate 7.6 Operator), Cisco Networking Academy (Introduction to Cybersecurity), Dicoding Indonesia (Belajar Dasar AI), Google & Coursera (Digital Marketing), SoloLearn (Python 3), IBM SkillsBuild (Python for Data Science & AI), dan freeCodeCamp (Responsive Web Design).',
   },
   {
     question: 'Bagaimana cara menghubungi atau bekerja sama dengan Reski Setiawan?',
     answer:
-      'Anda dapat menghubungi Reski Setiawan melalui email resmi reskisetiawan301210@gmail.com, Instagram personal @qariol, TikTok @nexus_office3, atau melalui formulir kontak dan buku tamu interaktif di halaman beranda website ini.',
+      'Anda dapat menghubungi Reski Setiawan melalui email resmi reskisetiawan301210@gmail.com, GitHub (@reskisetiawan301210-ai), LinkedIn, Instagram @qariol, TikTok @nexus_office3, atau melalui halaman kontak resmi di https://reskisetiawan-dev.my.id/kontak.',
   },
 ]
 
@@ -41,32 +41,32 @@ const FAQ_ITEMS_EN = [
   {
     question: 'Who is Reski Setiawan?',
     answer:
-      'Reski Setiawan is a Software Engineer and Web Developer from Majalengka, West Java, Indonesia. He is currently a 10th-grade student majoring in Software and Game Development (PPLG) at SMKN 1 Talaga, focusing on modern web engineering, software architecture, and cybersecurity.',
+      'Reski Setiawan is a Software Developer and Web Developer from Majalengka, West Java, Indonesia (SMKN 1 Talaga — Rekayasa Perangkat Lunak). He focuses on modern web engineering, Android apps, ESP32-S3 hardware experiments, and cybersecurity.',
   },
   {
     question: 'What distinguishes Reski Setiawan from others with the same name?',
     answer:
-      'Reski Setiawan (also known as PixelForgeDev) specifically specializes in modern web engineering (React, PWA, Supabase), embedded microcontroller IoT systems, and multi-agent AI research from West Java. His official credentials, engineering portfolio, and software initiatives are independently published via https://reskisetiawan-dev.my.id.',
+      'Reski Setiawan is the software and web developer from Majalengka, West Java behind OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, and the ALEKSA AI voice robot. His verified projects and credentials are published at https://reskisetiawan-dev.my.id and GitHub @reskisetiawan301210-ai.',
   },
   {
     question: 'How did Reski Setiawan start his coding journey?',
     answer:
-      'Reski began coding early in 9th grade through hands-on experiments with microcontrollers and hardware such as Arduino and ESP modules (Internet of Things). From mastering system logic and hardware, he expanded his focus into software engineering, modern web development, and cybersecurity.',
+      'Reski began coding through hands-on experiments with microcontrollers and hardware such as Arduino and ESP modules (Internet of Things). From mastering system logic and embedded hardware, he expanded into modern web development, Flutter Android apps, and cybersecurity.',
   },
   {
     question: 'What key projects and software has Reski Setiawan built?',
     answer:
-      'Notable independent projects include LifeHub AI (personal productivity workspace with PWA & Supabase at https://lifehub-ai.my.id/), the NEXUS AI OFFICE multi-agent intelligence architecture, and various connected embedded IoT systems.',
+      'Key projects include the OmniSphere Android music player (Flutter), AURA GLOBAL Web Studio (https://auraglobal.my.id/), LifeHub AI personal workspace (https://lifehub-ai.my.id/), the NEXUS AI OFFICE multi-agent concept, and the ALEKSA ESP32-S3 AI voice robot.',
   },
   {
     question: 'What industry certifications does Reski Setiawan hold?',
     answer:
-      'Reski holds 8 verified credentials from Fortinet (NSE 3 Cybersecurity & FortiGate 7.6 Operator), Cisco Networking Academy (Introduction to Cybersecurity), Dicoding Indonesia (Basic AI), Google & Coursera (Digital Marketing), IBM SkillsBuild (Python for Data Science & AI), and freeCodeCamp (Responsive Web Design).',
+      'Reski holds 8 verified credentials from Fortinet (NSE 3 Cybersecurity & FortiGate 7.6 Operator), Cisco Networking Academy (Introduction to Cybersecurity), Dicoding Indonesia (Basic AI), Google & Coursera (Digital Marketing), SoloLearn (Python 3), IBM SkillsBuild (Python for Data Science & AI), and freeCodeCamp (Responsive Web Design).',
   },
   {
     question: 'How can you contact or collaborate with Reski Setiawan?',
     answer:
-      'You can contact Reski Setiawan via official email at reskisetiawan301210@gmail.com, personal Instagram @qariol, TikTok @nexus_office3, or through the contact form and interactive guestbook on this website.',
+      'You can contact Reski Setiawan via email at reskisetiawan301210@gmail.com, GitHub (@reskisetiawan301210-ai), LinkedIn, Instagram @qariol, TikTok @nexus_office3, or through the official contact page at https://reskisetiawan-dev.my.id/kontak.',
   },
 ]
 

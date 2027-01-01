@@ -4,6 +4,7 @@ import SEO from '../components/common/SEO'
 import SectionHeader from '../components/common/SectionHeader'
 import Reveal from '../components/common/Reveal'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function JourneyPage() {
@@ -12,15 +13,17 @@ function JourneyPage() {
     '@type': 'Article',
     headline: 'Perjalanan Saya: Mempelajari Pemrograman & Membangun Produk Digital Mandiri',
     description:
-      'Catatan perjalanan Reski Setiawan dari baris kode pertama sejak kelas 9 SMP melalui Arduino & ESP, menempuh pendidikan vokasi PPLG di SMKN 1 Talaga, hingga merilis produk digital LifeHub AI.',
+      'Catatan perjalanan Reski Setiawan dari eksperimen mikrokontroler Arduino & ESP hingga membangun aplikasi Android OmniSphere, LifeHub AI, AURA GLOBAL Web Studio, dan robot AI ALEKSA.',
     author: {
       '@type': 'Person',
+      '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
       jobTitle: siteConfig.role,
       url: siteConfig.siteUrl,
     },
     publisher: {
       '@type': 'Person',
+      '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
     },
     url: `${siteConfig.siteUrl}/perjalanan`,
@@ -32,6 +35,8 @@ function JourneyPage() {
       ],
     },
   }
+
+  useJsonLd(journeySchema)
 
   const milestones = [
     {
@@ -100,14 +105,9 @@ function JourneyPage() {
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
         title="Perjalanan Rekayasa &amp; Belajar Coding – Reski Setiawan"
-        description="Narasi jujur perjalanan belajar Reski Setiawan: langkah awal belajar coding sejak kelas 9 SMP melalui Arduino & ESP, menempuh studi di SMKN 1 Talaga PPLG, hingga membangun LifeHub AI."
+        description="Catatan perjalanan Reski Setiawan dari eksperimen mikrokontroler Arduino & ESP hingga membangun aplikasi Android OmniSphere, LifeHub AI, AURA GLOBAL Web Studio, dan robot AI ALEKSA."
         path="/perjalanan"
         image="/images/og-image.png"
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(journeySchema) }}
       />
 
       <div className="container">

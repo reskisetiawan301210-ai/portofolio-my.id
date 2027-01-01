@@ -6,6 +6,7 @@ import BrowserPreviewFrame from '../components/ui/BrowserPreviewFrame'
 import { useLanguage } from '../context/LanguageContext'
 import { projectsData } from '../data/portfolioData'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function ProjectsPage() {
@@ -45,6 +46,8 @@ function ProjectsPage() {
     },
   }
 
+  useJsonLd(projectsSchema)
+
   return (
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
@@ -52,11 +55,6 @@ function ProjectsPage() {
         description="Katalog proyek Reski Setiawan: OmniSphere (Flutter Android), AURA GLOBAL Web Studio, LifeHub AI Workspace, NEXUS AI OFFICE, dan robot AI ALEKSA."
         path="/proyek"
         image="/images/og-image.png"
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectsSchema) }}
       />
 
       <div className="container">

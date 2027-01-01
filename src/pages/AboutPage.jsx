@@ -4,37 +4,30 @@ import SEO from '../components/common/SEO'
 import SectionHeader from '../components/common/SectionHeader'
 import Reveal from '../components/common/Reveal'
 import { techStackData } from '../data/portfolioData'
-import siteConfig from '../config/site'
+import siteConfig, { getVerifiedSameAs } from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function AboutPage() {
   const aboutSchema = {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
-    name: 'Profil Reski Setiawan – Software Engineer & Web Developer',
+    name: 'Profil Reski Setiawan – Software Developer & Web Developer',
     description:
-      'Profil personal dan latar belakang Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga.',
+      'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL.',
     url: `${siteConfig.siteUrl}/profil`,
     mainEntity: {
       '@type': 'Person',
       '@id': `${siteConfig.siteUrl}/#person`,
-      name: 'Reski Setiawan',
-      alternateName: 'PixelForgeDev',
-      jobTitle: 'Software Engineer & Web Developer',
+      name: siteConfig.name,
+      jobTitle: siteConfig.role,
+      url: siteConfig.siteUrl,
       image: `${siteConfig.siteUrl}/images/og-image.png`,
-      sameAs: [
-        siteConfig.contacts.linkedin?.url,
-        siteConfig.contacts.instagram?.url,
-        siteConfig.contacts.tiktokOffice?.url,
-      ].filter(Boolean),
-      alumniOf: {
-        '@type': 'EducationalOrganization',
-        name: 'SMP Negeri 1 Talaga',
-      },
+      sameAs: getVerifiedSameAs(),
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Pengembangan Perangkat Lunak dan Gim (PPLG)',
+        department: 'Rekayasa Perangkat Lunak (RPL)',
       },
     },
     breadcrumb: {
@@ -46,18 +39,15 @@ function AboutPage() {
     },
   }
 
+  useJsonLd(aboutSchema)
+
   return (
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
-        title="Profil Reski Setiawan – Software Engineer & Web Developer"
-        description="Profil personal dan latar belakang Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga."
+        title="Profil Reski Setiawan – Software Developer & Web Developer"
+        description="Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL."
         path="/profil"
         image="/images/og-image.png"
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
       />
 
       <div className="container">

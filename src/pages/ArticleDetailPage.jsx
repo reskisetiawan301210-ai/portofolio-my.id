@@ -3,7 +3,8 @@ import { useParams, Link } from 'react-router-dom'
 import SEO from '../components/common/SEO'
 import NotFoundPage from './NotFoundPage'
 import { articlesData } from '../data/articlesData'
-import siteConfig from '../config/site'
+import siteConfig, { getVerifiedSameAs } from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './ArticleDetailPage.css'
 
 function getCategoryPillClass(category) {
@@ -56,19 +57,11 @@ function ArticleDetailPage() {
         name: article.author.name,
         jobTitle: article.author.role,
         url: `${siteConfig.siteUrl}/profil`,
-        sameAs: [
-          siteConfig.contacts.linkedin?.url,
-          siteConfig.contacts.instagram.url,
-          siteConfig.contacts.tiktokOffice.url,
-        ].filter(Boolean),
+        sameAs: getVerifiedSameAs(),
         affiliation: {
           '@type': 'EducationalOrganization',
           name: 'SMKN 1 Talaga',
-          department: 'PPLG (Pengembangan Perangkat Lunak dan Gim)',
-        },
-        alumniOf: {
-          '@type': 'EducationalOrganization',
-          name: 'SMKN 1 Talaga',
+          department: 'Rekayasa Perangkat Lunak (RPL)',
         },
       },
       publisher: {
@@ -91,25 +84,7 @@ function ArticleDetailPage() {
     }
   }, [article])
 
-  // Sinkronisasi structured data untuk navigasi SPA tanpa menduplikasi script statis di DOM
-  React.useEffect(() => {
-    if (!blogPostingSchema) return
-    const existingStatic = document.getElementById('schema-jsonld')
-    if (existingStatic) {
-      existingStatic.textContent = JSON.stringify(blogPostingSchema)
-    } else {
-      let dynamicTag = document.querySelector('head script[data-rh="article-schema"]')
-      if (!dynamicTag) {
-        dynamicTag = document.createElement('script')
-        dynamicTag.type = 'application/ld+json'
-        dynamicTag.setAttribute('data-rh', 'article-schema')
-        dynamicTag.textContent = JSON.stringify(blogPostingSchema)
-        document.head.appendChild(dynamicTag)
-      } else {
-        dynamicTag.textContent = JSON.stringify(blogPostingSchema)
-      }
-    }
-  }, [blogPostingSchema])
+  useJsonLd(blogPostingSchema)
 
   if (!article) {
     return <NotFoundPage />

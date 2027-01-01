@@ -4,6 +4,7 @@ import SEO from '../components/common/SEO'
 import Reveal from '../components/common/Reveal'
 import { certificatesData, CERTIFICATE_CATEGORIES } from '../data/certificatesData'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './CertificatesPage.css'
 
 function CertificatesPage() {
@@ -109,7 +110,8 @@ function CertificatesPage() {
           contentUrl: `${siteConfig.siteUrl}${item.image}`,
           caption: item.alt,
           description: item.description,
-          author: { '@type': 'Person', name: siteConfig.name },
+          creditText: siteConfig.name,
+          creator: { '@id': `${siteConfig.siteUrl}/#person` },
         },
         about: item.description,
       },
@@ -123,6 +125,8 @@ function CertificatesPage() {
     },
   }
 
+  useJsonLd(credentialsSchema)
+
   return (
     <main className="certificates-page-wrap page-enter">
       <SEO
@@ -130,12 +134,6 @@ function CertificatesPage() {
         description="Daftar 8 sertifikasi terverifikasi Reski Setiawan dari Dicoding, Fortinet, Google, Cisco, SoloLearn, freeCodeCamp, dan IBM di bidang AI, Cyber, & Web."
         path="/sertifikat"
         image="/images/certificates/dicoding-dasar-ai.webp"
-      />
-
-      {/* Structured data injected via helmet script */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(credentialsSchema) }}
       />
 
       <div className="certificates-page-container">

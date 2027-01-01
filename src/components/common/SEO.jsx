@@ -1,11 +1,13 @@
-import React from 'react'
+import React, { useMemo } from 'react'
 import { Helmet } from 'react-helmet-async'
-import siteConfig, { isProductionDomainConfigured } from '../../config/site'
+import siteConfig, { isProductionDomainConfigured, getVerifiedSameAs } from '../../config/site'
+import useJsonLd from '../../utils/useJsonLd'
 
 /**
  * Komponen SEO Dinamis per Rute menggunakan react-helmet-async.
  * Mengelola <title>, meta description, Open Graph, Twitter Cards, robots,
- * canonical URL (hanya jika domain produksi aktif), dan JSON-LD terstruktur.
+ * canonical URL (hanya jika domain produksi aktif dan tidak noIndex), serta
+ * sinkronisasi JSON-LD beranda via useJsonLd tanpa duplikasi DOM.
  */
 function SEO({
   title,
@@ -27,112 +29,69 @@ function SEO({
     ? `${siteConfig.siteUrl}${activeImage}`
     : activeImage
 
-  // JSON-LD terstruktur lengkap: Person, WebSite, ProfilePage, ProfessionalService, FAQPage
-  let structuredData = null
-  if (isHomePage) {
-    const verifiedSameAs = [
-      siteConfig.contacts.linkedin?.url,
-      siteConfig.contacts.instagram?.url,
-      siteConfig.contacts.tiktokOffice?.url,
-    ].filter(Boolean)
+  // JSON-LD terstruktur lengkap khusus halaman beranda
+  const homeStructuredData = useMemo(() => {
+    if (!isHomePage) return null
+
+    const verifiedSameAs = getVerifiedSameAs()
 
     const personSchema = {
       '@type': 'Person',
       '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
-      alternateName: ['PixelForgeDev'],
       jobTitle: siteConfig.role,
       url: siteConfig.siteUrl,
       image: `${siteConfig.siteUrl}/images/og-image.png`,
       email: siteConfig.contacts.email,
-      description: siteConfig.description,
+      description:
+        'Reski Setiawan adalah Software Developer dan Web Developer asal Majalengka, Jawa Barat yang membangun aplikasi Android OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot asisten suara AI ALEKSA. Siswa SMKN 1 Talaga — RPL.',
       disambiguatingDescription:
-        'Software engineer, web developer, and 10th-grade vocational student in Software and Game Development (PPLG) at SMKN 1 Talaga, West Java, Indonesia. Focused on modern web engineering, IoT systems, and software development, distinguishing from other individuals named Reski Setiawan.',
+        'Software Developer and Web Developer from Majalengka, West Java, Indonesia (SMKN 1 Talaga — Rekayasa Perangkat Lunak). Creator of OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, NEXUS AI OFFICE, and ALEKSA AI voice robot.',
       subjectOf: [
         {
           '@type': 'Article',
-          headline: 'Siapa Reski Setiawan? Profil Software Engineer Muda dan Web Developer Asal Jawa Barat',
+          headline: 'Siapa Reski Setiawan? Filosofi Kerja, Motivasi, dan Perjalanan Rekayasa Perangkat Lunak',
           url: `${siteConfig.siteUrl}/blog/siapa-reski-setiawan-profil-software-engineer-web-developer`,
           mainEntityOfPage: {
             '@type': 'WebPage',
             '@id': `${siteConfig.siteUrl}/blog/siapa-reski-setiawan-profil-software-engineer-web-developer`,
           },
           image: `${siteConfig.siteUrl}/images/articles/profil-developer.webp`,
-          author: {
-            '@type': 'Person',
-            '@id': `${siteConfig.siteUrl}/#person`,
-            name: 'Reski Setiawan',
-            url: `${siteConfig.siteUrl}/profil`,
-          },
-          publisher: {
-            '@type': 'Person',
-            '@id': `${siteConfig.siteUrl}/#person`,
-            name: 'Reski Setiawan',
-            url: `${siteConfig.siteUrl}/profil`,
-          },
+          author: { '@id': `${siteConfig.siteUrl}/#person` },
+          publisher: { '@id': `${siteConfig.siteUrl}/#person` },
           datePublished: '2026-10-20',
         },
         {
           '@type': 'Article',
-          headline: 'FAQ Reski Setiawan: Pertanyaan Populer Seputar Profil, Pendidikan, dan Proyek',
+          headline: 'FAQ Reski Setiawan: Pertanyaan Umum Seputar Keahlian, Status, dan Proyek',
           url: `${siteConfig.siteUrl}/blog/faq-reski-setiawan-pendidikan-proyek-keahlian`,
           mainEntityOfPage: {
             '@type': 'WebPage',
             '@id': `${siteConfig.siteUrl}/blog/faq-reski-setiawan-pendidikan-proyek-keahlian`,
           },
-          image: `${siteConfig.siteUrl}/images/articles/pplg-smk-learning.webp`,
-          author: {
-            '@type': 'Person',
-            '@id': `${siteConfig.siteUrl}/#person`,
-            name: 'Reski Setiawan',
-            url: `${siteConfig.siteUrl}/profil`,
-          },
-          publisher: {
-            '@type': 'Person',
-            '@id': `${siteConfig.siteUrl}/#person`,
-            name: 'Reski Setiawan',
-            url: `${siteConfig.siteUrl}/profil`,
-          },
+          image: `${siteConfig.siteUrl}/images/articles/seo-knowledge-graph.webp`,
+          author: { '@id': `${siteConfig.siteUrl}/#person` },
+          publisher: { '@id': `${siteConfig.siteUrl}/#person` },
           datePublished: '2026-10-20',
         },
         {
           '@type': 'Article',
-          headline: 'Tentang Saya: Perjalanan di Dunia Software Development',
+          headline: 'Catatan Siswa RPL SMKN 1 Talaga: Memadukan Kurikulum Kejuruan dan Eksplorasi Coding Mandiri',
           url: `${siteConfig.siteUrl}/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer`,
           mainEntityOfPage: {
             '@type': 'WebPage',
             '@id': `${siteConfig.siteUrl}/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer`,
           },
-          image: `${siteConfig.siteUrl}/images/articles/profil-developer.webp`,
-          author: {
-            '@type': 'Person',
-            '@id': `${siteConfig.siteUrl}/#person`,
-            name: 'Reski Setiawan',
-            url: `${siteConfig.siteUrl}/profil`,
-          },
-          publisher: {
-            '@type': 'Person',
-            '@id': `${siteConfig.siteUrl}/#person`,
-            name: 'Reski Setiawan',
-            url: `${siteConfig.siteUrl}/profil`,
-          },
+          image: `${siteConfig.siteUrl}/images/articles/pplg-smk-learning.webp`,
+          author: { '@id': `${siteConfig.siteUrl}/#person` },
+          publisher: { '@id': `${siteConfig.siteUrl}/#person` },
           datePublished: '2026-10-15',
         },
       ],
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Pengembangan Perangkat Lunak dan Gim (PPLG)',
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Talaga',
-          addressRegion: 'Jawa Barat',
-          addressCountry: 'ID',
-        },
-      },
-      alumniOf: {
-        '@type': 'EducationalOrganization',
-        name: 'SMP Negeri 1 Talaga',
+        department: 'Rekayasa Perangkat Lunak (RPL)',
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Talaga',
@@ -147,8 +106,17 @@ function SEO({
           applicationCategory: 'MultimediaApplication',
           operatingSystem: 'Android',
           url: `${siteConfig.siteUrl}/proyek/omnisphere`,
+          image: `${siteConfig.siteUrl}/images/og/omnisphere-og.png`,
           description:
             'Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.',
+        },
+        {
+          '@type': 'WebApplication',
+          name: 'AURA GLOBAL Web Studio',
+          url: `${siteConfig.siteUrl}/proyek/aura-global`,
+          image: `${siteConfig.siteUrl}/images/projects/aura-global.webp`,
+          description:
+            'Platform web studio modern untuk layanan pembuatan website bisnis, UMKM, dan profil profesional.',
         },
         {
           '@type': 'SoftwareApplication',
@@ -156,18 +124,22 @@ function SEO({
           applicationCategory: 'ProductivityApplication',
           operatingSystem: 'Web, Progressive Web App',
           url: 'https://lifehub-ai.my.id/',
+          image: `${siteConfig.siteUrl}/images/projects/lifehub-ai.webp`,
           description: 'Platform personal workspace produktivitas harian terintegrasi Supabase dan PWA.',
         },
         {
           '@type': 'CreativeWork',
           name: 'NEXUS AI OFFICE',
           alternateName: 'NEXUS Kantor AI',
+          url: `${siteConfig.siteUrl}/proyek/nexus-ai-office`,
+          image: `${siteConfig.siteUrl}/images/projects/nexus-ai-office.webp`,
           description: 'Eksplorasi konsep arsitektur sistem ruang kerja bersama kolaborasi multi-agent AI.',
         },
         {
           '@type': 'CreativeWork',
           name: 'ALEKSA, Robot Asisten Suara AI',
           url: `${siteConfig.siteUrl}/proyek/aleksa-robot-ai`,
+          image: `${siteConfig.siteUrl}/images/og/aleksa-og.png`,
           description: 'Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.',
         },
       ],
@@ -183,93 +155,77 @@ function SEO({
           '@type': 'EducationalOccupationalCredential',
           name: 'Belajar Dasar AI',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/dicoding-dasar-ai.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Dicoding Indonesia' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'NSE 3 Certified in Cybersecurity',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/fortinet-nse3-cybersecurity.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Fortinet Training Institute' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'FortiGate 7.6 Operator Self-Paced',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/fortinet-fortigate-operator.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Fortinet Training Institute' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'The Fundamentals of Digital Marketing',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/google-digital-marketing.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Google & Coursera' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'Introduction to Cybersecurity',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/cisco-intro-cybersecurity.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Cisco Networking Academy' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'Python 3 Tutorial Course',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/sololearn-python-3.webp`,
           recognizedBy: { '@type': 'Organization', name: 'SoloLearn' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'Responsive Web Design Certification',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/freecodecamp-responsive-web-design.webp`,
           recognizedBy: { '@type': 'Organization', name: 'freeCodeCamp' },
         },
         {
           '@type': 'EducationalOccupationalCredential',
           name: 'IBM Python for Data Science, AI & Development',
           credentialCategory: 'certificate',
+          url: `${siteConfig.siteUrl}/sertifikat`,
+          image: `${siteConfig.siteUrl}/images/certificates/ibm-python-data-science-ai.webp`,
           recognizedBy: { '@type': 'Organization', name: 'IBM SkillsBuild / Coursera' },
         },
       ],
       knowsAbout: [
-        {
-          '@type': 'DefinedTerm',
-          name: 'Software Engineering',
-          sameAs: 'https://www.wikidata.org/wiki/Q8078',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'Web Development',
-          sameAs: 'https://www.wikidata.org/wiki/Q11059',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'React',
-          sameAs: 'https://www.wikidata.org/wiki/Q19399674',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'Artificial Intelligence',
-          sameAs: 'https://www.wikidata.org/wiki/Q11660',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'Progressive Web App',
-          sameAs: 'https://www.wikidata.org/wiki/Q25110830',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'Cybersecurity',
-          sameAs: 'https://www.wikidata.org/wiki/Q3510521',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'Arduino',
-          sameAs: 'https://www.wikidata.org/wiki/Q175957',
-        },
-        {
-          '@type': 'DefinedTerm',
-          name: 'Internet of Things',
-          sameAs: 'https://www.wikidata.org/wiki/Q250462',
-        },
-        'PPLG',
+        { '@type': 'DefinedTerm', name: 'Software Development', sameAs: 'https://www.wikidata.org/wiki/Q8078' },
+        { '@type': 'DefinedTerm', name: 'Web Development', sameAs: 'https://www.wikidata.org/wiki/Q11059' },
+        { '@type': 'DefinedTerm', name: 'React', sameAs: 'https://www.wikidata.org/wiki/Q19399674' },
+        { '@type': 'DefinedTerm', name: 'Artificial Intelligence', sameAs: 'https://www.wikidata.org/wiki/Q11660' },
+        { '@type': 'DefinedTerm', name: 'Progressive Web App', sameAs: 'https://www.wikidata.org/wiki/Q25110830' },
+        { '@type': 'DefinedTerm', name: 'Cybersecurity', sameAs: 'https://www.wikidata.org/wiki/Q3510521' },
+        { '@type': 'DefinedTerm', name: 'Arduino', sameAs: 'https://www.wikidata.org/wiki/Q175957' },
+        { '@type': 'DefinedTerm', name: 'Internet of Things', sameAs: 'https://www.wikidata.org/wiki/Q250462' },
+        'Flutter',
         'Rekayasa Perangkat Lunak',
         'Frontend Architecture',
         'Tailwind CSS',
@@ -279,8 +235,7 @@ function SEO({
         'Laravel',
         'Supabase',
         'Multi-Agent Systems',
-        'Robotics & IoT',
-        'Microcontroller ESP32 & ESP8266',
+        'ESP32-S3 & Xiaozhi',
       ],
     }
 
@@ -289,42 +244,34 @@ function SEO({
       '@id': `${siteConfig.siteUrl}/#website`,
       name: 'Reski Setiawan Portofolio',
       url: siteConfig.siteUrl,
-      description: siteConfig.description,
+      description: 'Portofolio resmi Reski Setiawan, Software Developer & Web Developer asal Majalengka, Jawa Barat.',
       inLanguage: 'id-ID',
-      author: {
-        '@id': `${siteConfig.siteUrl}/#person`,
-      },
+      author: { '@id': `${siteConfig.siteUrl}/#person` },
     }
 
     const profilePageSchema = {
       '@type': 'ProfilePage',
       '@id': `${siteConfig.siteUrl}/#profilepage`,
       url: siteConfig.siteUrl,
-      name: 'Profil Reski Setiawan – Software Engineer & Web Developer',
-      isPartOf: {
-        '@id': `${siteConfig.siteUrl}/#website`,
-      },
-      mainEntity: {
-        '@id': `${siteConfig.siteUrl}/#person`,
-      },
+      name: siteConfig.title,
+      isPartOf: { '@id': `${siteConfig.siteUrl}/#website` },
+      mainEntity: { '@id': `${siteConfig.siteUrl}/#person` },
     }
 
     const professionalServiceSchema = {
       '@type': 'ProfessionalService',
       '@id': `${siteConfig.siteUrl}/#service`,
-      name: 'Reski Setiawan – Web Development & Software Engineering',
+      name: 'Reski Setiawan – Web Development & Software Development',
       url: siteConfig.siteUrl,
-      provider: {
-        '@id': `${siteConfig.siteUrl}/#person`,
-      },
+      provider: { '@id': `${siteConfig.siteUrl}/#person` },
       areaServed: 'Indonesia',
       description:
         'Layanan rekayasa web modern, pembuatan website berkinerja tinggi, Progressive Web Apps (PWA), integrasi AI, dan solusi digital terstruktur.',
       serviceType: [
         'Pengembangan Website Modern & Responsif',
         'Arsitektur Frontend React & PWA',
-        'Optimasi SEO Teknis & Knowledge Graph',
-        'Integrasi AI & Automasi Sistem',
+        'Optimasi SEO Teknis & Metadata Semantik',
+        'Integrasi AI & Eksperimen Perangkat Keras',
       ],
     }
 
@@ -337,45 +284,37 @@ function SEO({
           name: 'Siapa itu Reski Setiawan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Reski Setiawan adalah Software Engineer dan Web Developer muda asal Majalengka, Jawa Barat. Saat ini, ia menempuh pendidikan di SMKN 1 Talaga kelas 10 program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG / RPL). Dalam rekayasa perangkat lunak, Reski berfokus pada teknologi web modern, arsitektur aplikasi, serta eksplorasi sistem cerdas dan keamanan siber.',
+            text: 'Reski Setiawan adalah Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Ia berfokus pada pengembangan aplikasi web modern, aplikasi Android, eksperimen perangkat keras ESP32-S3, serta keamanan siber.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Di mana Reski Setiawan bersekolah dan apa latar belakangnya?',
+          name: 'Proyek dan karya apa saja yang telah dibangun oleh Reski Setiawan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Reski Setiawan adalah alumni SMP Negeri 1 Talaga (lulusan 2026) dan saat ini menempuh pendidikan vokasi di SMKN 1 Talaga kelas 10 jurusan Pengembangan Perangkat Lunak dan Gim (PPLG / Rekayasa Perangkat Lunak).',
+            text: 'Karya yang dikembangkan meliputi aplikasi pemutar musik Android OmniSphere (Flutter), AURA GLOBAL Web Studio (https://auraglobal.my.id/), platform ruang kerja produktivitas LifeHub AI (https://lifehub-ai.my.id/), konsep sistem multi-agent NEXUS AI OFFICE, serta robot asisten suara AI ALEKSA berbasis ESP32-S3.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Bagaimana perjalanan awal Reski Setiawan di dunia koding?',
+          name: 'Sertifikasi industri apa saja yang dimiliki oleh Reski Setiawan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Reski mulai menyukai dunia koding sejak awal kelas 9 SMP melalui eksplorasi perangkat keras dan mikrokontroler seperti Arduino dan modul ESP (Internet of Things). Dari logika komputasi tersebut, ia memperluas fokus ke rekayasa perangkat lunak (software engineering), web development modern, dan keamanan siber (cybersecurity).',
+            text: 'Reski Setiawan memegang 8 sertifikasi terverifikasi dari Fortinet (NSE 3 Cybersecurity & FortiGate 7.6 Operator), Cisco Networking Academy (Introduction to Cybersecurity), Dicoding Indonesia (Belajar Dasar AI), Google & Coursera (Digital Marketing), SoloLearn (Python 3), IBM SkillsBuild (Python for Data Science & AI), dan freeCodeCamp (Responsive Web Design).',
           },
         },
         {
           '@type': 'Question',
-          name: 'Apa saja proyek digital yang dibangun oleh Reski Setiawan?',
+          name: 'Bagaimana cara menghubungi atau bekerja sama dengan Reski Setiawan?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Karya utama yang dikembangkan meliputi platform personal productivity workspace LifeHub AI (https://lifehub-ai.my.id/) berbasis PWA & Supabase, konsep arsitektur kolaboratif multi-agent NEXUS AI OFFICE, serta serangkaian proyek IoT mikrokontroler.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Apa teknologi dan sertifikasi yang dimiliki oleh Reski Setiawan?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Reski Setiawan menguasai JavaScript, React, Tailwind CSS, Vite, HTML5 semantik, PHP, Laravel, Supabase, arsitektur PWA, serta C++ dan Python untuk IoT dan AI. Ia juga tersertifikasi resmi dalam bidang keamanan siber (Fortinet NSE 3 & Cisco Networking Academy Cybersecurity).',
+            text: 'Anda dapat menghubungi Reski Setiawan melalui email resmi reskisetiawan301210@gmail.com, GitHub (@reskisetiawan301210-ai), LinkedIn, Instagram @qariol, TikTok @nexus_office3, atau melalui halaman kontak resmi di https://reskisetiawan-dev.my.id/kontak.',
           },
         },
       ],
     }
 
-    structuredData = {
+    return {
       '@context': 'https://schema.org',
       '@graph': [
         personSchema,
@@ -385,7 +324,9 @@ function SEO({
         faqPageSchema,
       ],
     }
-  }
+  }, [isHomePage])
+
+  useJsonLd(homeStructuredData)
 
   return (
     <Helmet>
@@ -428,13 +369,6 @@ function SEO({
       <meta name="twitter:title" content={finalTitle} />
       <meta name="twitter:description" content={finalDesc} />
       {absoluteImageUrl && <meta name="twitter:image" content={absoluteImageUrl} />}
-
-      {/* Structured Data JSON-LD untuk Beranda: hindari duplikasi jika sudah dirender secara statis di template */}
-      {structuredData && typeof document !== 'undefined' && !document.getElementById('schema-jsonld') && (
-        <script id="schema-jsonld" type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-      )}
     </Helmet>
   )
 }

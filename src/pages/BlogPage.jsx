@@ -4,6 +4,7 @@ import SEO from '../components/common/SEO'
 import Reveal from '../components/common/Reveal'
 import { articlesData, ARTICLE_CATEGORIES } from '../data/articlesData'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './BlogPage.css'
 
 function getCategoryPillClass(category) {
@@ -58,12 +59,13 @@ function BlogPage() {
     url: `${siteConfig.siteUrl}/blog`,
     author: {
       '@type': 'Person',
+      '@id': `${siteConfig.siteUrl}/#person`,
       name: siteConfig.name,
       jobTitle: siteConfig.role,
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'PPLG (Pengembangan Perangkat Lunak dan Gim)',
+        department: 'Rekayasa Perangkat Lunak (RPL)',
       },
     },
     mainEntity: {
@@ -86,18 +88,15 @@ function BlogPage() {
     },
   }
 
+  useJsonLd(blogListSchema)
+
   return (
     <main className="blog-page-wrap page-enter">
       <SEO
         title="Blog &amp; Studi Kasus – Reski Setiawan"
-        description="Artikel dan studi kasus teknis Reski Setiawan: profil perjalanan software engineering, solo dev LifeHub AI, arsitektur NEXUS AI OFFICE, IoT Arduino/ESP, dan Cybersecurity."
+        description="Artikel dan studi kasus teknis Reski Setiawan: profil perjalanan software development, solo dev LifeHub AI, arsitektur NEXUS AI OFFICE, IoT Arduino/ESP, dan Cybersecurity."
         path="/blog"
         image="/images/og-image.png"
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogListSchema) }}
       />
 
       <div className="blog-page-container">

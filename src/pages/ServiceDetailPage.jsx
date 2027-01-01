@@ -5,11 +5,39 @@ import SectionHeader from '../components/common/SectionHeader'
 import Reveal from '../components/common/Reveal'
 import { servicesData } from '../data/portfolioData'
 import siteConfig from '../config/site'
+import useJsonLd from '../utils/useJsonLd'
 import './DetailPages.css'
 
 function ServiceDetailPage() {
   const { slug } = useParams()
   const service = servicesData.find((s) => s.slug === slug)
+
+  const serviceSchema = service
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: service.title,
+        description: service.shortDesc,
+        url: `${siteConfig.siteUrl}/layanan/${service.slug}`,
+        provider: {
+          '@type': 'Person',
+          '@id': `${siteConfig.siteUrl}/#person`,
+          name: siteConfig.name,
+          jobTitle: siteConfig.role,
+          url: siteConfig.siteUrl,
+        },
+        breadcrumb: {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
+            { '@type': 'ListItem', position: 2, name: 'Layanan', item: `${siteConfig.siteUrl}/layanan` },
+            { '@type': 'ListItem', position: 3, name: service.title, item: `${siteConfig.siteUrl}/layanan/${service.slug}` },
+          ],
+        },
+      }
+    : null
+
+  useJsonLd(serviceSchema)
 
   if (!service) {
     return (
@@ -34,39 +62,12 @@ function ServiceDetailPage() {
     )
   }
 
-  const serviceSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: service.title,
-    description: service.shortDesc,
-    url: `${siteConfig.siteUrl}/layanan/${service.slug}`,
-    provider: {
-      '@type': 'Person',
-      name: siteConfig.name,
-      jobTitle: siteConfig.role,
-      url: siteConfig.siteUrl,
-    },
-    breadcrumb: {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Beranda', item: siteConfig.siteUrl },
-        { '@type': 'ListItem', position: 2, name: 'Layanan', item: `${siteConfig.siteUrl}/layanan` },
-        { '@type': 'ListItem', position: 3, name: service.title, item: `${siteConfig.siteUrl}/layanan/${service.slug}` },
-      ],
-    },
-  }
-
   return (
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
         title={`${service.title} – Layanan Reski Setiawan`}
         description={service.shortDesc}
         path={`/layanan/${service.slug}`}
-      />
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
 
       <div className="container">
