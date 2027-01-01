@@ -149,7 +149,7 @@ function generatePages() {
                 <figure class="project-media-figure" style="margin: 0 0 1rem 0;">
                   <picture>
                     <source srcset="${SITE_URL}${p.image}" type="image/webp">
-                    <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} – Karya Software Engineer Reski Setiawan`)}" title="${escapeHtml(p.title)} – Reski Setiawan" width="1200" height="675" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                    <img src="${SITE_URL}${p.imageJpg || p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} – Karya Software Developer Reski Setiawan`)}" title="${escapeHtml(p.title)} – Reski Setiawan" width="${p.imageWidth}" height="${p.imageHeight}" loading="lazy" style="max-width: 100%; height: auto; border-radius: 8px; display: block;" />
                   </picture>
                   <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(p.title)}: ${escapeHtml(p.oneLiner)} oleh Reski Setiawan</figcaption>
                 </figure>
@@ -187,7 +187,7 @@ function generatePages() {
                 <figure class="cert-card-media" style="margin: 0 0 1rem 0;">
                   <picture>
                     <source srcset="${SITE_URL}${c.image}" type="image/webp">
-                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt)}" title="${escapeHtml(c.title)} – ${escapeHtml(c.issuer)} – Reski Setiawan" width="1200" height="850" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt)}" title="${escapeHtml(c.title)} – ${escapeHtml(c.issuer)} – Reski Setiawan" width="${c.width}" height="${c.height}" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
                   </picture>
                   <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Sertifikat ${escapeHtml(c.title)} diterbitkan oleh ${escapeHtml(c.issuer)} untuk Reski Setiawan</figcaption>
                 </figure>
@@ -627,7 +627,10 @@ function generatePages() {
               <article class="project-item" style="margin-bottom: 2.5rem;">
                 ${p.image ? `
                 <figure class="project-media-figure" style="margin: 0 0 1rem 0;">
-                  <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="${p.imageWidth || 1200}" height="${p.imageHeight || 675}" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                  <picture>
+                    <source srcset="${SITE_URL}${p.image}" type="image/webp" />
+                    <img src="${SITE_URL}${p.imageJpg || p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="${p.imageWidth}" height="${p.imageHeight}" loading="lazy" style="max-width: 100%; height: auto; border-radius: 8px; display: block;" />
+                  </picture>
                   <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(p.title)}: ${escapeHtml(p.oneLiner)}</figcaption>
                 </figure>
                 ` : ''}
@@ -666,6 +669,8 @@ function generatePages() {
         url: `${SITE_URL}${ogImg}`,
         contentUrl: `${SITE_URL}${ogImg}`,
         caption: `${p.title} - Karya Proyek Reski Setiawan`,
+        creditText: siteConfig.name,
+        creator: { '@id': `${SITE_URL}/#person` },
       },
       author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
       creator: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
@@ -704,7 +709,10 @@ function generatePages() {
             <article class="detail-main-col">
               ${p.image ? `
               <figure class="detail-hero-figure" style="margin: 0 0 2rem 0;">
-                <img src="${SITE_URL}${p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Proyek Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="${p.imageWidth || 1200}" height="${p.imageHeight || 675}" loading="eager" style="max-width: 100%; height: auto; border-radius: 12px; display: block;" />
+                <picture>
+                  <source srcset="${SITE_URL}${p.image}" type="image/webp" />
+                  <img src="${SITE_URL}${p.imageJpg || p.image}" alt="${escapeHtml(p.imageAlt || `${p.title} - Karya Proyek Reski Setiawan`)}" title="${escapeHtml(p.title)} - Reski Setiawan" width="${p.imageWidth}" height="${p.imageHeight}" loading="eager" style="max-width: 100%; height: auto; border-radius: 12px; display: block;" />
+                </picture>
                 <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(p.title)} — ${escapeHtml(p.oneLiner)}</figcaption>
               </figure>
               ` : ''}
@@ -925,9 +933,12 @@ function generatePages() {
           '@type': 'ImageObject',
           url: `${SITE_URL}${item.image}`,
           contentUrl: `${SITE_URL}${item.image}`,
+          width: item.width,
+          height: item.height,
           caption: `Sertifikat ${item.title} - ${item.issuer} - Reski Setiawan`,
           description: item.description,
-          author: { '@type': 'Person', name: 'Reski Setiawan' },
+          creditText: siteConfig.name,
+          creator: { '@id': `${SITE_URL}/#person` },
         },
         about: item.description,
       },
@@ -962,7 +973,7 @@ function generatePages() {
                 <figure class="cert-card-media" style="margin: 0 0 1.25rem 0;">
                   <picture>
                     <source srcset="${SITE_URL}${c.image}" type="image/webp" />
-                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt || `Sertifikat ${c.title} - ${c.issuer} - Reski Setiawan`)}" title="${escapeHtml(c.title)} - Reski Setiawan" width="800" height="500" loading="eager" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt || `Sertifikat ${c.title} - ${c.issuer} - Reski Setiawan`)}" title="${escapeHtml(c.title)} - Reski Setiawan" width="${c.width}" height="${c.height}" loading="eager" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
                   </picture>
                   <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem; text-align: left;">Sertifikat Resmi ${escapeHtml(c.title)} (${escapeHtml(c.issuer)}) milik Reski Setiawan</figcaption>
                 </figure>
@@ -1113,7 +1124,7 @@ function generatePages() {
             <div class="article-body">
               ${a.coverImage ? `
               <figure class="article-cover-figure" style="margin: 0 0 1.5rem 0;">
-                <img src="${SITE_URL}${a.coverImage}" alt="${escapeHtml(a.title)} - Artikel Reski Setiawan" width="1200" height="630" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
+                <img src="${SITE_URL}${a.coverImage}" alt="${escapeHtml(a.title)} - Artikel Reski Setiawan" width="1200" height="675" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
                 <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">${escapeHtml(a.title)}</figcaption>
               </figure>
               ` : ''}

@@ -2,8 +2,10 @@ import fs from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import sharp from 'sharp'
 import { articlesData } from '../src/data/articlesData.js'
-import { focusAreasData } from '../src/data/portfolioData.js'
+import { certificatesData } from '../src/data/certificatesData.js'
+import { focusAreasData, projectsData } from '../src/data/portfolioData.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -418,6 +420,34 @@ for (const imgUrl of sitemapImgUrls) {
   }
 }
 console.log(`✓ Checked ${usedEditorialImages.size} unique Focus+Blog images & ${sitemapImgUrls.length} sitemap <image:loc> assets`)
+
+// Check 9c (Phase 7 Guard): Verify exact declared dimensions for all 5 projects + 8 certificates & aleksa-og.png < 200 KB
+console.log('\n--- Image Dimensions & OG Compression Check ---')
+const aleksaOgPath = path.join(rootDir, 'public', 'images', 'og', 'aleksa-og.png')
+const aleksaOgSize = fs.statSync(aleksaOgPath).size
+if (aleksaOgSize >= 200 * 1024) {
+  console.error(`❌ public/images/og/aleksa-og.png exceeds 200 KB (${(aleksaOgSize / 1024).toFixed(1)} KB)`)
+  errorCount++
+} else {
+  console.log(`✓ public/images/og/aleksa-og.png compressed to ${(aleksaOgSize / 1024).toFixed(1)} KB (< 200 KB)`)
+}
+for (const p of projectsData) {
+  const full = path.join(rootDir, 'public', p.image.replace(/^\//, ''))
+  const meta = await sharp(full).metadata()
+  if (p.imageWidth !== meta.width || p.imageHeight !== meta.height) {
+    console.error(`❌ Project ${p.slug}: declared ${p.imageWidth}x${p.imageHeight} != actual ${meta.width}x${meta.height}`)
+    errorCount++
+  }
+}
+for (const c of certificatesData) {
+  const full = path.join(rootDir, 'public', c.image.replace(/^\//, ''))
+  const meta = await sharp(full).metadata()
+  if (c.width !== meta.width || c.height !== meta.height) {
+    console.error(`❌ Certificate ${c.id}: declared ${c.width}x${c.height} != actual ${meta.width}x${meta.height}`)
+    errorCount++
+  }
+}
+console.log(`✓ Verified exact pixel dimensions for ${projectsData.length} projects & ${certificatesData.length} certificates`)
 
 // Check 10: Embedded HTTP server tests emulating vercel.json
 console.log('\n--- HTTP Server Validation (Vercel Emulation) ---')

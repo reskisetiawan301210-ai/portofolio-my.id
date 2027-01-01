@@ -12,8 +12,8 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/og-image.png</image:loc>
-      <image:title>Reski Setiawan – Software Engineer &amp; Web Developer</image:title>
-      <image:caption>Portofolio resmi Reski Setiawan, Software Engineer &amp; Web Developer dari Jawa Barat</image:caption>
+      <image:title>Reski Setiawan – Software Developer &amp; Web Developer</image:title>
+      <image:caption>Portofolio resmi Reski Setiawan, Software Developer &amp; Web Developer dari Jawa Barat</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/hero/robot-hero.webp</image:loc>
@@ -30,7 +30,7 @@
     <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/og-image.png</image:loc>
-      <image:title>Profil Reski Setiawan – Software Engineer &amp; Web Developer</image:title>
+      <image:title>Profil Reski Setiawan – Software Developer &amp; Web Developer</image:title>
       <image:caption>Profil lengkap dan disambiguasi entitas resmi Reski Setiawan</image:caption>
     </image:image>
   </url>
@@ -84,7 +84,7 @@
   <!-- 5. HALAMAN DEDIKASI KREDENSIAL & SERTIFIKAT -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/sertifikat</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.92</priority>
     <image:image>

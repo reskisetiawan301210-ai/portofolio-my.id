@@ -225,14 +225,14 @@ function ProjectDetailPage() {
           <article className="detail-main-col">
             {/* Visual Frame Showcase */}
             <Reveal effect="fade-up" delay={140}>
-              <div className="detail-media-preview" style={{ marginBottom: '0.5rem' }}>
+              <figure className="detail-media-preview" style={{ margin: '0 0 0.5rem 0' }}>
                 <BrowserPreviewFrame
                   title={title}
                   imageSrc={project.image}
                   fallbackSrc={project.imageJpg}
                   alt={alt}
-                  imgWidth={project.imageWidth || 1440}
-                  imgHeight={project.imageHeight || 900}
+                  imgWidth={project.imageWidth || 1024}
+                  imgHeight={project.imageHeight || 575}
                   isConcept={project.isConcept}
                   mediaStyle={project.mediaStyle || 'browser'}
                   loading="eager"
@@ -240,7 +240,22 @@ function ProjectDetailPage() {
                   aspectRatio={project.mediaStyle === 'mobile' ? '16/11' : '16/9'}
                   minHeight={project.mediaStyle === 'mobile' ? '340px' : '280px'}
                 />
-              </div>
+                <figcaption
+                  style={{
+                    position: 'absolute',
+                    width: '1px',
+                    height: '1px',
+                    padding: 0,
+                    margin: '-1px',
+                    overflow: 'hidden',
+                    clip: 'rect(0, 0, 0, 0)',
+                    whiteSpace: 'nowrap',
+                    border: 0,
+                  }}
+                >
+                  {alt}
+                </figcaption>
+              </figure>
             </Reveal>
 
             {/* ========================================================= */}

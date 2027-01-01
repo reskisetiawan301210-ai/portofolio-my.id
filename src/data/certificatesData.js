@@ -30,6 +30,8 @@ export const certificatesData = [
     category: 'Kecerdasan Buatan (AI)',
     image: '/images/certificates/dicoding-dasar-ai.webp',
     imageJpg: '/images/certificates/dicoding-dasar-ai.jpg',
+    width: 1080,
+    height: 748,
     alt: 'Sertifikat Belajar Dasar AI - Dicoding Indonesia - Reski Setiawan',
     description:
       'Sertifikasi fundamental kecerdasan buatan, machine learning, deep learning, dan etika pemanfaatan AI modern.',
@@ -43,6 +45,8 @@ export const certificatesData = [
     category: 'Cybersecurity',
     image: '/images/certificates/fortinet-nse3-cybersecurity.webp',
     imageJpg: '/images/certificates/fortinet-nse3-cybersecurity.jpg',
+    width: 1080,
+    height: 772,
     alt: 'Sertifikat Fortinet NSE 3 Certified in Cybersecurity - Reski Setiawan',
     description:
       'Sertifikasi pemahaman lanskap ancaman cyber modern, arsitektur Fortinet Security Fabric, dan strategi mitigasi risiko.',
@@ -56,6 +60,8 @@ export const certificatesData = [
     category: 'Cybersecurity',
     image: '/images/certificates/fortinet-fortigate-operator.webp',
     imageJpg: '/images/certificates/fortinet-fortigate-operator.jpg',
+    width: 1080,
+    height: 785,
     alt: 'Sertifikat Fortinet FortiGate 7.6 Operator - Reski Setiawan',
     description:
       'Sertifikasi operasional konfigurasi firewall enterprise Next-Generation Firewall (NGFW) FortiGate rilis 7.6.',
@@ -69,6 +75,8 @@ export const certificatesData = [
     category: 'Digital Marketing',
     image: '/images/certificates/google-digital-marketing.webp',
     imageJpg: '/images/certificates/google-digital-marketing.jpg',
+    width: 1536,
+    height: 1024,
     alt: 'Sertifikat The Fundamentals of Digital Marketing - Google - Reski Setiawan',
     description:
       'Akreditasi penguasaan strategi visibilitas online, Search Engine Optimization (SEO), web analytics, dan conversion optimization.',
@@ -82,6 +90,8 @@ export const certificatesData = [
     category: 'Cybersecurity',
     image: '/images/certificates/cisco-intro-cybersecurity.webp',
     imageJpg: '/images/certificates/cisco-intro-cybersecurity.jpg',
+    width: 1536,
+    height: 1024,
     alt: 'Sertifikat Introduction to Cybersecurity - Cisco Networking Academy - Reski Setiawan',
     description:
       'Pemahaman pertahanan keamanan siber, privasi data digital, vektor serangan malware, serta prinsip integritas dan enkripsi.',
@@ -95,6 +105,8 @@ export const certificatesData = [
     category: 'Programming & Data',
     image: '/images/certificates/sololearn-python-3.webp',
     imageJpg: '/images/certificates/sololearn-python-3.jpg',
+    width: 1491,
+    height: 1055,
     alt: 'Sertifikat Python 3 Tutorial Course - SoloLearn - Reski Setiawan',
     description:
       'Penguasaan fondasi pemrograman Python 3: struktur data majemuk, logika alur algoritma, penanganan exception, dan OOP.',
@@ -108,6 +120,8 @@ export const certificatesData = [
     category: 'Web Development',
     image: '/images/certificates/freecodecamp-responsive-web-design.webp',
     imageJpg: '/images/certificates/freecodecamp-responsive-web-design.jpg',
+    width: 1491,
+    height: 1055,
     alt: 'Sertifikat Responsive Web Design Developer Certification - freeCodeCamp - Reski Setiawan',
     description:
       'Sertifikasi 300 jam komputasi web: Semantic HTML5, CSS Flexbox & CSS Grid responsif, Typography clamp, dan standard aksesibilitas.',
@@ -121,6 +135,8 @@ export const certificatesData = [
     category: 'Programming & Data',
     image: '/images/certificates/ibm-python-data-science-ai.webp',
     imageJpg: '/images/certificates/ibm-python-data-science-ai.jpg',
+    width: 1491,
+    height: 1055,
     alt: 'Sertifikat IBM Python for Data Science, AI & Development - Reski Setiawan',
     description:
       'Sertifikasi komputasi data dan pemrosesan AI menggunakan pustaka Python terstandar (Pandas, NumPy) serta konsumsi REST API.',

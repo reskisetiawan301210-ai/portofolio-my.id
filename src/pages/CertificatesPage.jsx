@@ -108,6 +108,8 @@ function CertificatesPage() {
           '@type': 'ImageObject',
           url: `${siteConfig.siteUrl}${item.image}`,
           contentUrl: `${siteConfig.siteUrl}${item.image}`,
+          width: item.width,
+          height: item.height,
           caption: item.alt,
           description: item.description,
           creditText: siteConfig.name,
@@ -206,7 +208,7 @@ function CertificatesPage() {
                 aria-label={`Buka detail sertifikat ${cert.title}`}
               >
                 {/* Visual Thumbnail */}
-                <div className="cert-card-media">
+                <figure className="cert-card-media" style={{ margin: 0 }}>
                   <picture>
                     <source srcSet={cert.image} type="image/webp" />
                     <img
@@ -214,17 +216,32 @@ function CertificatesPage() {
                       alt={cert.alt}
                       className="cert-card-img"
                       loading="lazy"
-                      width="340"
-                      height="210"
+                      width={cert.width}
+                      height={cert.height}
                     />
                   </picture>
+                  <figcaption
+                    style={{
+                      position: 'absolute',
+                      width: '1px',
+                      height: '1px',
+                      padding: 0,
+                      margin: '-1px',
+                      overflow: 'hidden',
+                      clip: 'rect(0, 0, 0, 0)',
+                      whiteSpace: 'nowrap',
+                      border: 0,
+                    }}
+                  >
+                    {cert.alt} — {cert.issuer} ({cert.date})
+                  </figcaption>
                   <div className="cert-card-overlay" aria-hidden="true">
                     <span className="cert-zoom-pill">
                       <span>Perbesar</span>
                       <span>↗</span>
                     </span>
                   </div>
-                </div>
+                </figure>
 
                 {/* Info Content */}
                 <div className="cert-card-body">
@@ -304,8 +321,8 @@ function CertificatesPage() {
                   src={activeCert.imageJpg}
                   alt={activeCert.alt}
                   className="cert-lightbox-image"
-                  width="1080"
-                  height="720"
+                  width={activeCert.width}
+                  height={activeCert.height}
                 />
               </picture>
 
