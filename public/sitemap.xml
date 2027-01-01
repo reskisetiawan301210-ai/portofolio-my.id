@@ -132,11 +132,11 @@
   <!-- 6. HALAMAN INDEX BLOG & STUDI KASUS -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/profil-developer.webp</image:loc>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-workspace-reski.webp</image:loc>
       <image:title>Blog &amp; Studi Kasus Rekayasa Web – Reski Setiawan</image:title>
       <image:caption>Kumpulan artikel teknis, studi kasus produk, dan catatan rekayasa perangkat lunak Reski Setiawan</image:caption>
     </image:image>
@@ -177,9 +177,9 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/pplg-smk-learning.webp</image:loc>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/rpl-coding-practice.webp</image:loc>
       <image:title>Catatan Siswa RPL SMKN 1 Talaga - Reski Setiawan</image:title>
-      <image:caption>Pengalaman belajar Rekayasa Perangkat Lunak dan eksplorasi mandiri Reski Setiawan</image:caption>
+      <image:caption>Pengalaman belajar Rekayasa Perangkat Lunak dan eksplorasi coding mandiri Reski Setiawan</image:caption>
     </image:image>
   </url>
 
@@ -212,13 +212,13 @@
   <!-- Artikel 4: Dari Arduino & ESP ke Software Engineering -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/dari-arduino-ke-software-engineering-iot-cybersecurity</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/iot-cybersecurity.webp</image:loc>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/esp32-hardware-iot.webp</image:loc>
       <image:title>Dari Arduino &amp; ESP ke Software Engineering: Eksplorasi Keamanan Siber</image:title>
-      <image:caption>Perjalanan Reski Setiawan dari mikrokontroler kelas 9 SMP hingga software engineering dan cybersecurity</image:caption>
+      <image:caption>Perjalanan Reski Setiawan dari eksperimen mikrokontroler ESP32 hingga rekayasa web dan keamanan siber</image:caption>
     </image:image>
   </url>
 
@@ -229,7 +229,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/pplg-smk-learning.webp</image:loc>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/software-development-study.webp</image:loc>
       <image:title>Belajar Rekayasa Perangkat Lunak di SMKN 1 Talaga - Reski Setiawan</image:title>
       <image:caption>Catatan pembelajaran Rekayasa Perangkat Lunak (RPL) dan penerapannya pada proyek nyata</image:caption>
     </image:image>
@@ -238,11 +238,11 @@
   <!-- Artikel 6: SEO Teknis & Google AI Overviews -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/optimasi-seo-teknis-google-ai-overviews</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/seo-knowledge-graph.webp</image:loc>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/technical-seo-web.webp</image:loc>
       <image:title>Optimasi SEO Teknis &amp; Pemahaman Entitas untuk Mesin Pencari Modern</image:title>
       <image:caption>Esai teknis penerapan Semantic HTML5, Schema.org JSON-LD, dan performa web</image:caption>
     </image:image>
@@ -251,12 +251,12 @@
   <!-- Artikel 7: Siapa Reski Setiawan? -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/siapa-reski-setiawan-profil-software-engineer-web-developer</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/profil-developer.webp</image:loc>
-      <image:title>Siapa Reski Setiawan? Profil Software Engineer Muda dan Web Developer Asal Jawa Barat</image:title>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-workspace-reski.webp</image:loc>
+      <image:title>Siapa Reski Setiawan? Profil Software Developer &amp; Web Developer Asal Jawa Barat</image:title>
       <image:caption>Profil resmi dan disambiguasi identitas Reski Setiawan (Siswa SMKN 1 Talaga — RPL) dan pengembang OmniSphere serta LifeHub AI</image:caption>
     </image:image>
   </url>
@@ -264,25 +264,25 @@
   <!-- Artikel 8: FAQ Reski Setiawan -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/faq-reski-setiawan-pendidikan-proyek-keahlian</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/seo-knowledge-graph.webp</image:loc>
-      <image:title>FAQ Reski Setiawan: Pertanyaan Populer Seputar Profil, Pendidikan, dan Proyek</image:title>
-      <image:caption>Daftar tanya jawab resmi seputar profil, sekolah, sertifikasi, dan karya Reski Setiawan</image:caption>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-faq-notes.webp</image:loc>
+      <image:title>FAQ Reski Setiawan: Pertanyaan Umum Seputar Keahlian, Status, dan Proyek</image:title>
+      <image:caption>Daftar tanya jawab resmi seputar profil, keahlian, sertifikasi, dan karya Reski Setiawan</image:caption>
     </image:image>
   </url>
 
   <!-- Artikel 9: Peran Solo Developer LifeHub AI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://reskisetiawan-dev.my.id/images/articles/lifehub-ai.webp</image:loc>
-      <image:title>Mengenal Peran Solo Developer: Cara Reski Setiawan Merancang LifeHub AI dari Nol</image:title>
+      <image:loc>https://reskisetiawan-dev.my.id/images/articles/solo-developer-workflow.webp</image:loc>
+      <image:title>Manajemen Produk Solo Developer: Cara Reski Setiawan Merancang LifeHub AI</image:title>
       <image:caption>Catatan teknis perancangan platform produktivitas LifeHub AI oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
@@ -382,17 +382,32 @@
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://reskisetiawan-dev.my.id/images/focus/ai-workflows.webp</image:loc>
+      <image:title>Kecerdasan Buatan &amp; Alur Kerja Agent – Reski Setiawan</image:title>
+      <image:caption>Foto papan perangkat keras GPU komputasi paralel NVIDIA untuk akselerasi kecerdasan buatan</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/keamanan-siber-web</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://reskisetiawan-dev.my.id/images/focus/cybersecurity.webp</image:loc>
+      <image:title>Fondasi Keamanan Siber &amp; Aplikasi Web – Reski Setiawan</image:title>
+      <image:caption>Foto perangkat switch jaringan Ethernet dan kabel infrastruktur server keamanan siber</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/robotika-sistem-tertanam</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://reskisetiawan-dev.my.id/images/focus/robotics-hardware.webp</image:loc>
+      <image:title>Robotika &amp; Antarmuka Perangkat Keras – Reski Setiawan</image:title>
+      <image:caption>Foto papan mikrokontroler Arduino Uno untuk eksperimen robotika dan sistem tertanam</image:caption>
+    </image:image>
   </url>
 </urlset>

@@ -42,7 +42,7 @@ export const articlesData = [
       'SMKN 1 Talaga Rekayasa Perangkat Lunak',
       'Tips Belajar Pemrograman',
     ],
-    coverImage: '/images/articles/pplg-smk-learning.webp',
+    coverImage: '/images/articles/rpl-coding-practice.webp',
     content: `
 ## Keseharian Belajar di SMKN 1 Talaga — Rekayasa Perangkat Lunak
 
@@ -278,7 +278,7 @@ NEXUS AI OFFICE menjadi laboratorium pembelajaran yang sangat berharga bagi saya
       'Software Developer Majalengka',
       'IoT ke Web Development',
     ],
-    coverImage: '/images/articles/iot-cybersecurity.webp',
+    coverImage: '/images/articles/esp32-hardware-iot.webp',
     content: `
 ## Awal Mula Ketertarikan: Menghidupkan Logika Hardware
 
@@ -338,7 +338,7 @@ Bagi saya, perjalanan dari eksperimen Arduino hingga pengembangan perangkat luna
       'Fondasi Software Development',
       'Reski Setiawan RPL',
     ],
-    coverImage: '/images/articles/pplg-smk-learning.webp',
+    coverImage: '/images/articles/software-development-study.webp',
     content: `
 ## Fondasi Rekayasa Perangkat Lunak di SMKN 1 Talaga
 
@@ -397,7 +397,7 @@ Bagi siapa pun yang sedang memulai belajar pemrograman:
       'Reski Setiawan SEO',
       'Technical SEO 2026',
     ],
-    coverImage: '/images/articles/seo-knowledge-graph.webp',
+    coverImage: '/images/articles/technical-seo-web.webp',
     content: `
 ## Pergeseran Paradigma: Dari Kata Kunci ke Entitas Semantik
 
@@ -470,7 +470,7 @@ SEO di masa kini bukan tentang trik atau manipulasi kata kunci. Kunci utama agar
       'Prinsip Rekayasa Perangkat Lunak',
       'Pengembang Web Mandiri',
     ],
-    coverImage: '/images/articles/profil-developer.webp',
+    coverImage: '/images/articles/developer-workspace-reski.webp',
     content: `
 ## Mengapa Saya Memilih Rekayasa Perangkat Lunak?
 
@@ -538,7 +538,7 @@ Bagi saya, reputasi seorang software engineer dibangun di atas konsistensi karya
       'Keahlian Reski Setiawan',
       'Kontak Reski Setiawan',
     ],
-    coverImage: '/images/articles/seo-knowledge-graph.webp',
+    coverImage: '/images/articles/developer-faq-notes.webp',
     content: `
 ## Tanya Jawab Resmi Seputar Reski Setiawan
 
@@ -622,7 +622,7 @@ Untuk keperluan diskusi teknis, kerja sama proyek web, atau kolaborasi, Anda dap
       'Desain Antarmuka Minimalis',
       'Pengembangan Produk Mandiri',
     ],
-    coverImage: '/images/articles/lifehub-ai.webp',
+    coverImage: '/images/articles/solo-developer-workflow.webp',
     content: `
 ## Menentukan Ruang Lingkup MVP: Melawan Godaan Feature Creep
 

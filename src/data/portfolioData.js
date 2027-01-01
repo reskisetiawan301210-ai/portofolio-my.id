@@ -623,7 +623,7 @@ export const focusAreasData = [
     status: 'Area Belajar & Riset',
     title: 'Kecerdasan Buatan & Alur Kerja Agent',
     image: '/images/focus/ai-workflows.webp',
-    imageAlt: 'Visualisasi riset kecerdasan buatan, machine learning, dan arsitektur alur kerja agent otonom',
+    imageAlt: 'Foto papan perangkat keras GPU komputasi paralel NVIDIA untuk akselerasi kecerdasan buatan',
     oneLiner:
       'Mempelajari dasar orkestrasi alur kerja multi-agent, ruang kerja kolaboratif AI, dan integrasi asisten cerdas pada aplikasi web serta perangkat keras.',
     shortDesc:
@@ -669,7 +669,7 @@ export const focusAreasData = [
     status: 'Fondasi Teknis & Sertifikasi',
     title: 'Fondasi Keamanan Siber & Aplikasi Web',
     image: '/images/focus/cybersecurity.webp',
-    imageAlt: 'Visualisasi keamanan siber, pertahanan jaringan digital, dan perlindungan aplikasi web',
+    imageAlt: 'Foto perangkat switch jaringan Ethernet dan kabel infrastruktur server keamanan siber',
     oneLiner:
       'Mempelajari prinsip keamanan jaringan, pertahanan firewall, mitigasi kerentanan web dasar, dan praktik autentikasi aman.',
     shortDesc:
@@ -715,7 +715,7 @@ export const focusAreasData = [
     status: 'Eksperimen Perangkat Keras',
     title: 'Robotika & Antarmuka Perangkat Keras',
     image: '/images/focus/robotics-hardware.webp',
-    imageAlt: 'Visualisasi perangkat keras mikrokontroler Arduino, sensor elektronik, dan sistem tertanam',
+    imageAlt: 'Foto papan mikrokontroler Arduino Uno untuk eksperimen robotika dan sistem tertanam',
     oneLiner:
       'Mengeksplorasi mikrokontroler Arduino dan ESP32-S3, rangkaian sensor elektronik, serta eksperimen robot asisten suara AI.',
     shortDesc:

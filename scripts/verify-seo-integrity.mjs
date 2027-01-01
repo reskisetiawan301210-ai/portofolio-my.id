@@ -2,6 +2,8 @@ import fs from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { articlesData } from '../src/data/articlesData.js'
+import { focusAreasData } from '../src/data/portfolioData.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -360,6 +362,62 @@ for (const [r, cnt] of inboundCounts.entries()) {
   }
 }
 console.log(`✓ Checked internal links across ${expectedRoutes.length} routes (orphan count: ${[...inboundCounts.values()].filter((v) => v === 0).length})`)
+
+// Check 9b (Phase 6 Guard): Zero duplicate images across Focus Areas & Blog Articles + all sitemap images exist
+console.log('\n--- Image Uniqueness & Asset Existence Check ---')
+const usedEditorialImages = new Map()
+for (const area of focusAreasData) {
+  const img = area.image
+  if (!img || !fs.existsSync(path.join(rootDir, 'public', img.replace(/^\//, '')))) {
+    console.error(`❌ Focus area ${area.slug}: missing image file ${img}`)
+    errorCount++
+  } else if (usedEditorialImages.has(img)) {
+    console.error(`❌ Duplicate editorial image: ${img} used by both ${usedEditorialImages.get(img)} and focus:${area.slug}`)
+    errorCount++
+  } else {
+    usedEditorialImages.set(img, `focus:${area.slug}`)
+  }
+}
+for (const art of articlesData) {
+  const img = art.coverImage
+  if (!img || !fs.existsSync(path.join(rootDir, 'public', img.replace(/^\//, '')))) {
+    console.error(`❌ Article ${art.slug}: missing coverImage file ${img}`)
+    errorCount++
+  } else if (usedEditorialImages.has(img)) {
+    console.error(`❌ Duplicate editorial image: ${img} used by both ${usedEditorialImages.get(img)} and article:${art.slug}`)
+    errorCount++
+  } else {
+    usedEditorialImages.set(img, `article:${art.slug}`)
+  }
+}
+const sitemapXml = fs.readFileSync(path.join(rootDir, 'public', 'sitemap.xml'), 'utf8')
+const sitemapLocs = [...sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) =>
+  m[1].trim().replace('https://reskisetiawan-dev.my.id', '') || '/'
+)
+const sitemapLocSet = new Set(sitemapLocs)
+for (const r of expectedRoutes) {
+  if (!sitemapLocSet.has(r)) {
+    console.error(`❌ Route missing from public/sitemap.xml: ${r}`)
+    errorCount++
+  }
+}
+for (const loc of sitemapLocs) {
+  if (!validRouteSet.has(loc)) {
+    console.error(`❌ Unexpected route in public/sitemap.xml: ${loc}`)
+    errorCount++
+  }
+}
+const sitemapImgUrls = [...sitemapXml.matchAll(/<image:loc>(.*?)<\/image:loc>/g)].map((m) => m[1].trim())
+for (const imgUrl of sitemapImgUrls) {
+  if (imgUrl.startsWith('https://reskisetiawan-dev.my.id/')) {
+    const rel = imgUrl.replace('https://reskisetiawan-dev.my.id/', '')
+    if (!fs.existsSync(path.join(rootDir, 'public', rel))) {
+      console.error(`❌ Sitemap image does not exist on disk: public/${rel}`)
+      errorCount++
+    }
+  }
+}
+console.log(`✓ Checked ${usedEditorialImages.size} unique Focus+Blog images & ${sitemapImgUrls.length} sitemap <image:loc> assets`)
 
 // Check 10: Embedded HTTP server tests emulating vercel.json
 console.log('\n--- HTTP Server Validation (Vercel Emulation) ---')
