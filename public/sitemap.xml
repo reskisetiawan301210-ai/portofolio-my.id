@@ -1,428 +1,237 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- SITEMAP PORTOFOLIO RESKI SETIAWAN (https://reskisetiawan-dev.my.id) -->
-<!-- Generated for Deep Semantic Indexing, Google Images & Google Knowledge Graph -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
-  <!-- 1. HALAMAN UTAMA -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://reskisetiawan-dev.my.id/</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/og-image.png</image:loc>
-      <image:title>Reski Setiawan – Software Developer &amp; Web Developer</image:title>
-      <image:caption>Portofolio resmi Reski Setiawan, Software Developer &amp; Web Developer dari Jawa Barat</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/hero/robot-hero.webp</image:loc>
-      <image:title>Maskot Robot Futuristik Hero Portofolio Reski Setiawan</image:title>
-      <image:caption>Visual maskot robot teknologi pada hero section portofolio resmi Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- 2. HALAMAN PROFIL ENTITAS RESKI SETIAWAN -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/profil</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/og-image.png</image:loc>
-      <image:title>Profil Reski Setiawan – Software Developer &amp; Web Developer</image:title>
-      <image:caption>Profil lengkap dan disambiguasi entitas resmi Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- 3. HALAMAN KATALOG KARYA & PROYEK -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-home.webp</image:loc>
-      <image:title>OmniSphere – Aplikasi Pemutar Musik Android karya Reski Setiawan</image:title>
-      <image:caption>Tangkapan layar Beranda aplikasi pemutar musik Android OmniSphere berbasis Flutter</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/aura-global.webp</image:loc>
-      <image:title>AURA GLOBAL Web Studio - Reski Setiawan</image:title>
-      <image:caption>Studio pembuatan website profesional untuk bisnis dan UMKM karya Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/lifehub-ai.webp</image:loc>
-      <image:title>LifeHub AI Personal Workspace - Platform Produktivitas Harian</image:title>
-      <image:caption>Tangkapan layar dashboard LifeHub AI Workspace karya Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/nexus-ai-office.webp</image:loc>
-      <image:title>NEXUS AI OFFICE - Eksplorasi Konsep Multi-Agent Shared Workspace</image:title>
-      <image:caption>Tangkapan layar antarmuka konsep ruang kerja kolaboratif multi-agent NEXUS AI OFFICE</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/aleksa-robot-ai.webp</image:loc>
-      <image:title>ALEKSA, Robot Asisten Suara AI - Reski Setiawan</image:title>
-      <image:caption>Foto asli ALEKSA, robot asisten suara AI berbasis ESP32-S3 pada platform Xiaozhi</image:caption>
     </image:image>
   </url>
-
-  <!-- 4. HALAMAN DIREKTORI LAYANAN WEB -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/aura-global.webp</image:loc>
-      <image:title>Layanan Pembuatan Website &amp; Web Dev – Reski Setiawan</image:title>
-      <image:caption>Layanan rekayasa website dan pengembangan frontend oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- 5. HALAMAN DEDIKASI KREDENSIAL & SERTIFIKAT -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/sertifikat</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.92</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/dicoding-dasar-ai.webp</image:loc>
-      <image:title>Sertifikat Belajar Dasar AI - Dicoding Indonesia - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi fundamental kecerdasan buatan dan machine learning Dicoding Indonesia oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/fortinet-nse3-cybersecurity.webp</image:loc>
-      <image:title>Sertifikat Fortinet NSE 3 Certified in Cybersecurity - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi Network Security Associate Fortinet Training Institute oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/fortinet-fortigate-operator.webp</image:loc>
-      <image:title>Sertifikat Fortinet FortiGate 7.6 Operator - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi operasional konfigurasi firewall enterprise FortiGate 7.6 oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/google-digital-marketing.webp</image:loc>
-      <image:title>Sertifikat The Fundamentals of Digital Marketing - Google - Reski Setiawan</image:title>
-      <image:caption>Akreditasi strategi Search Engine Optimization (SEO) dan web analytics Google oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/cisco-intro-cybersecurity.webp</image:loc>
-      <image:title>Sertifikat Introduction to Cybersecurity - Cisco Networking Academy - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi pertahanan siber dan privasi data Cisco Networking Academy oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/sololearn-python-3.webp</image:loc>
-      <image:title>Sertifikat Python 3 Tutorial Course - SoloLearn - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi penguasaan bahasa pemrograman Python 3 SoloLearn oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/freecodecamp-responsive-web-design.webp</image:loc>
-      <image:title>Sertifikat Responsive Web Design - freeCodeCamp - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi pengembang web responsif Semantic HTML5 dan CSS Grid freeCodeCamp oleh Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/certificates/ibm-python-data-science-ai.webp</image:loc>
-      <image:title>Sertifikat IBM Python for Data Science, AI &amp; Development - Reski Setiawan</image:title>
-      <image:caption>Sertifikasi pemrosesan data dan AI Python IBM SkillsBuild oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- 6. HALAMAN INDEX BLOG & STUDI KASUS -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-workspace-reski.webp</image:loc>
-      <image:title>Blog &amp; Studi Kasus Rekayasa Web – Reski Setiawan</image:title>
-      <image:caption>Kumpulan artikel teknis, studi kasus produk, dan catatan rekayasa perangkat lunak Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- 7. HALAMAN KONTAK RESMI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/kontak</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
-
-  <!-- 8. HALAMAN PENDIDIKAN & REKAYASA VOKASI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/pendidikan</loc>
     <lastmod>2026-11-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
-
-  <!-- 9. HALAMAN PERJALANAN BELAJAR -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/perjalanan</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
   </url>
-
-  <!-- ========================================================
-       ARTIKEL-ARTIKEL MENDALAM & STUDI KASUS (BLOG)
-       ======================================================== -->
-
-  <!-- Artikel 1: Profil & Rekayasa Software -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/rpl-coding-practice.webp</image:loc>
-      <image:title>Catatan Siswa RPL SMKN 1 Talaga - Reski Setiawan</image:title>
-      <image:caption>Pengalaman belajar Rekayasa Perangkat Lunak dan eksplorasi coding mandiri Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 2: LifeHub AI Personal Workspace -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/membangun-lifehub-ai-personal-workspace-pwa</loc>
     <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/lifehub-ai.webp</image:loc>
-      <image:title>Membangun LifeHub AI: Platform Personal Workspace Berbasis PWA</image:title>
-      <image:caption>Studi kasus pengembangan platform LifeHub AI Workspace oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 3: Arsitektur NEXUS AI OFFICE -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent</loc>
     <lastmod>2026-11-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/nexus-ai-office.webp</image:loc>
-      <image:title>Eksplorasi Konsep NEXUS AI OFFICE: Ruang Kerja Multi-Agent Terkoordinasi</image:title>
-      <image:caption>Rancangan arsitektur konsep shared workspace multi-agent NEXUS AI OFFICE oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 4: Dari Arduino & ESP ke Software Engineering -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/dari-arduino-ke-software-engineering-iot-cybersecurity</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/esp32-hardware-iot.webp</image:loc>
-      <image:title>Dari Arduino &amp; ESP ke Software Engineering: Eksplorasi Keamanan Siber</image:title>
-      <image:caption>Perjalanan Reski Setiawan dari eksperimen mikrokontroler ESP32 hingga rekayasa web dan keamanan siber</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 5: Pembelajaran RPL SMKN 1 Talaga -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/software-development-study.webp</image:loc>
-      <image:title>Belajar Rekayasa Perangkat Lunak di SMKN 1 Talaga - Reski Setiawan</image:title>
-      <image:caption>Catatan pembelajaran Rekayasa Perangkat Lunak dan penerapannya pada proyek nyata</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 6: SEO Teknis & Google AI Overviews -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/optimasi-seo-teknis-google-ai-overviews</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/technical-seo-web.webp</image:loc>
-      <image:title>Optimasi SEO Teknis &amp; Pemahaman Entitas untuk Mesin Pencari Modern</image:title>
-      <image:caption>Esai teknis penerapan Semantic HTML5, Schema.org JSON-LD, dan performa web</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 7: Siapa Reski Setiawan? -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/siapa-reski-setiawan-profil-software-engineer-web-developer</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-workspace-reski.webp</image:loc>
-      <image:title>Siapa Reski Setiawan? Profil Software Developer &amp; Web Developer Asal Jawa Barat</image:title>
-      <image:caption>Profil resmi dan disambiguasi identitas Reski Setiawan (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak) dan pengembang OmniSphere serta LifeHub AI</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 8: FAQ Reski Setiawan -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/faq-reski-setiawan-pendidikan-proyek-keahlian</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-faq-notes.webp</image:loc>
-      <image:title>FAQ Reski Setiawan: Pertanyaan Umum Seputar Keahlian, Status, dan Proyek</image:title>
-      <image:caption>Daftar tanya jawab resmi seputar profil, keahlian, sertifikasi, dan karya Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- Artikel 9: Peran Solo Developer LifeHub AI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/solo-developer-workflow.webp</image:loc>
-      <image:title>Manajemen Produk Solo Developer: Cara Reski Setiawan Merancang LifeHub AI</image:title>
-      <image:caption>Catatan teknis perancangan platform produktivitas LifeHub AI oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
-
-  <!-- ========================================================
-       DETAIL RUTE PROYEK RESMI
-       ======================================================== -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/omnisphere</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-home.webp</image:loc>
-      <image:title>OmniSphere – Aplikasi Pemutar Musik Android (Flutter &amp; Rust Audio DSP)</image:title>
-      <image:caption>Tangkapan layar Beranda aplikasi pemutar musik Android OmniSphere karya Reski Setiawan</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-signal-path.webp</image:loc>
-      <image:title>OmniSphere – Inspektor Signal Path Rust JNI DSP &amp; Media3</image:title>
-      <image:caption>Tangkapan layar Signal Path Inspector OmniSphere menampilkan jalur PCM Media3 Zero-Copy ke Rust JNI DSP</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-equalizer-dsp.webp</image:loc>
-      <image:title>OmniSphere – Equalizer 10-Band &amp; Kalibrasi AutoEQ</image:title>
-      <image:caption>Tangkapan layar halaman Equalizer 10-Band dan kalibrasi AutoEQ Headphone/IEM pada aplikasi OmniSphere</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-poster-studio.webp</image:loc>
-      <image:title>OmniSphere – Studio Poster Musik 9:16</image:title>
-      <image:caption>Tangkapan layar Editor Poster Musik 9:16 dengan gaya kartu Liquid Glass, Kaca Gelap, Polaroid, dan Vinyl di OmniSphere</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/aura-global</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/aura-global.webp</image:loc>
-      <image:title>AURA GLOBAL Web Studio - Platform Layanan Web Modern</image:title>
-      <image:caption>Tangkapan layar beranda AURA GLOBAL Web Studio karya Reski Setiawan</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/lifehub-ai</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.88</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/lifehub-ai.webp</image:loc>
-      <image:title>LifeHub AI Personal Workspace - Platform Produktivitas Harian</image:title>
-      <image:caption>Tangkapan layar antarmuka dashboard LifeHub AI Workspace buatan Reski Setiawan</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/nexus-ai-office</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.88</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/nexus-ai-office.webp</image:loc>
-      <image:title>NEXUS AI OFFICE - Arsitektur Konsep Multi-Agent Shared Workspace</image:title>
-      <image:caption>Tangkapan layar antarmuka konsep ruang kerja multi-agent NEXUS AI OFFICE oleh Reski Setiawan</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/aleksa-robot-ai</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/aleksa-robot-ai.webp</image:loc>
-      <image:title>ALEKSA, Robot Asisten Suara AI (ESP32-S3-N16R8 &amp; Firmware Kustom XiaoZhi)</image:title>
-      <image:caption>Foto asli ALEKSA, robot asisten suara AI berbasis ESP32-S3-N16R8 dengan layar ILI9341 dan modifikasi firmware di atas basis XiaoZhi v2.6.0</image:caption>
     </image:image>
   </url>
-
-  <!-- ========================================================
-       DETAIL RUTE LAYANAN
-       ======================================================== -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/website-bisnis-umkm</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/redesain-kustomisasi-web</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/seo-teknis-metadata-lokal</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/katalog-produk-menu-digital</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
   </url>
-
-  <!-- ========================================================
-       DETAIL RUTE AREA FOKUS & JALUR BELAJAR
-       ======================================================== -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/kecerdasan-buatan-agent</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/focus/ai-workflows.webp</image:loc>
-      <image:title>Kecerdasan Buatan &amp; Alur Kerja Agent – Reski Setiawan</image:title>
-      <image:caption>Foto papan perangkat keras GPU komputasi paralel NVIDIA untuk akselerasi kecerdasan buatan</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/keamanan-siber-web</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/focus/cybersecurity.webp</image:loc>
-      <image:title>Fondasi Keamanan Siber &amp; Aplikasi Web – Reski Setiawan</image:title>
-      <image:caption>Foto perangkat switch jaringan Ethernet dan kabel infrastruktur server keamanan siber</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/robotika-sistem-tertanam</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/focus/robotics-hardware.webp</image:loc>
-      <image:title>Robotika &amp; Antarmuka Perangkat Keras – Reski Setiawan</image:title>
-      <image:caption>Foto papan mikrokontroler Arduino Uno untuk eksperimen robotika dan sistem tertanam</image:caption>
     </image:image>
   </url>
 </urlset>
