@@ -821,9 +821,12 @@ function generatePages() {
               ` : ''}
               <p>Status: ${escapeHtml(p.status)} | Teknologi: ${escapeHtml(p.tech)}</p>
               ${p.slug === 'omnisphere' ? `
-              <section>
-                <h2>Unduh OmniSphere (Android)</h2>
-                <p>Tersedia pilihan arsitektur Universal (Disarankan, cocok untuk semua HP), arm64-v8a (8a untuk HP Android 64-bit), dan armeabi-v7a (7a untuk HP 32-bit). Tidak yakin HP-mu yang mana? Pilih Universal.</p>
+              <section id="unduh-omnisphere">
+                <h2>Unduh OmniSphere (Android ${escapeHtml(omnisphereConfig.releaseVersion)})</h2>
+                ${omnisphereConfig.apkVariants.filter((v) => v.downloadUrl).map((v) => `
+                  <p><strong>${escapeHtml(v.nameId)}</strong> (${escapeHtml(v.size || '')}) — ${escapeHtml(v.descriptionId)}</p>
+                  <p><a href="${escapeHtml(v.downloadUrl)}" target="_blank" rel="noopener noreferrer">Unduh OmniSphere ${escapeHtml(v.version || omnisphereConfig.releaseVersion)} APK via MediaFire ↓</a></p>
+                `).join('')}
                 <p>Petunjuk pemasangan: unduh lewat Google Chrome, buka berkas APK dari notifikasi unduhan, izinkan pemasangan dari sumber tidak dikenal untuk aplikasi pembuka file, dan pilih Tetap instal bila peringatan Play Protect muncul.</p>
               </section>
               ` : ''}

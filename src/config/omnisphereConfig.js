@@ -81,36 +81,37 @@ export const omnisphereConfig = {
   ],
 
   /**
-   * Daftar 3 varian APK Android (tanpa x86_64).
-   * Isi `downloadUrl`, `size`, `sha256`, dan `version` setelah mengunggah APK ke GitHub Releases.
-   * Kartu yang `downloadUrl`-nya kosong tidak akan ditampilkan ke publik.
+   * Daftar varian APK Android yang tersedia untuk diunduh.
+   * Kartu yang `downloadUrl`-nya kosong otomatis disembunyikan di halaman publik.
    */
   apkVariants: [
     {
-      id: 'universal',
-      shortCode: 'UNIVERSAL',
+      id: 'v1-3-1-mediafire',
+      shortCode: 'ANDROID APK',
       recommended: true,
-      nameId: 'Universal APK',
-      nameEn: 'Universal APK',
-      badgesId: ['Disarankan', 'Cocok untuk semua HP'],
-      badgesEn: ['Recommended', 'Works on all phones'],
-      descriptionId: 'Satu file untuk semua HP Android, ukuran file lebih besar.',
-      descriptionEn: 'One file for all Android phones, larger file size.',
-      version: '',
-      size: '',
+      nameId: 'OmniSphere v1.3.1 APK (MediaFire)',
+      nameEn: 'OmniSphere v1.3.1 APK (MediaFire)',
+      badgesId: ['Rilis Terbaru', 'Android 64-bit'],
+      badgesEn: ['Latest Build', 'Android 64-bit'],
+      descriptionId:
+        'Berkas APK resmi OmniSphere v1.3.1 yang di-hosting di MediaFire (cocok untuk HP Android modern 64-bit / arm64-v8a).',
+      descriptionEn:
+        'Official OmniSphere v1.3.1 Android APK hosted on MediaFire (for modern 64-bit / arm64-v8a Android devices).',
+      version: 'v1.3.1',
+      size: '51.85 MB',
       sha256: '',
-      downloadUrl: '',
+      downloadUrl: 'https://www.mediafire.com/file/hoi7zlorbajxb9w/OmniSphere-v1.3.1.apk/file',
     },
     {
-      id: 'arm64-v8a',
-      shortCode: 'arm64-v8a (8a)',
+      id: 'universal',
+      shortCode: 'UNIVERSAL',
       recommended: false,
-      nameId: 'arm64-v8a ("8a")',
-      nameEn: 'arm64-v8a ("8a")',
-      badgesId: ['64-bit'],
-      badgesEn: ['64-bit'],
-      descriptionId: 'HP Android modern (kebanyakan keluaran 2017 ke atas), 64-bit, lebih cepat dan lancar.',
-      descriptionEn: 'Modern Android phones (most released from 2017 onward), 64-bit, faster and smoother.',
+      nameId: 'Universal APK',
+      nameEn: 'Universal APK',
+      badgesId: ['Cocok untuk semua HP'],
+      badgesEn: ['Works on all phones'],
+      descriptionId: 'Satu file untuk semua HP Android, ukuran file lebih besar.',
+      descriptionEn: 'One file for all Android phones, larger file size.',
       version: '',
       size: '',
       sha256: '',
@@ -124,8 +125,8 @@ export const omnisphereConfig = {
       nameEn: 'armeabi-v7a ("7a")',
       badgesId: ['32-bit'],
       badgesEn: ['32-bit'],
-      descriptionId: 'HP lama 32-bit, pakai hanya jika versi 8a gagal terpasang.',
-      descriptionEn: 'Older 32-bit phones; use only if the 8a build fails to install.',
+      descriptionId: 'HP lama 32-bit, pakai hanya jika versi 64-bit gagal terpasang.',
+      descriptionEn: 'Older 32-bit phones; use only if the 64-bit build fails to install.',
       version: '',
       size: '',
       sha256: '',

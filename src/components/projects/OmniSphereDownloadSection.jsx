@@ -49,8 +49,8 @@ function OmniSphereDownloadSection() {
 
         <p className="omni-download-intro">
           {isEn
-            ? 'Choose the APK build that matches your Android device architecture. APK files are hosted externally (e.g. GitHub Releases) with SHA-256 verification.'
-            : 'Pilih versi APK yang sesuai dengan perangkat Android Anda. Berkas APK di-hosting di luar situs ini (misalnya GitHub Releases) lengkap dengan verifikasi SHA-256.'}
+            ? 'Download the official OmniSphere Android APK via the MediaFire link below, then follow the installation steps for your phone.'
+            : 'Unduh berkas APK resmi OmniSphere melalui tautan MediaFire di bawah ini, lalu ikuti petunjuk pemasangan untuk perangkat Android Anda.'}
         </p>
 
         {/* Mode Undangan vs Unduh Langsung */}
@@ -156,7 +156,7 @@ function OmniSphereDownloadSection() {
                     rel="noopener noreferrer"
                     className={`omni-download-btn ${variant.recommended ? 'btn-primary' : 'btn-secondary'}`}
                   >
-                    <span>{isEn ? 'Download APK' : 'Unduh APK'}</span>
+                    <span>{isEn ? 'Download APK via MediaFire' : 'Unduh APK via MediaFire'}</span>
                     <span aria-hidden="true">↓</span>
                   </a>
                 </article>

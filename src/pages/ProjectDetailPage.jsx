@@ -236,6 +236,15 @@ function ProjectDetailPage() {
 
             {/* Actions Row */}
             <div className="detail-actions-row">
+              {project.slug === 'omnisphere' && (
+                <a
+                  href="#unduh-omnisphere"
+                  className="external-live-btn"
+                >
+                  <span>{isEn ? 'Download APK (v1.3.1)' : 'Unduh APK (v1.3.1)'}</span>
+                  <span aria-hidden="true">↓</span>
+                </a>
+              )}
               {project.hasExternalLink && project.link && (
                 <a
                   href={project.link}
