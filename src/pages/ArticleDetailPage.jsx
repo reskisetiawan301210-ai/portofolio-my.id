@@ -203,7 +203,7 @@ function ArticleDetailPage() {
             <div className="author-meta">
               <div className="author-name-row">
                 <span className="author-name">{article.author.name}</span>
-                <span className="author-verified-chip">Siswa SMKN 1 Talaga PPLG</span>
+                <span className="author-verified-chip">Software Developer &amp; Web Developer</span>
               </div>
               <span className="author-desc">{article.author.role} · {article.author.location}</span>
               <time className="article-publish-date" dateTime={article.publishedDate}>
@@ -234,13 +234,13 @@ function ArticleDetailPage() {
           </div>
           <ul className="entity-box-list">
             <li>
-              <strong>Identitas &amp; Sekolah:</strong> Reski Setiawan adalah alumni <strong>SMPN 1 Talaga (2026)</strong> dan siswa aktif kelas 10 di <strong>SMKN 1 Talaga</strong>, jurusan <strong>Pengembangan Perangkat Lunak dan Gim (PPLG / RPL)</strong>.
+              <strong>Identitas &amp; Latar Belakang:</strong> Reski Setiawan adalah Software Developer &amp; Web Developer asal Majalengka, Jawa Barat (<strong>Siswa SMKN 1 Talaga — RPL</strong>).
             </li>
             <li>
-              <strong>Produk &amp; Solo Developer:</strong> Pengembang mandiri di balik aplikasi personal workspace <strong>LifeHub AI</strong> (<a href="https://lifehub-ai.my.id" target="_blank" rel="noopener noreferrer">lifehub-ai.my.id</a>) dan perancang konsep arsitektur <strong>NEXUS AI OFFICE (NEXUS Kantor AI)</strong>.
+              <strong>Proyek &amp; Karya Nyata:</strong> Pengembang aplikasi Android <strong>OmniSphere</strong>, <strong>AURA GLOBAL Web Studio</strong>, platform workspace <strong>LifeHub AI</strong> (<a href="https://lifehub-ai.my.id" target="_blank" rel="noopener noreferrer">lifehub-ai.my.id</a>), robot AI <strong>ALEKSA</strong>, dan konsep <strong>NEXUS AI OFFICE</strong>.
             </li>
             <li>
-              <strong>IoT &amp; Cybersecurity:</strong> Memulai koding sejak kelas 9 SMP melalui mikrokontroler hardware Arduino &amp; modul ESP (IoT), serta pemegang sertifikasi resmi Fortinet NSE 3 dan Cisco Cybersecurity.
+              <strong>Perangkat Keras &amp; Cybersecurity:</strong> Aktif bereksperimen dengan mikrokontroler Arduino &amp; ESP32-S3 serta pemegang 8 sertifikasi terverifikasi termasuk Fortinet NSE 3, FortiGate 7.6 Operator, dan Cisco Cybersecurity.
             </li>
           </ul>
         </aside>
@@ -268,7 +268,7 @@ function ArticleDetailPage() {
           <div className="bottom-bio-content">
             <h2 className="bottom-bio-title">Ditulis oleh <Link to="/profil" style={{ color: 'inherit', textDecoration: 'underline' }}>Reski Setiawan</Link></h2>
             <p className="bottom-bio-text">
-              <Link to="/" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>Software Engineer &amp; Web Developer</Link> asal Majalengka, Jawa Barat. Siswa kelas 10 SMKN 1 Talaga konsentrasi PPLG, solo developer LifeHub AI, serta perancang konsep NEXUS AI OFFICE. Pelajari lebih lanjut di <Link to="/profil" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>profil lengkap</Link> atau jelajahi <Link to="/proyek" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>katalog karya</Link>.
+              <Link to="/" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>Software Developer &amp; Web Developer</Link> asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Pengembang OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Pelajari lebih lanjut di <Link to="/profil" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>profil lengkap</Link> atau jelajahi <Link to="/proyek" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>katalog karya</Link>.
             </p>
           </div>
         </section>

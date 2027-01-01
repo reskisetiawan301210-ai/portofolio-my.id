@@ -258,6 +258,20 @@ for (const route of expectedRoutes) {
     .trim()
   const wordCount = cleanBody.split(/\s+/).filter(Boolean).length
 
+  // Check 7b (Phase 5 Guard): No visible references to class 10/11/12, Kelas X, or PPLG in rendered visible body text
+  const forbiddenTextPatterns = [
+    /\bkelas\s*(10|11|12|x)\b/i,
+    /\b10th-grade\b/i,
+    /\bgrade\s*10\b/i,
+    /\bpplg\b/i,
+  ]
+  for (const pat of forbiddenTextPatterns) {
+    if (pat.test(cleanBody)) {
+      console.error(`❌ Route ${route}: Found forbidden visible education text matching ${pat}`)
+      errorCount++
+    }
+  }
+
   report.push({
     route,
     wordCount,

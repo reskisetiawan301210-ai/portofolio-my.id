@@ -58,7 +58,7 @@ function EducationDetailPage() {
           <div className="detail-status-pill">
             <span className="status-dot status-dot-pulse"></span>
             <span className="pill-accent-emerald" style={{ padding: '0.15rem 0.6rem', borderRadius: '9999px', fontWeight: 700 }}>
-              Aktif Menempuh Studi · Kelas 10
+              Siswa SMKN 1 Talaga — RPL
             </span>
           </div>
         </div>
@@ -78,7 +78,7 @@ function EducationDetailPage() {
           <Reveal effect="fade-up" delay={80}>
             <div className="detail-badges-row">
               <span className="detail-pill-tag">/ JALUR PENDIDIKAN FORMAL</span>
-              <span className="detail-pill-status pill-accent-emerald">SMKN 1 TALAGA · PPLG</span>
+              <span className="detail-pill-status pill-accent-emerald">SMKN 1 TALAGA — RPL</span>
               <span className="detail-pill-status pill-accent-blue">REKAYASA PERANGKAT LUNAK</span>
             </div>
             <div className="detail-title-row">
@@ -103,7 +103,7 @@ function EducationDetailPage() {
                 </h2>
                 <div className="detail-prose">
                   <p>
-                    Saat ini saya merupakan siswa kelas X di <strong>SMKN 1 Talaga</strong>, sebuah sekolah menengah kejuruan di Kabupaten Majalengka, Jawa Barat. Di sekolah ini, saya memilih program keahlian <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong>, yang sebelumnya lebih dikenal sebagai Rekayasa Perangkat Lunak (RPL).
+                    Sebagai konteks pendukung di samping pengerjaan proyek perangkat lunak mandiri, saya menempuh pendidikan kejuruan di <strong>SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL)</strong> di Kabupaten Majalengka, Jawa Barat.
                   </p>
                   <p>
                     Keputusan saya untuk menempuh jalur vokasi berakar dari ketertarikan sejak dini terhadap dunia komputasi. Saya menyadari bahwa saya belajar paling efektif ketika teori langsung diterapkan ke dalam praktik. Di SMK, saya mendapatkan lingkungan yang mendorong pemecahan masalah teknis, logika algoritma terstruktur, serta kebiasaan menulis kode dengan disiplin.
@@ -188,7 +188,7 @@ function EducationDetailPage() {
                     Bagi saya, pembelajaran formal di sekolah dan eksplorasi mandiri bukanlah dua hal yang terpisah, melainkan dua sayap yang saling menopang:
                   </p>
                   <p>
-                    <strong>Di sekolah</strong>, bimbingan guru dan kurikulum PPLG memberikan fondasi yang kokoh: pemahaman flowchart, notasi pseudocode, perulangan, percabangan logika, relasi tabel database, dan etika kerja seorang pengembang. Sekolah mengajarkan saya disiplin dan ketelitian dalam mematuhi standar.
+                    <strong>Di sekolah</strong>, bimbingan guru dan kurikulum RPL memberikan fondasi yang kokoh: pemahaman flowchart, notasi pseudocode, perulangan, percabangan logika, relasi tabel database, dan etika kerja seorang pengembang. Sekolah mengajarkan saya disiplin dan ketelitian dalam mematuhi standar.
                   </p>
                   <p>
                     <strong>Secara mandiri</strong>, saya memanfaatkan dokumentasi resmi, kursus daring berstandar industri (seperti Dicoding, freeCodeCamp, SoloLearn, Cisco, dan Fortinet), serta eksperimen kode langsung di komputer. Belajar mandiri memberi saya keleluasaan untuk mencoba framework terkini, memahami ekosistem open-source, dan merasakan langsung bagaimana rasanya memecahkan error tanpa jalan pintas.
@@ -201,11 +201,11 @@ function EducationDetailPage() {
                   <p style={{ marginTop: '1rem', fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
                     Catatan mendalam mengenai rutinitas belajar dan dinamika praktikum di kelas dapat dibaca pada artikel{' '}
                     <Link to="/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
-                      Catatan Siswa PPLG SMKN 1 Talaga
+                      Catatan Siswa RPL SMKN 1 Talaga
                     </Link>{' '}
                     dan telaah kurikulum di{' '}
                     <Link to="/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
-                      Belajar PPLG: Membangun Fondasi Software Development
+                      Belajar RPL: Membangun Fondasi Software Development
                     </Link>.
                   </p>
                 </div>
@@ -311,10 +311,10 @@ function EducationDetailPage() {
                   SMKN 1 Talaga
                 </span>
                 <span className="side-badge-status pill-accent-emerald">
-                  Kelas 10 · Aktif
+                  Siswa SMKN 1 Talaga — RPL
                 </span>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.5, marginTop: '0.25rem' }}>
-                  Program Keahlian: <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong> / RPL.
+                  Program Keahlian: <strong>Rekayasa Perangkat Lunak (RPL)</strong>.
                 </p>
                 <p style={{ fontSize: '0.8125rem', color: 'var(--text-muted)' }}>
                   Lokasi: Talaga, Majalengka, Jawa Barat.

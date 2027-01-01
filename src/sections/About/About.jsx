@@ -11,12 +11,12 @@ function About() {
   const highlights = [
     {
       label: 'STATUS & PENDIDIKAN',
-      value: 'Siswa Kelas 10 PPLG · SMKN 1 Talaga',
+      value: 'Siswa SMKN 1 Talaga — RPL',
       delay: 200,
     },
     {
       label: 'PROYEK UTAMA',
-      value: 'LifeHub AI, NEXUS AI & Lab IoT',
+      value: 'OmniSphere, AURA GLOBAL, LifeHub AI & ALEKSA',
       delay: 320,
     },
     {
@@ -43,7 +43,7 @@ function About() {
           <div className="about-main-content">
             <Reveal effect="fade-up" delay={150}>
               <h3 className="about-lead">
-                Software Engineer &amp; Web Developer
+                Software Developer &amp; Web Developer
               </h3>
             </Reveal>
 

@@ -43,20 +43,20 @@ function JourneyPage() {
       step: '01',
       badge: 'LANGKAH AWAL',
       accentClass: 'pill-accent-blue',
-      title: 'Eksplorasi Awal: Mikrokontroler Arduino & ESP (Kelas 9 SMP)',
-      desc: 'Perjalanan saya bermula sejak awal kelas 9 SMP melalui eksplorasi perangkat keras dan mikrokontroler: Arduino Uno dan modul ESP (IoT). Dari melihat sebaris kode C++ mampu menggerakkan sensor fisik dan mengirim data nirkabel, rasa ingin tahu saya berkembang pesat ke ranah software engineering.',
+      title: 'Eksplorasi Awal: Mikrokontroler Arduino & ESP',
+      desc: 'Perjalanan saya bermula melalui eksplorasi perangkat keras dan mikrokontroler: Arduino Uno dan modul ESP (IoT). Dari melihat sebaris kode C++ mampu menggerakkan sensor fisik dan mengirim data nirkabel, rasa ingin tahu saya berkembang pesat ke ranah rekayasa perangkat lunak hingga merakit robot asisten suara AI ALEKSA.',
       highlights: [
-        'Bereksperimen dengan modul ESP8266/ESP32 dan pemrograman firmware C++',
+        'Bereksperimen dengan modul ESP8266/ESP32/ESP32-S3 dan pemrograman firmware C++',
         'Memahami alur data serial, logika percabangan, dan alokasi memori hardware',
         'Menyelesaikan sertifikasi dasar dan fondasi algoritma pemrograman',
       ],
     },
     {
       step: '02',
-      badge: 'PENDIDIKAN VOKASI',
+      badge: 'FONDASI REKAYASA',
       accentClass: 'pill-accent-emerald',
-      title: 'Memasuki Jurusan PPLG di SMKN 1 Talaga',
-      desc: 'Untuk memperkuat fondasi teknis secara formal, saya memutuskan masuk ke SMKN 1 Talaga pada program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG / RPL). Sekolah kejuruan memberi saya pemahaman terstruktur mengenai diagram alur (flowchart), algoritma, pemodelan data relasional, dan etika profesi developer.',
+      title: 'Memperkuat Fondasi di SMKN 1 Talaga — RPL',
+      desc: 'Untuk memperkuat fondasi teknis secara formal, saya menempuh pendidikan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL). Pendidikan kejuruan memberi pemahaman terstruktur mengenai diagram alur (flowchart), algoritma, pemodelan data relasional, dan etika kerja pengembang.',
       highlights: [
         'Memahami disiplin version control dengan Git dan repositori GitHub',
         'Mempelajari dasar arsitektur backend menggunakan PHP dan konsep MVC',
@@ -141,7 +141,7 @@ function JourneyPage() {
             <div className="detail-badges-row">
               <span className="detail-pill-tag">/ CHRONICLES &amp; LEARNING CURVE</span>
               <span className="detail-pill-status pill-accent-blue">BELAJAR MANDIRI</span>
-              <span className="detail-pill-status pill-accent-emerald">VOKASI PPLG</span>
+              <span className="detail-pill-status pill-accent-emerald">SMKN 1 TALAGA — RPL</span>
               <span className="detail-pill-status pill-accent-orange">SOLO DEVELOPER</span>
             </div>
             <div className="detail-title-row">
@@ -243,7 +243,7 @@ function JourneyPage() {
               <div className="detail-side-card">
                 <span className="side-card-label">Identitas Diri</span>
                 <span style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--text-primary)' }}>Reski Setiawan</span>
-                <span className="side-badge-status pill-accent-emerald">Siswa Kelas 10 PPLG</span>
+                <span className="side-badge-status pill-accent-emerald">Siswa SMKN 1 Talaga — RPL</span>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.5, marginTop: '0.25rem' }}>
                   SMKN 1 Talaga, Majalengka, Jawa Barat.
                 </p>

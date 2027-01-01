@@ -173,13 +173,13 @@
   <!-- Artikel 1: Profil & Rekayasa Software -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/pplg-smk-learning.webp</image:loc>
-      <image:title>Catatan Siswa PPLG SMKN 1 Talaga - Reski Setiawan</image:title>
-      <image:caption>Pengalaman belajar kurikulum kejuruan PPLG dan eksplorasi mandiri Reski Setiawan</image:caption>
+      <image:title>Catatan Siswa RPL SMKN 1 Talaga - Reski Setiawan</image:title>
+      <image:caption>Pengalaman belajar Rekayasa Perangkat Lunak dan eksplorasi mandiri Reski Setiawan</image:caption>
     </image:image>
   </url>
 
@@ -222,16 +222,16 @@
     </image:image>
   </url>
 
-  <!-- Artikel 5: Pembelajaran PPLG SMKN 1 Talaga -->
+  <!-- Artikel 5: Pembelajaran RPL SMKN 1 Talaga -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/pplg-smk-learning.webp</image:loc>
-      <image:title>Pengalaman Belajar di Jurusan PPLG SMKN 1 Talaga - Reski Setiawan</image:title>
-      <image:caption>Catatan pembelajaran kurikulum PPLG vokasi dan penerapannya pada proyek nyata</image:caption>
+      <image:title>Belajar Rekayasa Perangkat Lunak di SMKN 1 Talaga - Reski Setiawan</image:title>
+      <image:caption>Catatan pembelajaran Rekayasa Perangkat Lunak (RPL) dan penerapannya pada proyek nyata</image:caption>
     </image:image>
   </url>
 
@@ -257,7 +257,7 @@
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/profil-developer.webp</image:loc>
       <image:title>Siapa Reski Setiawan? Profil Software Engineer Muda dan Web Developer Asal Jawa Barat</image:title>
-      <image:caption>Profil resmi dan disambiguasi identitas Reski Setiawan, siswa SMKN 1 Talaga PPLG dan pembuat LifeHub AI</image:caption>
+      <image:caption>Profil resmi dan disambiguasi identitas Reski Setiawan (Siswa SMKN 1 Talaga — RPL) dan pengembang OmniSphere serta LifeHub AI</image:caption>
     </image:image>
   </url>
 

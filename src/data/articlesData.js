@@ -20,73 +20,73 @@ export const articlesData = [
   {
     id: 1,
     slug: 'profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer',
-    title: 'Catatan Siswa PPLG SMKN 1 Talaga: Memadukan Kurikulum Kejuruan dan Eksplorasi Coding Mandiri',
+    title: 'Catatan Siswa RPL SMKN 1 Talaga: Memadukan Kurikulum Kejuruan dan Eksplorasi Coding Mandiri',
     excerpt:
-      'Pengalaman nyata Reski Setiawan sebagai siswa kelas 10 PPLG SMKN 1 Talaga: rutinitas belajar algoritma di kelas, praktikum web kejuruan, dan cara membagi waktu untuk eksplorasi mandiri.',
+      'Pengalaman Reski Setiawan (Siswa SMKN 1 Talaga — RPL): memadukan pembelajaran algoritma dan praktikum web di sekolah dengan pengembangan proyek perangkat lunak mandiri.',
     category: 'Pendidikan Vokasi',
     publishedDate: '2026-10-15',
-    lastModified: '2026-11-20',
+    lastModified: '2027-01-01',
     readTime: '6 menit',
     author: {
       name: 'Reski Setiawan',
-      role: 'Siswa Kelas 10 PPLG SMKN 1 Talaga',
+      role: 'Software Developer & Web Developer',
       location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
-      'PPLG SMKN 1 Talaga',
+      'RPL SMKN 1 Talaga',
       'Belajar Coding SMK',
-      'Siswa PPLG Majalengka',
-      'Kurikulum PPLG Kelas 10',
-      'Pengalaman Belajar PPLG',
-      'Eksplorasi Belajar Software Engineer',
+      'Siswa RPL Majalengka',
+      'Kurikulum Rekayasa Perangkat Lunak',
+      'Pengalaman Belajar RPL',
+      'Eksplorasi Belajar Software Developer',
       'SMKN 1 Talaga Rekayasa Perangkat Lunak',
-      'Tips Belajar Siswa SMK',
+      'Tips Belajar Pemrograman',
     ],
     coverImage: '/images/articles/pplg-smk-learning.webp',
     content: `
-## Realitas Keseharian di Kelas 10 PPLG SMKN 1 Talaga
+## Keseharian Belajar di SMKN 1 Talaga — Rekayasa Perangkat Lunak
 
-Banyak orang mengira belajar di jurusan **Pengembangan Perangkat Lunak dan Gim (PPLG)** di SMKN 1 Talaga hanya duduk di depan layar komputer sambil mengetik sintaks koding sepanjang hari. Sebagai siswa aktif kelas 10, kenyataannya jauh lebih luas dan menantang dari sekadar menghafal bahasa pemrograman.
+Banyak orang mengira belajar di jurusan **Rekayasa Perangkat Lunak (RPL)** di SMKN 1 Talaga hanya duduk di depan layar komputer sambil mengetik sintaks koding sepanjang hari. Kenyataannya jauh lebih luas dan menantang dari sekadar menghafal bahasa pemrograman.
 
-Di SMK vokasi, kami dibiasakan untuk melihat masalah nyata terlebih dahulu sebelum menulis satu baris kode pun. Pelajaran dimulai dari bagaimana merancang alur logika yang runtut menggunakan diagram alur (*flowchart*), menuliskan langkah komputasi dalam bentuk *pseudocode*, dan memahami bagaimana mesin mengeksekusi instruksi dari memori.
+Di sekolah kejuruan, kami dibiasakan untuk melihat masalah nyata terlebih dahulu sebelum menulis satu baris kode pun. Pelajaran dimulai dari bagaimana merancang alur logika yang runtut menggunakan diagram alur (*flowchart*), menuliskan langkah komputasi dalam bentuk *pseudocode*, dan memahami bagaimana mesin mengeksekusi instruksi dari memori.
 
-Suasana di lab komputer SMKN 1 Talaga menuntut kolaborasi dan diskusi antar-teman. Ketika sebuah kode program mengalami *error* atau *bug*, kami belajar untuk membaca pesan kesalahan dengan tenang, melakukan *debugging* langkah demi langkah, dan saling memeriksa logika teman sebangku. Lingkungan belajar terapan ini melatih kedisiplinan dan mental tahan uji yang sangat penting bagi calon software engineer.
+Suasana di lab komputer SMKN 1 Talaga menuntut kolaborasi dan diskusi antar-teman. Ketika sebuah kode program mengalami *error* atau *bug*, kami belajar untuk membaca pesan kesalahan dengan tenang, melakukan *debugging* langkah demi langkah, dan saling memeriksa logika teman sebangku. Lingkungan belajar terapan ini melatih kedisiplinan dan mental tahan uji yang penting bagi pengembang perangkat lunak.
 
 ---
 
-## Materi Kejuruan yang Sedang Ditekuni
+## Materi Kejuruan yang Ditekuni
 
-Pada tahun pertama di jenjang SMK jurusan PPLG, materi pembelajaran berfokus pada fondasi komputasi yang fundamental:
+Dalam pembelajaran Rekayasa Perangkat Lunak (RPL), materi berfokus pada fondasi komputasi yang fundamental:
 
 1. **Logika & Algoritma Komputasi:** Mengasah cara berpikir komputasional (*computational thinking*). Kami belajar bagaimana memecah masalah besar menjadi modul-modul kecil, menangani percabangan kondisi (*if-else*), dan mengoptimalkan perulangan (*loops*).
 2. **Pemrograman Web Dasar:** Mempelajari Semantic HTML5 untuk menyusun dokumen web yang berstruktur rapi dan aksesibel, CSS3 untuk tata letak responsif, serta dasar-dasar JavaScript untuk manipulasi DOM.
 3. **Basis Data & Integritas Relasional:** Mengenal cara merancang tabel basis data, menentukan *primary key* dan *foreign key*, serta menulis kueri SQL dasar untuk manipulasi data.
 4. **Disiplin Version Control:** Memahami alur kerja Git dasar—bagaimana membuat *commit*, mengelola *branch*, dan mendokumentasikan kode di repositori GitHub.
 
-Fondasi kurikulum formal ini menjadi acuan penting bagi saya agar tidak terbiasa menulis kode secara serampangan. Pembahasan lengkap kurikulum kejuruan ini juga saya rangkum di halaman [Pendidikan Vokasi Resmi](/pendidikan).
+Fondasi kurikulum formal ini menjadi acuan penting bagi saya agar tidak terbiasa menulis kode secara serampangan. Ringkasan pendidikan ini juga tersedia di halaman [Pendidikan & Rekayasa Perangkat Lunak](/pendidikan).
 
 ---
 
-## Manajemen Waktu: Sekolah Kejuruan dan Belajar Mandiri
+## Manajemen Waktu: Sekolah dan Pengembangan Proyek Mandiri
 
-Tantangan terbesar yang saya hadapi sebagai siswa vokasi adalah membagi waktu. Di siang hari, fokus utama saya sepenuhnya untuk menyerap materi kurikulum, menyelesaikan tugas praktikum sekolah, dan berpartisipasi aktif dalam kegiatan belajar mengajar.
+Tantangan utama yang saya hadapi adalah membagi waktu antara tugas sekolah dan pengerjaan proyek nyata. Di siang hari, fokus utama saya adalah menuntaskan materi kurikulum dan praktikum kejuruan.
 
-Sepulang sekolah, saya menyisihkan waktu 2 hingga 3 jam di malam hari untuk belajar mandiri:
-- **Membaca Dokumentasi Asli:** Alih-alih hanya menonton tutorial video secara pasif, saya membiasakan diri membaca dokumentasi resmi framework seperti MDN Web Docs, React Docs, Tailwind CSS, dan Supabase.
-- **Menerapkan Teori ke Proyek Riil:** Teori struktur data dan komponen web yang dipelajari di kelas langsung saya uji penerapannya ke platform yang sedang saya kembangkan, seperti [LifeHub AI Workspace](/proyek/lifehub-ai).
-- **Mengambil Sertifikasi Industri:** Untuk mengukur apakah pemahaman saya sudah selaras dengan standar industri, saya mengikuti program pelatihan terverifikasi di Dicoding, Cisco Networking Academy, dan Fortinet.
+Di luar jam sekolah, saya menyisihkan waktu secara konsisten untuk membangun proyek nyata dan belajar mandiri:
+- **Membaca Dokumentasi Asli:** Alih-alih hanya menonton tutorial video secara pasif, saya membiasakan diri membaca dokumentasi resmi seperti MDN Web Docs, React Docs, Flutter Docs, Tailwind CSS, dan Supabase.
+- **Menerapkan Teori ke Proyek Riil:** Teori struktur data dan komponen antarmuka langsung saya terapkan ke proyek seperti [OmniSphere](/proyek/omnisphere), [LifeHub AI Workspace](/proyek/lifehub-ai), dan [ALEKSA](/proyek/aleksa-robot-ai).
+- **Validasi Kompetensi via Sertifikasi:** Untuk mengukur pemahaman terhadap standar industri, saya mengikuti pelatihan terverifikasi di Dicoding, freeCodeCamp, IBM SkillsBuild, Cisco Networking Academy, dan Fortinet.
 
 ---
 
-## Pelajaran Berharga untuk Sesama Rekan Pelajar
+## Pelajaran Berharga untuk Rekan Pelajar & Pengembang Pemula
 
-Dari pengalaman menjalani semester awal di SMKN 1 Talaga jurusan PPLG, ada beberapa pelajaran penting yang ingin saya bagikan kepada rekan-rekan sesama pelajar:
+Dari pengalaman belajar sebagai Siswa SMKN 1 Talaga — RPL, ada beberapa prinsip yang bermanfaat untuk dibagikan:
 
 1. **Jangan Takut Menghadapi Error:** Error bukanlah tanda kegagalan, melainkan petunjuk dari komputer tentang apa yang perlu diperbaiki. Di setiap error yang berhasil dipecahkan, di situlah pemahaman kita bertambah.
-2. **Kembangkan Karya Mandiri:** Jangan membatasi diri hanya pada tugas-tugas yang diberikan guru. Cobalah membuat proyek kecil yang benar-benar bisa dipakai oleh diri sendiri atau keluarga.
-3. **Pahami Logika Sebelum Framework:** Framework teknologi akan terus berganti setiap beberapa tahun, tetapi pemahaman logika komputasi, algoritma, dan struktur data akan tetap relevan sepanjang masa.
+2. **Bangun Karya yang Benar-Benar Dipakai:** Jangan membatasi diri hanya pada tugas sekolah. Buatlah aplikasi web, aplikasi Android, atau eksperimen perangkat keras yang bisa digunakan nyata.
+3. **Pahami Logika Sebelum Framework:** Framework teknologi akan terus berganti, tetapi pemahaman logika komputasi, algoritma, dan struktur data akan tetap relevan.
 
-Bagi saya, bersekolah di SMKN 1 Talaga jurusan PPLG adalah pilihan tepat yang memberikan pijakan kuat untuk terus bertumbuh di industri teknologi.
+Pendidikan kejuruan di SMKN 1 Talaga — Rekayasa Perangkat Lunak menjadi pijakan pendukung bagi saya untuk terus bertumbuh sebagai Software Developer & Web Developer.
     `,
   },
   {
@@ -232,7 +232,7 @@ Filosofi dasarnya memodelkan ruang kerja kantor nyata di dunia fisik:
 
 ## Status Implementasi Saat Ini: Prototipe Visual Dashboard
 
-Sebagai pengembang mandiri yang menjalankan proyek riset ini di sela-sela studi kejuruan PPLG di SMKN 1 Talaga, penting bagi saya untuk bersikap jujur dan transparan mengenai apa yang sudah nyata dibangun dan apa yang masih berstatus konsep:
+Sebagai pengembang mandiri (Siswa SMKN 1 Talaga — RPL) yang menjalankan proyek riset ini, penting bagi saya untuk bersikap jujur dan transparan mengenai apa yang sudah nyata dibangun dan apa yang masih berstatus konsep:
 
 1. **Yang Sudah Diimplementasikan:**  
    Saya telah membangun **prototipe dashboard antarmuka visual interaktif** menggunakan tumpukan teknologi modern: **Vite, React, dan Tailwind CSS**. Prototipe ini berhasil memvisualisasikan:
@@ -258,14 +258,14 @@ NEXUS AI OFFICE menjadi laboratorium pembelajaran yang sangat berharga bagi saya
     slug: 'dari-arduino-ke-software-engineering-iot-cybersecurity',
     title: 'Dari Arduino & ESP ke Software Engineering: Eksplorasi Keamanan Siber dan Web Modern',
     excerpt:
-      'Perjalanan belajar dari logika mikrokontroler kelas 9 SMP, mendalami keamanan siber bersertifikasi Fortinet & Cisco, hingga arsitektur rekayasa perangkat lunak modern.',
+      'Perjalanan belajar dari eksperimen mikrokontroler Arduino & ESP, mendalami keamanan siber bersertifikasi Fortinet & Cisco, hingga pengembangan web modern dan robot AI ALEKSA.',
     category: 'Riset & Keamanan Siber',
     publishedDate: '2026-10-12',
-    lastModified: '2026-10-21',
+    lastModified: '2027-01-01',
     readTime: '7 menit',
     author: {
       name: 'Reski Setiawan',
-      role: 'Software Engineer & Web Developer',
+      role: 'Software Developer & Web Developer',
       location: 'Talaga, Majalengka, Jawa Barat',
     },
     keywords: [
@@ -274,17 +274,17 @@ NEXUS AI OFFICE menjadi laboratorium pembelajaran yang sangat berharga bagi saya
       'Reski Setiawan Cybersecurity',
       'Fortinet NSE 3 Reski Setiawan',
       'Cisco Cybersecurity Reski Setiawan',
-      'Belajar Coding Kelas 9 SMP',
-      'Software Engineer Muda Majalengka',
+      'ALEKSA ESP32-S3',
+      'Software Developer Majalengka',
       'IoT ke Web Development',
     ],
     coverImage: '/images/articles/iot-cybersecurity.webp',
     content: `
 ## Awal Mula Ketertarikan: Menghidupkan Logika Hardware
 
-Perjalanan saya di dunia teknologi tidak langsung dimulai dari website. Saat masih duduk di bangku **kelas 9 SMP Negeri 1 Talaga**, ketertarikan saya pertama kali terpantik oleh papan sirkuit mikrokontroler: **Arduino Uno** dan modul **ESP8266 / ESP32 (Internet of Things)**.
+Perjalanan saya di dunia teknologi tidak langsung dimulai dari website. Ketertarikan saya pertama kali terpantik oleh papan sirkuit mikrokontroler: **Arduino Uno** dan modul **ESP8266 / ESP32 (Internet of Things)**.
 
-Bagi saya kala itu, melihat sebaris kode C++ mampu menyalakan lampu indikator, membaca sensor suhu, atau mengirimkan sinyal nirkabel ke layar monitor adalah keajaiban rekayasa yang sangat nyata. Saya menghabiskan waktu senggang untuk merancang berbagai proyek eksperimen otomasi fisik mandiri di rumah.
+Bagi saya kala itu, melihat sebaris kode C++ mampu menyalakan lampu indikator, membaca sensor suhu, atau mengirimkan sinyal nirkabel ke layar monitor adalah keajaiban rekayasa yang sangat nyata. Eksperimen ini terus berkembang hingga saya merakit [ALEKSA, robot asisten suara AI berbasis ESP32-S3](/proyek/aleksa-robot-ai) pada platform Xiaozhi.
 
 Dari mikrokontroler, saya belajar hal paling fundamental dalam komputasi:
 - **Alokasi Memori Terbatas:** Memahami bagaimana kode harus ditulis secara efisien tanpa memboroskan siklus CPU.
@@ -297,8 +297,8 @@ Dari mikrokontroler, saya belajar hal paling fundamental dalam komputasi:
 
 Ketika mulai menghubungkan modul ESP ke jaringan Wi-Fi lokal, timbul pertanyaan penting di benak saya: *Bagaimana data ini diamankan dari penyadapan atau manipulasi pihak luar?*
 
-Rasa penasaran tersebut menuntun saya mendalami dunia **Cybersecurity (Keamanan Siber)** secara serius. Di samping kurikulum sekolah, saya mengikuti pelatihan kredensial industri tingkat internasional:
-1. **Fortinet Network Security Associate (NSE 3 Certified):** Memahami arsitektur keamanan jaringan tingkat lanjut, firewall modern, ancaman siber, dan mitigasi zero-trust.
+Rasa penasaran tersebut menuntun saya mendalami dunia **Cybersecurity (Keamanan Siber)** secara serius melalui pelatihan kredensial industri internasional:
+1. **Fortinet Network Security Associate (NSE 3 Certified):** Memahami arsitektur keamanan jaringan tingkat lanjut, firewall modern, ancaman siber, dan mitigasi risiko.
 2. **FortiGate 7.6 Operator Self-Paced:** Mengoperasikan sistem keamanan infrastruktur jaringan Fortinet.
 3. **Cisco Networking Academy (Introduction to Cybersecurity):** Fondasi integritas data, etika pertahanan siber, enkripsi, dan mitigasi serangan jaringan.
 
@@ -306,52 +306,51 @@ Pemahaman keamanan ini menjadi nilai tambah krusial ketika saya beralih merancan
 
 ---
 
-## Evolusi Menuju Software Engineering & Web Modern
+## Evolusi Menuju Software Development & Web Modern
 
-Memasuki bangku **SMKN 1 Talaga jurusan Pengembangan Perangkat Lunak dan Gim (PPLG)**, saya membawa bekal disiplin logika hardware dan standar keamanan siber tersebut ke ranah rekayasa perangkat lunak (*software engineering*).
+Melalui pendidikan di **SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL)** dan latihan mandiri, saya membawa bekal disiplin logika hardware dan standar keamanan siber tersebut ke ranah pengembangan perangkat lunak.
 
-Mengembangkan aplikasi web modern (React, JavaScript, Vite, Tailwind CSS, Supabase, PWA) terasa sangat alami karena saya telah terbiasa memikirkan performa dan alur data dari level paling dasar. Hasil integrasi seluruh pengalaman ini tercermin nyata dalam platform produktivitas yang saya bangun mandiri, seperti **LifeHub AI**.
+Mengembangkan aplikasi web modern (React, JavaScript, Vite, Tailwind CSS, Supabase, PWA) serta aplikasi Android Flutter terasa alami karena saya telah terbiasa memikirkan performa dan alur data dari level paling dasar. Hasil integrasi seluruh pengalaman ini tercermin nyata dalam karya seperti [OmniSphere](/proyek/omnisphere) dan [LifeHub AI](/proyek/lifehub-ai).
 
-Bagi saya, perjalanan dari Arduino kelas 9 SMP hingga software engineering hari ini membuktikan satu hal: **fondasi logika yang kuat dan rasa ingin tahu yang tak pernah padam adalah kunci utama seorang engineer.**
+Bagi saya, perjalanan dari eksperimen Arduino hingga pengembangan perangkat lunak modern membuktikan satu hal: **fondasi logika yang kuat dan rasa ingin tahu yang konsisten adalah kunci utama seorang developer.**
     `,
   },
   {
     id: 5,
     slug: 'pendidikan-pplg-smkn-1-talaga-belajar-coding',
-    title: 'Belajar PPLG: Membangun Fondasi Software Development',
+    title: 'Belajar Rekayasa Perangkat Lunak: Membangun Fondasi Software Development',
     excerpt:
-      'Suasana pembelajaran di jurusan PPLG (Pengembangan Perangkat Lunak dan Gim) SMKN 1 Talaga: kurikulum kejuruan, disiplin algoritma, dan sinergi pembelajaran otodidak.',
+      'Ringkasan pembelajaran di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL): disiplin algoritma, pemrograman web dasar, basis data, dan penerapannya ke proyek mandiri.',
     category: 'Pendidikan Vokasi',
     publishedDate: '2026-10-11',
-    lastModified: '2026-10-17',
+    lastModified: '2027-01-01',
     readTime: '5 menit',
     author: {
       name: 'Reski Setiawan',
-      role: 'Siswa Kelas 10 PPLG',
+      role: 'Software Developer & Web Developer',
       location: 'Jawa Barat, Indonesia',
     },
     keywords: [
-      'PPLG SMKN 1 Talaga',
       'RPL SMKN 1 Talaga',
       'SMKN 1 Talaga Majalengka',
-      'Jurusan PPLG SMK',
+      'Rekayasa Perangkat Lunak SMK',
       'Belajar Coding di SMK',
-      'Pengembangan Perangkat Lunak dan Gim',
-      'Reski Setiawan Siswa PPLG',
+      'Fondasi Software Development',
+      'Reski Setiawan RPL',
     ],
     coverImage: '/images/articles/pplg-smk-learning.webp',
     content: `
-## Memilih Jalur Vokasi di SMKN 1 Talaga
+## Fondasi Rekayasa Perangkat Lunak di SMKN 1 Talaga
 
-Ketika memilih sekolah lanjutan, saya memiliki cita-cita yang tegas: **ingin menjadi seorang software engineer yang mandiri dan kompeten**. Pilihan saya jatuh pada **SMKN 1 Talaga** di Jawa Barat, mengambil program keahlian **Pengembangan Perangkat Lunak dan Gim (PPLG)**, yang sebelumnya dikenal luas sebagai Rekayasa Perangkat Lunak (RPL).
+Untuk membangun fondasi teknis secara terstruktur, saya menempuh pendidikan di **SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL)** di Kabupaten Majalengka, Jawa Barat.
 
-Pendidikan kejuruan memberikan keunggulan tersendiri karena sejak dini siswa dibiasakan dengan pola pikir terapan, pemecahan masalah teknis secara logis, dan etika profesional dunia industri.
+Pendidikan kejuruan memberi ruang praktik yang jelas untuk melatih pola pikir terapan, pemecahan masalah teknis secara logis, dan disiplin menulis kode yang rapi.
 
 ---
 
-## Materi yang Dipelajari di Kelas 10 PPLG
+## Materi Inti Rekayasa Perangkat Lunak
 
-Di kelas 10 PPLG SMKN 1 Talaga, pembelajaran difokuskan pada fondasi fundamental:
+Dalam kurikulum RPL di SMKN 1 Talaga, pembelajaran difokuskan pada fondasi fundamental:
 1. **Logika Komputasi & Algoritma:** Memahami flowchart, pseudocode, alur percabangan (if-else), perulangan (looping), dan struktur data dasar.
 2. **Dasar Pemrograman Web:** Mempelajari Semantic HTML5 untuk struktur dokumen, CSS3 untuk layout, dan JavaScript untuk interaktivitas dinamis.
 3. **Basis Data & Normalisasi:** Mengenal konsep relasi tabel, SQL query dasar, dan integritas data.
@@ -359,20 +358,18 @@ Di kelas 10 PPLG SMKN 1 Talaga, pembelajaran difokuskan pada fondasi fundamental
 
 ---
 
-## Menghubungkan Teori Sekolah dengan Proyek Mandiri
+## Menghubungkan Teori dengan Proyek Nyata
 
-Bagi saya, materi di kelas adalah fondasi kokoh, sedangkan proyek mandiri di luar jam sekolah adalah sarana menguji ketahanan fondasi tersebut. Ketika saya membangun **LifeHub AI**, saya mempraktikkan konsep arsitektur modular yang dipelajari di sekolah. Ketika saya bereksperimen dengan mikrokontroler dan sistem web, saya menguji pemahaman logika dan antarmuka di dunia nyata.
-
-Sinergi antara kurikulum vokasi SMKN 1 Talaga dan eksplorasi mandiri inilah yang membuat proses belajar saya berlangsung sangat cepat dan terarah.
+Bagi saya, materi di kelas adalah fondasi pendukung, sedangkan proyek mandiri adalah sarana utama untuk menguji dan membuktikan kemampuan. Konsep arsitektur modular dan struktur data tersebut saya praktikkan langsung saat membangun [OmniSphere](/proyek/omnisphere), [LifeHub AI](/proyek/lifehub-ai), [AURA GLOBAL Web Studio](/proyek/aura-global), dan [ALEKSA](/proyek/aleksa-robot-ai).
 
 ---
 
-## Pesan untuk Sesama Rekan Pelajar
+## Pesan untuk Rekan Pengembang Pemula
 
-Bagi rekan-rekan sesama siswa SMK jurusan PPLG atau siapa pun yang baru memulai belajar pemrograman:
-- Jangan hanya puas mengerjakan tugas sekolah. Buatlah proyek nyata yang benar-benar bisa dipakai oleh orang lain.
-- Manfaatkan dokumentasi resmi, kursus terpercaya, dan sertifikasi industri global untuk memperkaya wawasan.
-- Nikmati proses debugging, karena di setiap error yang berhasil diselesaikan, di situlah kemampuan kita bertumbuh.
+Bagi siapa pun yang sedang memulai belajar pemrograman:
+- Jangan hanya berhenti di latihan teori. Buatlah proyek nyata yang benar-benar bisa digunakan orang lain.
+- Manfaatkan dokumentasi resmi dan program sertifikasi terpercaya untuk memvalidasi pemahaman.
+- Nikmati proses debugging, karena di setiap error yang berhasil diselesaikan, kemampuan teknis kita bertumbuh.
     `,
   },
   {
@@ -422,7 +419,7 @@ Untuk memastikan portofolio ini dikenali secara akurat oleh Google AI, saya mene
 
 ### 1. Deklarasi Schema.org JSON-LD yang Komprehensif
 Saya menyematkan metadata terstruktur format \`@graph\` yang menghubungkan entitas secara eksplisit:
-- **Tipe \`Person\`:** Mendeklarasikan nama \`Reski Setiawan\`, peran \`Software Engineer & Web Developer\`, afiliasi pendidikan \`SMKN 1 Talaga (PPLG)\`, serta tautan relasi (\`sameAs\`).
+- **Tipe \`Person\`:** Mendeklarasikan nama \`Reski Setiawan\`, peran \`Software Developer & Web Developer\`, afiliasi pendidikan \`SMKN 1 Talaga — RPL\`, serta tautan relasi (\`sameAs\`) termasuk GitHub dan LinkedIn.
 - **Tipe \`ProfessionalService\`:** Menghubungkan kapabilitas rekayasa web, arsitektur antarmuka, dan optimasi performa digital yang dikuasai.
 - **Tipe \`SoftwareApplication\`:** Menghubungkan entitas produk \`LifeHub AI\` dan \`NEXUS AI OFFICE\` di mana Reski adalah perancang dan solo developer-nya.
 - **Tipe \`BlogPosting\`:** Menyediakan metadata artikel terstruktur lengkap dengan nama penulis, tanggal terbit, dan topik utama.
@@ -472,7 +469,6 @@ SEO di masa kini bukan tentang trik atau manipulasi kata kunci. Kunci utama agar
       'Motivasi Belajar Coding',
       'Prinsip Rekayasa Perangkat Lunak',
       'Pengembang Web Mandiri',
-      'PixelForgeDev',
     ],
     coverImage: '/images/articles/profil-developer.webp',
     content: `
@@ -499,7 +495,7 @@ Saya memegang teguh tiga prinsip dasar dalam merancang perangkat lunak:
 
 ## Evolusi Pola Pikir: Dari Mikrokontroler ke Aplikasi Web Modern
 
-Pendekatan rekayasa saya banyak dipengaruhi oleh pengalaman awal belajar mikrokontroler hardware (**Arduino** dan **ESP32/ESP8266**) saat duduk di bangku kelas 9 SMP. 
+Pendekatan rekayasa saya banyak dipengaruhi oleh pengalaman awal belajar mikrokontroler hardware (**Arduino** dan **ESP32/ESP8266**). 
 
 Pada mikrokontroler, memori komputasi (*RAM*) sangat terbatas—sering kali hanya beberapa kilobyte. Jika pengembang boros alokasi memori atau salah menyusun loop logika, perangkat akan langsung *crash* atau *hang*. Kebiasaan berhitung hemat memori di tingkat perangkat keras fisik ini membentuk insting saya ketika beralih ke rekayasa perangkat lunak web modern:
 - Saya terbiasa memikirkan efisiensi alur data sebelum mulai mengoding.
@@ -511,7 +507,7 @@ Pada mikrokontroler, memori komputasi (*RAM*) sangat terbatas—sering kali hany
 ## Disambiguasi dan Komitmen Kejujuran Profesional
 
 Di era digital, nama "Reski Setiawan" dapat merujuk ke berbagai individu di berbagai bidang. Untuk menegaskan identitas profesional saya:
-- **Identitas Pengembang:** Reski Setiawan (sering menggunakan alias *PixelForgeDev* di platform pengembang).
+- **Identitas Pengembang:** Reski Setiawan (GitHub: \`@reskisetiawan301210-ai\`, Siswa SMKN 1 Talaga — RPL).
 - **Domain Portofolio Resmi:** [https://reskisetiawan-dev.my.id](https://reskisetiawan-dev.my.id).
 - **Prinsip Integritas:** Saya berkomitmen untuk hanya menampilkan proyek, teknologi, dan sertifikasi yang benar-benar saya kerjakan dan pahami sendiri. Saya tidak pernah mengklaim peran yang tidak saya jalankan atau menambahkan metrik palsu. Seluruh katalog proyek dapat dijelajahi di [Katalog Karya Digital](/proyek), dan jalur komunikasi terbuka melalui [Kontak Resmi](/kontak).
 
@@ -556,9 +552,9 @@ Fokus utama Reski Setiawan adalah rekayasa perangkat lunak web modern, mencakup 
 
 ---
 
-### Q2: Di mana Reski Setiawan menempuh pendidikan saat ini?
+### Q2: Apa latar belakang pendidikan Reski Setiawan?
 **Jawaban:**  
-Reski Setiawan adalah siswa aktif kelas 10 di **SMKN 1 Talaga**, Kabupaten Majalengka, Jawa Barat, pada Program Keahlian **Pengembangan Perangkat Lunak dan Gim (PPLG / RPL)**. Sebelumnya, ia menyelesaikan pendidikan menengah pertama di **SMP Negeri 1 Talaga (lulusan 2026)**. Dokumentasi studi lengkap dapat dilihat di [Halaman Pendidikan](/pendidikan).
+Reski Setiawan adalah **Siswa SMKN 1 Talaga — RPL** (Rekayasa Perangkat Lunak), Kabupaten Majalengka, Jawa Barat. Pendidikan kejuruan ini menjadi fondasi pendukung di samping pengerjaan proyek perangkat lunak mandiri dan sertifikasi industri. Ringkasannya tersedia di [Halaman Pendidikan](/pendidikan).
 
 ---
 
@@ -656,7 +652,7 @@ Dari pemahaman tersebut, saya merancang antarmuka LifeHub AI dengan pedoman:
 
 ## Manajemen Waktu dan Disiplin Rilis
 
-Mengembangkan produk digital sebagai siswa SMK menuntut kedisiplinan manajemen waktu yang ketat. Di pagi hingga siang hari, energi saya dicurahkan untuk mengikuti kegiatan belajar kejuruan PPLG di SMKN 1 Talaga.
+Mengembangkan produk digital sambil menempuh pendidikan di SMKN 1 Talaga — RPL menuntut kedisiplinan manajemen waktu yang konsisten. Di siang hari saya menyelesaikan kegiatan belajar, lalu malam hari dialokasikan khusus untuk pengembangan dan pemeliharaan kode.
 
 Untuk menjaga keberlanjutan proyek tanpa mengorbankan nilai akademik:
 - Saya menerapkan sistem pencatatan *bug tracker* sederhana untuk mencatat masalah teknis yang ditemukan saat aplikasi digunakan sehari-hari.

@@ -15,12 +15,11 @@ export const translations = {
     nav_contact: 'Kontak',
     
     // Hero
-    hero_role: 'Software Engineer & Web Developer',
-    hero_lead: 'Halo, saya Reski Setiawan, seorang Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Saya merancang aplikasi web modern dan mendalami rekayasa perangkat lunak melalui kurikulum kejuruan PPLG di SMKN 1 Talaga serta pembelajaran mandiri.',
+    hero_role: 'Software Developer & Web Developer',
+    hero_lead: 'Halo, saya Reski Setiawan, seorang Software Developer dan Web Developer asal Majalengka, Jawa Barat. Saya membangun aplikasi Android OmniSphere, web modern, LifeHub AI, dan eksperimen perangkat keras AI. Siswa SMKN 1 Talaga — RPL.',
     hero_collab: 'Mari Berkolaborasi',
-    hero_badge_edu: 'Siswa Kelas 10 PPLG · SMKN 1 Talaga',
-    hero_badge_smp: 'Alumni SMPN 1 Talaga (2026)',
-    hero_badge_tech: 'Praktisi IoT & Cybersecurity',
+    hero_badge_edu: 'Siswa SMKN 1 Talaga — RPL',
+    hero_badge_tech: 'Web, Android, IoT & Cybersecurity',
     hero_slogan: 'Build — Create — Innovate',
     
     // Services
@@ -31,7 +30,7 @@ export const translations = {
     // About
     about_title: 'TENTANG RESKI SETIAWAN',
     about_watermark: 'PROFIL',
-    about_meta: 'Software Engineer & Web Developer',
+    about_meta: 'Software Developer & Web Developer',
     about_read_more: 'Baca Profil & Latar Belakang Lengkap',
     
     // Selected Work
@@ -116,12 +115,11 @@ export const translations = {
     nav_contact: 'Contact',
     
     // Hero
-    hero_role: 'Software Engineer & Web Developer',
-    hero_lead: "Hello, I'm Reski Setiawan, a Software Engineer and Web Developer from Majalengka, West Java. I build modern web applications and specialize in software engineering through vocational software development (PPLG) at SMKN 1 Talaga and self-directed practice.",
+    hero_role: 'Software Developer & Web Developer',
+    hero_lead: "Hello, I'm Reski Setiawan, a Software Developer and Web Developer from Majalengka, West Java. I build Android apps like OmniSphere, modern web platforms, LifeHub AI, and ESP32-S3 AI hardware projects. SMKN 1 Talaga — Rekayasa Perangkat Lunak.",
     hero_collab: "Let's Collaborate",
-    hero_badge_edu: '10th Grade Software Engineering · SMKN 1 Talaga',
-    hero_badge_smp: 'SMPN 1 Talaga Alumnus (2026)',
-    hero_badge_tech: 'IoT & Cybersecurity Practitioner',
+    hero_badge_edu: 'SMKN 1 Talaga — Rekayasa Perangkat Lunak',
+    hero_badge_tech: 'Web, Android, IoT & Cybersecurity',
     hero_slogan: 'Build — Create — Innovate',
     
     // Services
@@ -132,7 +130,7 @@ export const translations = {
     // About
     about_title: 'ABOUT RESKI SETIAWAN',
     about_watermark: 'PROFILE',
-    about_meta: 'Software Engineer & Web Developer',
+    about_meta: 'Software Developer & Web Developer',
     about_read_more: 'Read Full Profile & Background',
     
     // Selected Work

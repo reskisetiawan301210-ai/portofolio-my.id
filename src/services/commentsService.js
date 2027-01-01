@@ -106,7 +106,7 @@ export async function addComment({ name, role, avatar, message }) {
     name: cleanName,
     role: cleanRole,
     avatar: cleanAvatar,
-    badge: cleanRole.toLowerCase().includes('pplg') || cleanRole.toLowerCase().includes('smk')
+    badge: cleanRole.toLowerCase().includes('rpl') || cleanRole.toLowerCase().includes('smk')
       ? 'Teman Sekolah'
       : cleanRole.toLowerCase().includes('klien')
       ? 'Klien'

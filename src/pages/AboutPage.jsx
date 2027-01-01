@@ -60,7 +60,7 @@ function AboutPage() {
           <div className="detail-status-pill">
             <span className="status-dot status-dot-pulse"></span>
             <span className="pill-accent-emerald" style={{ padding: '0.15rem 0.6rem', borderRadius: '9999px', fontWeight: 700 }}>
-              Siswa Kelas 10 SMKN 1 Talaga · PPLG
+              Software Developer &amp; Web Developer
             </span>
           </div>
         </div>
@@ -88,7 +88,7 @@ function AboutPage() {
               <h1 className="detail-title">Tentang Reski Setiawan</h1>
             </div>
             <p className="detail-lead">
-              Halo, saya <strong>Reski Setiawan</strong>. Saya adalah Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Saat ini, saya menempuh pendidikan kelas 10 di SMKN 1 Talaga pada program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG).
+              Halo, saya <strong>Reski Setiawan</strong>, Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Saya berfokus membangun aplikasi web modern, aplikasi Android, eksperimen perangkat keras AI, dan fondasi keamanan siber.
             </p>
           </Reveal>
         </header>
@@ -182,7 +182,7 @@ function AboutPage() {
                 </h2>
                 <div className="detail-prose">
                   <p>
-                    Sebagai siswa kelas 10 di <strong>SMKN 1 Talaga</strong>, prioritas utama saya adalah menuntaskan kurikulum kejuruan PPLG dengan baik. Di sekolah, saya belajar bersama guru dan rekan-rekan mengenai dasar-dasar algoritma, perulangan, percabangan logika, pemodelan database, dan etika kerja.
+                    Sebagai <strong>Siswa SMKN 1 Talaga — RPL</strong>, saya memadukan fondasi kurikulum Rekayasa Perangkat Lunak di sekolah (algoritma, logika pemrograman, pemodelan basis data, dan etika kerja) dengan praktik pengembangan perangkat lunak secara mandiri.
                   </p>
                   <p>
                     Di luar jam sekolah, saya mengatur jadwal belajar mandiri secara teratur:
@@ -246,7 +246,7 @@ function AboutPage() {
               <div className="detail-side-card">
                 <span className="side-card-label">Identitas Resmi</span>
                 <span style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--text-primary)' }}>Reski Setiawan</span>
-                <span className="side-badge-status pill-accent-emerald">Siswa Kelas 10 PPLG</span>
+                <span className="side-badge-status pill-accent-emerald">Siswa SMKN 1 Talaga — RPL</span>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginTop: '0.5rem', lineHeight: 1.5 }}>
                   SMKN 1 Talaga, Majalengka, Jawa Barat, Indonesia.
                 </p>
@@ -270,7 +270,7 @@ function AboutPage() {
               <div className="detail-side-card">
                 <span className="side-card-label">Halaman Pendidikan</span>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.5, marginBottom: '0.5rem' }}>
-                  Baca ulasan lengkap mengenai pendidikan vokasi PPLG di SMKN 1 Talaga dan cara saya belajar coding.
+                  Baca ringkasan latar belakang pendidikan Rekayasa Perangkat Lunak di SMKN 1 Talaga dan praktik belajar mandiri.
                 </p>
                 <Link to="/pendidikan" className="secondary-cta-btn" style={{ justifyContent: 'center' }}>
                   Buka Halaman Pendidikan ↗

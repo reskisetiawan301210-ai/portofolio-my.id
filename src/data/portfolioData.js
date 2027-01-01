@@ -8,15 +8,15 @@
 // DATA TENTANG SAYA (Sudut pandang orang pertama)
 export const aboutData = {
   name: 'Reski Setiawan',
-  role: 'Software Engineer & Web Developer',
+  role: 'Software Developer & Web Developer',
   location: 'Jawa Barat, Indonesia',
-  p1: 'Halo, saya Reski Setiawan, seorang Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Saat ini, saya menempuh pendidikan di SMKN 1 Talaga kelas 10 program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG).',
-  p2: 'Fokus saya adalah rekayasa perangkat lunak dan pengembangan web modern, mulai dari antarmuka interaktif hingga logika sistem yang terstruktur. Saya aktif mengasah keterampilan teknis melalui pembelajaran mandiri, kurikulum kejuruan, dan praktik pengembangan perangkat lunak.',
+  p1: 'Halo, saya Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Saya mengembangkan aplikasi Android OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan eksperimen perangkat keras AI ALEKSA.',
+  p2: 'Fokus utama saya adalah rekayasa web modern, aplikasi Android Flutter, sistem tertanam ESP32-S3, dan fondasi keamanan siber. Sebagai latar belakang pendukung, saya merupakan Siswa SMKN 1 Talaga — RPL.',
   currentFocus: [
-    'Rekayasa perangkat lunak dan pengembangan aplikasi web modern',
-    'Pengembangan dan pemeliharaan platform mandiri LifeHub AI',
-    'Eksplorasi konsep sistem cerdas dan arsitektur NEXUS AI OFFICE',
-    'Menempuh pendidikan vokasi kelas 10 jurusan PPLG di SMKN 1 Talaga',
+    'Pengembangan aplikasi Android OmniSphere (Flutter) dan antarmuka web modern',
+    'Pengembangan dan pemeliharaan platform mandiri LifeHub AI serta AURA GLOBAL Web Studio',
+    'Eksperimen perangkat keras AI ALEKSA (ESP32-S3) dan riset multi-agent NEXUS AI OFFICE',
+    'Memperkuat fondasi teknis di bidang web, AI, dan keamanan siber (Siswa SMKN 1 Talaga — RPL)',
   ],
 }
 
@@ -294,25 +294,25 @@ export const experienceData = [
   },
 ]
 
-// PENDIDIKAN (SMKN 1 Talaga, PPLG/RPL, Kelas 10, sudut pandang orang pertama)
+// PENDIDIKAN (Konteks pendukung singkat — SMKN 1 Talaga — RPL)
 export const educationData = {
   institution: 'SMKN 1 Talaga',
-  program: 'Pengembangan Perangkat Lunak dan Gim (PPLG / RPL)',
-  degree: 'Siswa Kelas 10 · Rekayasa Perangkat Lunak',
-  period: 'Kelas 10',
-  location: 'Jawa Barat, Indonesia',
+  program: 'Rekayasa Perangkat Lunak (RPL)',
+  degree: 'Siswa SMKN 1 Talaga — RPL',
+  period: 'SMKN 1 Talaga — Rekayasa Perangkat Lunak',
+  location: 'Majalengka, Jawa Barat, Indonesia',
   oneLiner:
-    'Saya adalah siswa aktif kelas 10 program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG / RPL) di SMKN 1 Talaga.',
+    'Siswa SMKN 1 Talaga — RPL (Rekayasa Perangkat Lunak) yang memadukan fondasi kejuruan dengan praktik pengembangan perangkat lunak mandiri.',
   shortDesc:
-    'Saya adalah siswa aktif kelas 10 program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG / RPL) di SMKN 1 Talaga.',
+    'Siswa SMKN 1 Talaga — RPL (Rekayasa Perangkat Lunak) dengan fokus pada praktik pengembangan web, aplikasi Android, dan perangkat keras tertanam.',
   detail:
-    'Saya menempuh pendidikan menengah kejuruan konsentrasi Pengembangan Perangkat Lunak dan Gim (PPLG / RPL) di SMKN 1 Talaga, Jawa Barat.',
+    'Saya menempuh pendidikan kejuruan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL), Jawa Barat, sambil aktif membangun proyek perangkat lunak nyata.',
   summary:
-    'Saya menempuh pendidikan menengah kejuruan konsentrasi Pengembangan Perangkat Lunak dan Gim (PPLG / RPL) di SMKN 1 Talaga, Jawa Barat.',
-  badge: 'PENDIDIKAN MENENGAH KEJURUAN',
-  status: 'Aktif Menempuh Studi',
+    'Saya menempuh pendidikan kejuruan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL), Jawa Barat, sambil aktif membangun proyek perangkat lunak nyata.',
+  badge: 'PENDIDIKAN KEJURUAN',
+  status: 'Siswa SMKN 1 Talaga — RPL',
   provenRole:
-    'Saya mempelajari dasar-dasar pemrograman, logika komputasi, pembuatan antarmuka web, serta etika rekayasa perangkat lunak.',
+    'Memadukan fondasi algoritma, basis data, dan pemrograman web dari kurikulum RPL dengan pengembangan produk nyata.',
   scope: [
     'Fondasi logika pemrograman dan algoritma komputer',
     'Pemrograman web dasar (HTML, CSS, JavaScript)',

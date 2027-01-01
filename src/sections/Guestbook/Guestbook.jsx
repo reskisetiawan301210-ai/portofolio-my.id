@@ -237,7 +237,7 @@ function Guestbook() {
                     id="gb-role"
                     type="text"
                     className="guestbook-input"
-                    placeholder="Misal: Siswa PPLG / Web Developer / Teman"
+                    placeholder="Misal: Siswa RPL / Web Developer / Teman"
                     value={role}
                     onChange={(e) => setRole(e.target.value)}
                     maxLength={60}

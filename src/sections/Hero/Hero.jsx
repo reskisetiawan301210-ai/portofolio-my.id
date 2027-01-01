@@ -54,7 +54,7 @@ function Hero() {
         <div className="hero-content-left">
           <h1 className="hero-role-heading">
             <span className="sr-only">Reski Setiawan – </span>
-            <span>Software Engineer &amp;</span>
+            <span>Software Developer &amp;</span>
             <span>Web Developer</span>
           </h1>
           <p className="hero-bio-lead">

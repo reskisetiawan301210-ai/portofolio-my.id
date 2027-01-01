@@ -132,10 +132,10 @@ function generatePages() {
           <div class="hero-col-left">
             <h1 class="hero-role-heading">
               <span class="sr-only">Reski Setiawan – </span>
-              <span>Software Engineer &amp;</span>
+              <span>Software Developer &amp;</span>
               <span>Web Developer</span>
             </h1>
-            <p class="hero-bio-lead">Halo, saya Reski Setiawan, seorang Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Saya merancang aplikasi web modern dan mendalami rekayasa perangkat lunak melalui kurikulum kejuruan PPLG di SMKN 1 Talaga serta pembelajaran mandiri.</p>
+            <p class="hero-bio-lead">Halo, saya Reski Setiawan, seorang Software Developer dan Web Developer asal Majalengka, Jawa Barat. Saya membangun aplikasi Android OmniSphere, web modern, LifeHub AI, dan eksperimen perangkat keras AI ALEKSA. Siswa SMKN 1 Talaga — RPL.</p>
           </div>
         </div>
       </section>
@@ -198,14 +198,10 @@ function generatePages() {
         </section>
 
         <section class="home-semantic-education" style="margin-bottom: 3.5rem;">
-          <h2>Pendidikan Resmi</h2>
+          <h2><a href="/pendidikan">Latar Belakang Pendidikan</a></h2>
           <article>
-            <h3>SMKN 1 Talaga</h3>
-            <p>Siswa Aktif Kelas 10 – Pengembangan Perangkat Lunak dan Gim (PPLG) (2026 – Sekarang)</p>
-          </article>
-          <article>
-            <h3>SMP Negeri 1 Talaga</h3>
-            <p>Alumni (Lulusan 2026)</p>
+            <h3>SMKN 1 Talaga — Rekayasa Perangkat Lunak</h3>
+            <p>Siswa SMKN 1 Talaga — RPL (konteks pendidikan pendukung di samping pengembangan proyek perangkat lunak nyata).</p>
           </article>
         </section>
       </div>
@@ -213,8 +209,8 @@ function generatePages() {
   `
 
   writeRoute('/', {
-    title: 'Reski Setiawan – Software Engineer & Web Developer',
-    description: 'Portofolio resmi Reski Setiawan, Software Engineer & Web Developer dari Majalengka. Membangun aplikasi Android OmniSphere, web modern, dan robot AI ALEKSA.',
+    title: 'Reski Setiawan – Software Developer & Web Developer',
+    description: 'Portofolio resmi Reski Setiawan, Software Developer & Web Developer dari Majalengka. Membangun aplikasi Android OmniSphere, web modern, LifeHub AI, dan robot AI ALEKSA.',
     path: '/',
     contentHtml: homeContent,
   })
@@ -254,11 +250,11 @@ function generatePages() {
       <div class="container">
         <header class="detail-header-block">
           <h1 class="detail-title">Profil Reski Setiawan</h1>
-          <p class="detail-lead">Halo, saya <strong>Reski Setiawan</strong>. Saya adalah Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Saat ini, saya menempuh pendidikan kelas 10 di SMKN 1 Talaga pada program keahlian Pengembangan Perangkat Lunak dan Gim (PPLG).</p>
+          <p class="detail-lead">Halo, saya <strong>Reski Setiawan</strong>, Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Saya berfokus membangun aplikasi web modern, aplikasi Android, eksperimen perangkat keras AI, dan fondasi keamanan siber.</p>
         </header>
         <figure class="author-profile-figure" style="margin: 0 0 2rem 0;">
-          <img src="${SITE_URL}/images/og-image.png" alt="Reski Setiawan – Software Engineer &amp; Web Developer" title="Reski Setiawan" width="1200" height="630" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
-          <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Reski Setiawan – Software Engineer &amp; Web Developer asal Majalengka, Jawa Barat</figcaption>
+          <img src="${SITE_URL}/images/og-image.png" alt="Reski Setiawan – Software Developer &amp; Web Developer" title="Reski Setiawan" width="1200" height="630" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
+          <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Reski Setiawan – Software Developer &amp; Web Developer asal Majalengka, Jawa Barat</figcaption>
         </figure>
         <div class="detail-content-grid">
           <article class="detail-main-col">
@@ -292,7 +288,7 @@ function generatePages() {
 
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>03. Cara Saya Belajar &amp; Membagi Waktu</h2>
-              <p>Sebagai siswa kelas 10 di <strong>SMKN 1 Talaga</strong>, prioritas utama saya adalah menuntaskan kurikulum kejuruan PPLG dengan baik. Di sekolah, saya belajar bersama guru dan rekan-rekan mengenai dasar-dasar algoritma, perulangan, percabangan logika, pemodelan database, dan etika kerja.</p>
+              <p>Sebagai <strong>Siswa SMKN 1 Talaga — RPL</strong>, saya memadukan fondasi kurikulum Rekayasa Perangkat Lunak di sekolah (algoritma, logika pemrograman, pemodelan basis data, dan etika kerja) dengan praktik pengembangan perangkat lunak mandiri.</p>
               <p>Di luar jam sekolah, saya mengatur jadwal belajar mandiri secara teratur:</p>
               <ul>
                 <li><strong>Membaca Dokumentasi Asli:</strong> Membiasakan diri membaca dokumentasi resmi MDN Web Docs, React Docs, Tailwind CSS, dan Supabase daripada sekadar menyalin kode tanpa paham.</li>
@@ -316,8 +312,8 @@ function generatePages() {
           <aside class="detail-sidebar-col">
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Identitas Resmi</h3>
-              <p><strong>Reski Setiawan</strong> – Siswa Kelas 10 PPLG</p>
-              <p>SMKN 1 Talaga, Majalengka, Jawa Barat, Indonesia.</p>
+              <p><strong>Reski Setiawan</strong> – Siswa SMKN 1 Talaga — RPL</p>
+              <p>Software Developer &amp; Web Developer · Majalengka, Jawa Barat, Indonesia.</p>
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Tech Stack Utama</h3>
@@ -325,7 +321,7 @@ function generatePages() {
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Halaman Terkait</h3>
-              <p><a href="/pendidikan">Baca ulasan pendidikan vokasi PPLG di SMKN 1 Talaga ↗</a></p>
+              <p><a href="/pendidikan">Baca ringkasan pendidikan SMKN 1 Talaga — RPL ↗</a></p>
               <p><a href="/perjalanan">Simak kronologi perjalanan belajar coding ↗</a></p>
               <p><a href="/blog/faq-reski-setiawan-pendidikan-proyek-keahlian">Buka FAQ Reski Setiawan ↗</a></p>
               <p><a href="/blog/siapa-reski-setiawan-profil-software-engineer-web-developer">Filosofi Rekayasa Perangkat Lunak ↗</a></p>
@@ -343,8 +339,8 @@ function generatePages() {
   `
 
   writeRoute('/profil', {
-    title: 'Profil Reski Setiawan – Software Engineer & Web Developer',
-    description: 'Profil personal dan latar belakang Reski Setiawan, Software Engineer dan Web Developer asal Majalengka, Jawa Barat. Siswa kelas 10 jurusan PPLG di SMKN 1 Talaga yang berfokus pada rekayasa perangkat lunak dan teknologi web.',
+    title: 'Profil Reski Setiawan – Software Developer & Web Developer',
+    description: 'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL.',
     path: '/profil',
     schema: profileSchema,
     contentHtml: aboutContent,
@@ -355,7 +351,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
-    description: 'Dokumentasi jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga jurusan PPLG, kurikulum pemrograman web, dan pengembangan keterampilan rekayasa software.',
+    description: 'Ringkasan latar belakang pendidikan Reski Setiawan (Siswa SMKN 1 Talaga — RPL) serta penerapannya dalam proyek pengembangan perangkat lunak.',
     author: {
       '@type': 'Person',
       '@id': `${SITE_URL}/#person`,
@@ -391,7 +387,7 @@ function generatePages() {
           <article class="detail-main-col">
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>01. Latar Belakang Pendidikan Saya</h2>
-              <p>Saat ini saya merupakan siswa kelas X di <strong>SMKN 1 Talaga</strong>, sebuah sekolah menengah kejuruan di Kabupaten Majalengka, Jawa Barat. Di sekolah ini, saya memilih program keahlian <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong>, yang sebelumnya lebih dikenal sebagai Rekayasa Perangkat Lunak (RPL).</p>
+              <p>Sebagai konteks pendukung di samping pengerjaan proyek perangkat lunak mandiri, saya menempuh pendidikan kejuruan di <strong>SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL)</strong> di Kabupaten Majalengka, Jawa Barat.</p>
               <p>Keputusan saya untuk menempuh jalur vokasi berakar dari ketertarikan sejak dini terhadap dunia komputasi. Saya menyadari bahwa saya belajar paling efektif ketika teori langsung diterapkan ke dalam praktik. Di SMK, saya mendapatkan lingkungan yang mendorong pemecahan masalah teknis, logika algoritma terstruktur, serta kebiasaan menulis kode dengan disiplin.</p>
               <p><strong>Fokus Utama Vokasi:</strong> Pembelajaran tidak hanya ditujukan untuk menghafal sintaks, melainkan melatih cara berpikir komputasional (<em>computational thinking</em>)—bagaimana membedah masalah besar menjadi modul-modul kecil yang dapat diselesaikan oleh mesin.</p>
             </section>
@@ -423,11 +419,11 @@ function generatePages() {
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>03. Belajar di Sekolah dan Secara Mandiri</h2>
               <p>Bagi saya, pembelajaran formal di sekolah dan eksplorasi mandiri bukanlah dua hal yang terpisah, melainkan dua sayap yang saling menopang:</p>
-              <p><strong>Di sekolah</strong>, bimbingan guru dan kurikulum PPLG memberikan fondasi yang kokoh: pemahaman flowchart, notasi pseudocode, perulangan, percabangan logika, relasi tabel database, dan etika kerja seorang pengembang. Sekolah mengajarkan saya disiplin dan ketelitian dalam mematuhi standar.</p>
+              <p><strong>Di sekolah</strong>, bimbingan guru dan kurikulum RPL memberikan fondasi yang kokoh: pemahaman flowchart, notasi pseudocode, perulangan, percabangan logika, relasi tabel database, dan etika kerja seorang pengembang. Sekolah mengajarkan saya disiplin dan ketelitian dalam mematuhi standar.</p>
               <p><strong>Secara mandiri</strong>, saya memanfaatkan dokumentasi resmi, kursus daring berstandar industri (seperti Dicoding, freeCodeCamp, SoloLearn, Cisco, dan Fortinet), serta eksperimen kode langsung di komputer. Belajar mandiri memberi saya keleluasaan untuk mencoba framework terkini, memahami ekosistem open-source, dan merasakan langsung bagaimana rasanya memecahkan error tanpa jalan pintas.</p>
               <p><strong>Prinsip Belajar Saya:</strong> Mengetahui cara kerja sintaks itu penting, tetapi memahami mengapa sebuah solusi dipilih di atas solusi lainnya adalah inti sebenarnya dari rekayasa perangkat lunak.</p>
               <p style="margin-top: 1rem; font-size: 0.9rem; color: #64748b;">
-                Catatan mendalam mengenai rutinitas belajar dan dinamika praktikum di kelas dapat dibaca pada artikel <a href="/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer">Catatan Siswa PPLG SMKN 1 Talaga</a> dan telaah kurikulum di <a href="/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding">Belajar PPLG: Membangun Fondasi Software Development</a>.
+                Catatan mendalam mengenai rutinitas belajar dan dinamika praktikum di kelas dapat dibaca pada artikel <a href="/blog/profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer">Catatan Siswa RPL SMKN 1 Talaga</a> dan telaah kurikulum di <a href="/blog/pendidikan-pplg-smkn-1-talaga-belajar-coding">Belajar Rekayasa Perangkat Lunak: Membangun Fondasi Software Development</a>.
               </p>
             </section>
 
@@ -463,8 +459,8 @@ function generatePages() {
           <aside class="detail-sidebar-col">
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Identitas Pendidikan</h3>
-              <p><strong>SMKN 1 Talaga</strong> – Kelas 10 · Aktif</p>
-              <p>Program Keahlian: <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong> / RPL.</p>
+              <p><strong>SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong></p>
+              <p>Status: <strong>Siswa SMKN 1 Talaga — RPL</strong>.</p>
               <p>Lokasi: Talaga, Majalengka, Jawa Barat.</p>
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
@@ -493,7 +489,7 @@ function generatePages() {
 
   writeRoute('/pendidikan', {
     title: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
-    description: 'Dokumentasi jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga jurusan PPLG, kurikulum pemrograman web, dan pengembangan keterampilan rekayasa software.',
+    description: 'Ringkasan latar belakang pendidikan Reski Setiawan (Siswa SMKN 1 Talaga — RPL) serta penerapannya dalam proyek pengembangan perangkat lunak.',
     path: '/pendidikan',
     schema: eduSchema,
     contentHtml: eduContent,
@@ -504,7 +500,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Perjalanan Rekayasa & Belajar Coding – Reski Setiawan',
-    description: 'Narasi jujur perjalanan belajar Reski Setiawan: langkah awal belajar coding sejak kelas 9 SMP melalui Arduino & ESP, menempuh studi di SMKN 1 Talaga PPLG, hingga membangun LifeHub AI.',
+    description: 'Catatan perjalanan Reski Setiawan dari eksperimen mikrokontroler Arduino & ESP hingga membangun OmniSphere, LifeHub AI, AURA GLOBAL Web Studio, dan robot AI ALEKSA.',
     author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
     url: `${SITE_URL}/perjalanan`,
     breadcrumb: {
@@ -989,7 +985,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'Kumpulan Artikel & Studi Kasus Reski Setiawan',
-    description: 'Dokumentasi perjalanan rekayasa software, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, IoT mikrokontroler, keamanan siber, dan kurikulum PPLG SMKN 1 Talaga.',
+    description: 'Dokumentasi pengembangan perangkat lunak, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, eksperimen mikrokontroler IoT, keamanan siber, dan praktik Rekayasa Perangkat Lunak (RPL).',
     url: `${SITE_URL}/blog`,
     author: {
       '@type': 'Person',
@@ -999,7 +995,7 @@ function generatePages() {
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'PPLG (Pengembangan Perangkat Lunak dan Gim)',
+        department: 'Rekayasa Perangkat Lunak (RPL)',
       },
     },
     mainEntity: {
@@ -1137,7 +1133,7 @@ function generatePages() {
               <footer class="article-bottom-bio" style="margin-top: 3rem; padding: 1.5rem; background: rgba(0,0,0,0.02); border-radius: 8px;">
                 <h2>Ditulis oleh <a href="${SITE_URL}/profil">Reski Setiawan</a></h2>
                 <p>
-                  <a href="${SITE_URL}/">Software Engineer &amp; Web Developer</a> asal Majalengka, Jawa Barat. Siswa kelas 10 SMKN 1 Talaga konsentrasi PPLG, solo developer LifeHub AI, serta perancang konsep NEXUS AI OFFICE. Pelajari lebih lanjut di <a href="${SITE_URL}/profil">profil lengkap</a> atau jelajahi <a href="${SITE_URL}/proyek">katalog karya</a>.
+                  <a href="${SITE_URL}/">Software Developer &amp; Web Developer</a> asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Pengembang OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Pelajari lebih lanjut di <a href="${SITE_URL}/profil">profil lengkap</a> atau jelajahi <a href="${SITE_URL}/proyek">katalog karya</a>.
                 </p>
               </footer>
               <aside class="article-related-section" aria-label="Artikel terkait" style="margin-top: 3rem;">
