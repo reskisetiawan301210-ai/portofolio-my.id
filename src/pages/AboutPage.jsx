@@ -14,7 +14,7 @@ function AboutPage() {
     '@type': 'AboutPage',
     name: 'Profil Reski Setiawan – Software Developer & Web Developer',
     description:
-      'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL.',
+      'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak.',
     url: `${siteConfig.siteUrl}/profil`,
     mainEntity: {
       '@type': 'Person',
@@ -27,7 +27,7 @@ function AboutPage() {
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Rekayasa Perangkat Lunak (RPL)',
+        department: 'Rekayasa Perangkat Lunak',
       },
     },
     breadcrumb: {
@@ -45,7 +45,7 @@ function AboutPage() {
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
         title="Profil Reski Setiawan – Software Developer & Web Developer"
-        description="Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL."
+        description="Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak."
         path="/profil"
         image="/images/og-image.png"
       />
@@ -88,7 +88,7 @@ function AboutPage() {
               <h1 className="detail-title">Tentang Reski Setiawan</h1>
             </div>
             <p className="detail-lead">
-              Halo, saya <strong>Reski Setiawan</strong>, Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Saya berfokus membangun aplikasi web modern, aplikasi Android, eksperimen perangkat keras AI, dan fondasi keamanan siber.
+              Saya <strong>Reski Setiawan</strong>, Software Developer dan Web Developer dari Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak). Pekerjaan saya berfokus pada aplikasi web, aplikasi Android dengan Flutter dan Rust DSP, perangkat keras ESP32-S3, serta dasar keamanan siber.
             </p>
           </Reveal>
         </header>
@@ -109,7 +109,7 @@ function AboutPage() {
                     Saya adalah seorang pelajar dan pengembang perangkat lunak dari Jawa Barat, Indonesia. Sejak pertama kali mengenal komputer, saya selalu terpesona pada bagaimana barisan kode instruksi yang logis dapat diterjemahkan menjadi antarmuka interaktif yang membantu ribuan orang menyelesaikan tugas sehari-hari.
                   </p>
                   <p>
-                    Saya tertarik pada bagaimana teknologi dapat digunakan untuk menyelesaikan masalah nyata. Bukan sekadar mengejar tren visual yang cepat usang, melainkan merancang sistem yang cepat dimuat, mudah dipahami navigasinya, dan memiliki struktur kode yang bersih.
+                    Saya tertarik pada perangkat lunak yang benar-benar memecahkan masalah harian. Fokus saya ada pada kecepatan muat halaman, navigasi yang jelas, dan kode yang tetap mudah dirawat saat fitur bertambah.
                   </p>
                   <div className="detail-callout callout-blue">
                     <p>
@@ -138,7 +138,7 @@ function AboutPage() {
                         1. <Link to="/proyek/omnisphere" style={{ color: 'var(--accent-blue)', textDecoration: 'none' }}>OmniSphere ↗</Link>
                       </h3>
                       <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
-                        Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.
+                        Aplikasi pemutar musik Android buatan sendiri dengan antarmuka Flutter, pipeline audio Media3/Kotlin, dan mesin pemrosesan audio Rust DSP (JNI).
                       </p>
                     </div>
 
@@ -156,7 +156,7 @@ function AboutPage() {
                         3. <Link to="/proyek/aleksa-robot-ai" style={{ color: 'var(--accent-orange)', textDecoration: 'none' }}>ALEKSA, Robot Asisten Suara AI ↗</Link>
                       </h3>
                       <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginBottom: '0.5rem' }}>
-                        Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.
+                        Robot asisten suara AI berbasis ESP32-S3-N16R8 dengan dukungan board layar ILI9341 kustom, perbaikan I2S MAX98357A, dan pemutar radio MP3 berbasis PSRAM di atas basis XiaoZhi v2.6.0.
                       </p>
                     </div>
 
@@ -182,7 +182,7 @@ function AboutPage() {
                 </h2>
                 <div className="detail-prose">
                   <p>
-                    Sebagai <strong>Siswa SMKN 1 Talaga — RPL</strong>, saya memadukan fondasi kurikulum Rekayasa Perangkat Lunak di sekolah (algoritma, logika pemrograman, pemodelan basis data, dan etika kerja) dengan praktik pengembangan perangkat lunak secara mandiri.
+                    Sebagai <strong>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong>, saya memadukan dasar algoritma, logika pemrograman, dan pemodelan basis data dari sekolah dengan pengerjaan proyek perangkat lunak secara mandiri.
                   </p>
                   <p>
                     Di luar jam sekolah, saya mengatur jadwal belajar mandiri secara teratur:
@@ -190,15 +190,15 @@ function AboutPage() {
                   <ul className="detail-list">
                     <li className="detail-list-item">
                       <span className="detail-list-bullet">▪</span>
-                      <span><strong>Membaca Dokumentasi Asli:</strong> Membiasakan diri membaca dokumentasi resmi MDN Web Docs, React Docs, Tailwind CSS, dan Supabase daripada sekadar menyalin kode tanpa paham.</span>
+                      <span><strong>Membaca Dokumentasi Resmi:</strong> Membiasakan diri merujuk dokumentasi MDN Web Docs, React, Flutter, ESP-IDF, dan Supabase agar memahami perilaku sistem hingga ke akar masalahnya.</span>
                     </li>
                     <li className="detail-list-item">
                       <span className="detail-list-bullet">▪</span>
-                      <span><strong>Validasi Standar Industri:</strong> Menguji pemahaman melalui program sertifikasi berbobot (FreeCodeCamp Responsive Web Design, Dicoding Dasar Pemrograman Web, Cisco Cybersecurity, Fortinet Network Security Expert).</span>
+                      <span><strong>Menguji Pemahaman Lewat Sertifikasi:</strong> Mengikuti pelatihan dan ujian terverifikasi di freeCodeCamp (Responsive Web Design), Dicoding (Belajar Dasar AI), Cisco (Introduction to Cybersecurity), Fortinet (NSE 3 &amp; FortiGate 7.6), Google, SoloLearn, dan IBM SkillsBuild.</span>
                     </li>
                     <li className="detail-list-item">
                       <span className="detail-list-bullet">▪</span>
-                      <span><strong>Membangun untuk Dipakai:</strong> Setiap konsep baru yang saya pelajari langsung saya aplikasikan pada fitur nyata di LifeHub AI atau proyek eksperimen IoT.</span>
+                      <span><strong>Langsung Dipraktikkan di Proyek:</strong> Konsep baru yang saya pelajari langsung diterapkan pada fitur nyata di OmniSphere, LifeHub AI, atau firmware ESP32-S3 ALEKSA.</span>
                     </li>
                   </ul>
                 </div>
@@ -246,7 +246,7 @@ function AboutPage() {
               <div className="detail-side-card">
                 <span className="side-card-label">Identitas Resmi</span>
                 <span style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--text-primary)' }}>Reski Setiawan</span>
-                <span className="side-badge-status pill-accent-emerald">Siswa SMKN 1 Talaga — RPL</span>
+                <span className="side-badge-status pill-accent-emerald">Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</span>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', marginTop: '0.5rem', lineHeight: 1.5 }}>
                   SMKN 1 Talaga, Majalengka, Jawa Barat, Indonesia.
                 </p>

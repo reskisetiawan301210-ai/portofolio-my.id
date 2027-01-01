@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState, useEffect, useCallback } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import SEO from '../components/common/SEO'
 import SectionHeader from '../components/common/SectionHeader'
@@ -16,6 +16,34 @@ function ProjectDetailPage() {
   const { slug } = useParams()
   const { lang, t } = useLanguage()
   const isEn = lang === 'EN'
+
+  const [activeShotIndex, setActiveShotIndex] = useState(null)
+  const galleryShots = omnisphereConfig.screenshots || []
+
+  const closeLightbox = useCallback(() => setActiveShotIndex(null), [])
+  const nextShot = useCallback(() => {
+    setActiveShotIndex((prev) => (prev === null ? null : (prev + 1) % galleryShots.length))
+  }, [galleryShots.length])
+  const prevShot = useCallback(() => {
+    setActiveShotIndex((prev) =>
+      prev === null ? null : (prev - 1 + galleryShots.length) % galleryShots.length
+    )
+  }, [galleryShots.length])
+
+  useEffect(() => {
+    if (activeShotIndex === null) return
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') closeLightbox()
+      else if (e.key === 'ArrowRight') nextShot()
+      else if (e.key === 'ArrowLeft') prevShot()
+    }
+    window.addEventListener('keydown', onKeyDown)
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', onKeyDown)
+      document.body.style.overflow = ''
+    }
+  }, [activeShotIndex, closeLightbox, nextShot, prevShot])
 
   const currentIndex = projectsData.findIndex((p) => p.slug === slug)
   const project = projectsData[currentIndex]
@@ -109,7 +137,14 @@ function ProjectDetailPage() {
   const status = isEn && project.statusEn ? project.statusEn : project.status
   const alt = isEn && project.imageAltEn ? project.imageAltEn : project.imageAlt
   const features = isEn && project.featuresEn ? project.featuresEn : project.features || []
+  const architecture = isEn && project.architectureEn ? project.architectureEn : project.architecture || []
+  const challenges = isEn && project.challengesEn ? project.challengesEn : project.challenges || []
+  const implementationStatus =
+    isEn && project.implementationStatusEn ? project.implementationStatusEn : project.implementationStatus || null
+  const baseVsCustom = isEn && project.baseVsCustomEn ? project.baseVsCustomEn : project.baseVsCustom || null
+  const hardwareStack = isEn && project.hardwareStackEn ? project.hardwareStackEn : project.hardwareStack || []
   const otherProjects = projectsData.filter((p) => p.slug !== project.slug)
+  const activeShot = activeShotIndex !== null ? galleryShots[activeShotIndex] : null
 
   const seoTitle =
     project.slug === 'omnisphere'
@@ -259,7 +294,7 @@ function ProjectDetailPage() {
             </Reveal>
 
             {/* ========================================================= */}
-            {/* KONTEN KHUSUS: OMNISPHERE (DESKRIPSI DULU, UNDUH DI BAWAH) */}
+            {/* KONTEN KHUSUS: OMNISPHERE (DESKRIPSI & GALERI, UNDUH DI BAWAH) */}
             {/* ========================================================= */}
             {project.slug === 'omnisphere' && (
               <>
@@ -267,7 +302,7 @@ function ProjectDetailPage() {
                   <div className="detail-card">
                     <h2 className="detail-card-title">
                       <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>01</span>
-                      <span>{isEn ? 'Project Summary' : 'Ringkasan Proyek'}</span>
+                      <span>{isEn ? 'Project Overview' : 'Gambaran Umum Proyek'}</span>
                     </h2>
                     <div className="detail-prose">
                       <p>{summary}</p>
@@ -275,16 +310,37 @@ function ProjectDetailPage() {
                   </div>
                 </Reveal>
 
+                {architecture.length > 0 && (
+                  <Reveal effect="fade-up" delay={200}>
+                    <div className="detail-card">
+                      <h2 className="detail-card-title">
+                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>02</span>
+                        <span>{isEn ? 'Technical Architecture' : 'Arsitektur & Alur Teknologi'}</span>
+                      </h2>
+                      <div className="detail-prose">
+                        <div className="arch-layers-list">
+                          {architecture.map((item) => (
+                            <div key={item.layer} className="arch-layer-box">
+                              <h3 className="arch-layer-title">{item.layer}</h3>
+                              <p className="arch-layer-desc">{item.detail}</p>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  </Reveal>
+                )}
+
                 {features.length > 0 && (
                   <Reveal effect="fade-up" delay={220}>
                     <div className="detail-card">
                       <h2 className="detail-card-title">
-                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>02</span>
-                        <span>{isEn ? 'Key Features' : 'Fitur Unggulan'}</span>
+                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>03</span>
+                        <span>{isEn ? 'Verified Features' : 'Fitur Utama yang Tersedia'}</span>
                       </h2>
                       <div className="detail-prose">
                         <ul className="detail-list">
-                          {features.slice(0, 6).map((feat) => (
+                          {features.map((feat) => (
                             <li key={feat} className="detail-list-item">
                               <span className="detail-list-bullet">▪</span>
                               <span>{feat}</span>
@@ -296,34 +352,52 @@ function ProjectDetailPage() {
                   </Reveal>
                 )}
 
-                {(omnisphereConfig.screenshots || []).length > 0 && (
-                  <Reveal effect="fade-up" delay={260}>
+                {galleryShots.length > 0 && (
+                  <Reveal effect="fade-up" delay={250}>
                     <div className="detail-card">
                       <h2 className="detail-card-title">
-                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>03</span>
-                        <span>{isEn ? 'Screenshot Gallery' : 'Galeri Tangkapan Layar'}</span>
+                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>04</span>
+                        <span>{isEn ? 'App Screenshot Gallery (3 Screens)' : 'Galeri Tangkapan Layar (3 Foto Asli)'}</span>
                       </h2>
+                      <p className="detail-prose" style={{ marginBottom: '1.25rem' }}>
+                        {isEn
+                          ? 'Unedited screenshots captured directly from OmniSphere v1.3.1 on Android. Select any screen to inspect it full-size.'
+                          : 'Tiga tangkapan layar asli tanpa manipulasi yang diambil langsung dari OmniSphere v1.3.1 di perangkat Android. Pilih gambar untuk memperbesar.'}
+                      </p>
                       <div className="omni-gallery-grid">
-                        {omnisphereConfig.screenshots.map((shot) => (
+                        {galleryShots.map((shot, idx) => (
                           <figure key={shot.id} className="omni-gallery-figure">
-                            <div className="omni-gallery-frame">
-                              <picture>
-                                {shot.src.endsWith('.webp') && (
-                                  <source srcSet={shot.src} type="image/webp" />
-                                )}
-                                <img
-                                  src={shot.fallbackSrc || shot.src}
-                                  alt={isEn ? shot.altEn : shot.altId}
-                                  width={shot.width}
-                                  height={shot.height}
-                                  loading="lazy"
-                                  decoding="async"
-                                  className="omni-gallery-img"
-                                />
-                              </picture>
-                            </div>
+                            <button
+                              type="button"
+                              className="omni-gallery-trigger"
+                              onClick={() => setActiveShotIndex(idx)}
+                              aria-label={isEn ? `Zoom screenshot: ${shot.titleEn}` : `Perbesar tangkapan layar: ${shot.titleId}`}
+                            >
+                              <div className="omni-gallery-frame">
+                                <picture>
+                                  {shot.src.endsWith('.webp') && (
+                                    <source srcSet={shot.src} type="image/webp" />
+                                  )}
+                                  <img
+                                    src={shot.fallbackSrc || shot.src}
+                                    alt={isEn ? shot.altEn : shot.altId}
+                                    width={shot.width}
+                                    height={shot.height}
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="omni-gallery-img"
+                                  />
+                                </picture>
+                              </div>
+                              <span className="omni-gallery-zoom-hint">
+                                {isEn ? 'View full size' : 'Perbesar gambar'}
+                              </span>
+                            </button>
                             <figcaption className="omni-gallery-caption">
-                              {isEn ? shot.captionEn : shot.captionId}
+                              <strong className="omni-gallery-caption-title">
+                                {isEn ? shot.titleEn : shot.titleId}
+                              </strong>
+                              <span>{isEn ? shot.captionEn : shot.captionId}</span>
                             </figcaption>
                           </figure>
                         ))}
@@ -332,11 +406,11 @@ function ProjectDetailPage() {
                   </Reveal>
                 )}
 
-                <Reveal effect="fade-up" delay={300}>
+                <Reveal effect="fade-up" delay={280}>
                   <div className="detail-card">
                     <h2 className="detail-card-title">
-                      <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>04</span>
-                      <span>{isEn ? 'Demo Video' : 'Video Demo'}</span>
+                      <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>05</span>
+                      <span>{isEn ? 'Demo Video' : 'Video Demonstrasi'}</span>
                     </h2>
                     {demoVideoUrl ? (
                       isYoutubeDemo ? (
@@ -350,14 +424,27 @@ function ProjectDetailPage() {
                           />
                         </div>
                       ) : (
-                        <video
-                          className="omni-video-native"
-                          controls
-                          preload="metadata"
-                          playsInline
-                        >
-                          <source src={demoVideoUrl} type="video/mp4" />
-                        </video>
+                        <figure className="omni-video-figure">
+                          <div className="omni-video-stage">
+                            <video
+                              className="omni-video-native omni-video-portrait"
+                              controls
+                              preload="metadata"
+                              playsInline
+                              poster={omnisphereConfig.demoVideoPoster}
+                              width={omnisphereConfig.demoVideoWidth || 1080}
+                              height={omnisphereConfig.demoVideoHeight || 1920}
+                            >
+                              <source src={demoVideoUrl} type="video/mp4" />
+                              {isEn
+                                ? 'Your browser does not support HTML5 video playback.'
+                                : 'Peramban Anda belum mendukung pemutaran video HTML5.'}
+                            </video>
+                          </div>
+                          <figcaption className="omni-gallery-caption" style={{ marginTop: '0.85rem' }}>
+                            {isEn ? omnisphereConfig.demoVideoCaptionEn : omnisphereConfig.demoVideoCaptionId}
+                          </figcaption>
+                        </figure>
                       )
                     ) : (
                       <div className="omni-video-coming-soon" role="status">
@@ -372,11 +459,61 @@ function ProjectDetailPage() {
                   </div>
                 </Reveal>
 
+                {challenges.length > 0 && (
+                  <Reveal effect="fade-up" delay={300}>
+                    <div className="detail-card">
+                      <h2 className="detail-card-title">
+                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>06</span>
+                        <span>{isEn ? 'Development Challenges & Solutions' : 'Tantangan Teknis & Penyelesaian'}</span>
+                      </h2>
+                      <div className="detail-prose">
+                        <ul className="detail-list">
+                          {challenges.map((item) => (
+                            <li key={item} className="detail-list-item">
+                              <span className="detail-list-bullet">▪</span>
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                  </Reveal>
+                )}
+
+                {implementationStatus && (
+                  <Reveal effect="fade-up" delay={320}>
+                    <div className="detail-card">
+                      <h2 className="detail-card-title">
+                        <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>07</span>
+                        <span>{isEn ? 'Implementation & Testing Status' : 'Tingkat Implementasi & Pengujian'}</span>
+                      </h2>
+                      <div className="status-matrix-grid">
+                        <div className="status-matrix-card status-done">
+                          <span className="status-matrix-label">{isEn ? 'Implemented' : 'Sudah Diimplementasikan'}</span>
+                          <p>{implementationStatus.implemented.join(' ')}</p>
+                        </div>
+                        <div className="status-matrix-card status-tested">
+                          <span className="status-matrix-label">{isEn ? 'Tested' : 'Sudah Diuji'}</span>
+                          <p>{implementationStatus.tested.join(' ')}</p>
+                        </div>
+                        <div className="status-matrix-card status-wip">
+                          <span className="status-matrix-label">{isEn ? 'In Development' : 'Masih Dalam Pengembangan'}</span>
+                          <p>{implementationStatus.inDevelopment.join(' ')}</p>
+                        </div>
+                        <div className="status-matrix-card status-pending">
+                          <span className="status-matrix-label">{isEn ? 'Not Yet Fully Tested' : 'Belum Diuji Menyeluruh'}</span>
+                          <p>{implementationStatus.notFullyTested.join(' ')}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </Reveal>
+                )}
+
                 <Reveal effect="fade-up" delay={340}>
                   <div className="detail-card">
                     <h2 className="detail-card-title">
-                      <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>05</span>
-                      <span>{isEn ? 'Technology & My Role' : 'Teknologi & Peran Saya'}</span>
+                      <span className="pill-accent-blue" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>08</span>
+                      <span>{isEn ? 'My Contribution & Tech Stack' : 'Kontribusi Saya & Teknologi'}</span>
                     </h2>
                     <div className="detail-prose">
                       {provenRole && <p>{provenRole}</p>}
@@ -400,15 +537,14 @@ function ProjectDetailPage() {
 
             {/* ========================================================= */}
             {/* KONTEN KHUSUS: ALEKSA, ROBOT ASISTEN SUARA AI */}
-            {/* Hanya menampilkan fakta yang diberikan; bagian tanpa data disembunyikan */}
             {/* ========================================================= */}
             {project.slug === 'aleksa-robot-ai' && (
               <>
-                <Reveal effect="fade-up" delay={200}>
+                <Reveal effect="fade-up" delay={180}>
                   <div className="detail-card">
                     <h2 className="detail-card-title">
                       <span className="pill-accent-orange" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>01</span>
-                      <span>{isEn ? 'Project Summary' : 'Ringkasan Proyek'}</span>
+                      <span>{isEn ? 'Project Overview' : 'Gambaran Umum & Identitas Proyek'}</span>
                     </h2>
                     <div className="detail-prose">
                       <p>{summary}</p>
@@ -416,33 +552,113 @@ function ProjectDetailPage() {
                   </div>
                 </Reveal>
 
-                <Reveal effect="fade-up" delay={260}>
+                {baseVsCustom && (
+                  <Reveal effect="fade-up" delay={220}>
+                    <div className="detail-card">
+                      <h2 className="detail-card-title">
+                        <span className="pill-accent-orange" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>02</span>
+                        <span>{isEn ? 'XiaoZhi Base vs ALEKSA Modifications' : 'Basis XiaoZhi vs Modifikasi ALEKSA'}</span>
+                      </h2>
+                      <div className="detail-prose">
+                        <div className="arch-layers-list">
+                          <div className="arch-layer-box">
+                            <h3 className="arch-layer-title">{baseVsCustom.baseTitle}</h3>
+                            <ul className="detail-list" style={{ marginTop: '0.5rem' }}>
+                              {baseVsCustom.baseItems.map((item) => (
+                                <li key={item} className="detail-list-item">
+                                  <span className="detail-list-bullet">▪</span>
+                                  <span>{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                          <div className="arch-layer-box arch-layer-highlight">
+                            <h3 className="arch-layer-title">{baseVsCustom.customTitle}</h3>
+                            <ul className="detail-list" style={{ marginTop: '0.5rem' }}>
+                              {baseVsCustom.customItems.map((item) => (
+                                <li key={item} className="detail-list-item">
+                                  <span className="detail-list-bullet">▪</span>
+                                  <span>{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </Reveal>
+                )}
+
+                {hardwareStack.length > 0 && (
+                  <Reveal effect="fade-up" delay={260}>
+                    <div className="detail-card">
+                      <h2 className="detail-card-title">
+                        <span className="pill-accent-orange" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>03</span>
+                        <span>{isEn ? 'Hardware & Firmware Stack' : 'Perangkat Keras & Arsitektur Firmware'}</span>
+                      </h2>
+                      <div className="detail-prose">
+                        <ul className="detail-list">
+                          {hardwareStack.map((item) => (
+                            <li key={item} className="detail-list-item">
+                              <span className="detail-list-bullet">▪</span>
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                  </Reveal>
+                )}
+
+                {challenges.length > 0 && (
+                  <Reveal effect="fade-up" delay={300}>
+                    <div className="detail-card">
+                      <h2 className="detail-card-title">
+                        <span className="pill-accent-orange" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>04</span>
+                        <span>{isEn ? 'Hardware & Firmware Challenges' : 'Tantangan Teknis & Debugging'}</span>
+                      </h2>
+                      <div className="detail-prose">
+                        <ul className="detail-list">
+                          {challenges.map((item) => (
+                            <li key={item} className="detail-list-item">
+                              <span className="detail-list-bullet">▪</span>
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                  </Reveal>
+                )}
+
+                <Reveal effect="fade-up" delay={340}>
                   <div className="detail-card">
                     <h2 className="detail-card-title">
-                      <span className="pill-accent-orange" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>02</span>
-                      <span>{isEn ? 'Hardware & Platform' : 'Perangkat Keras & Platform'}</span>
+                      <span className="pill-accent-orange" style={{ padding: '0.2rem 0.5rem', borderRadius: '6px', fontSize: '0.85rem' }}>05</span>
+                      <span>{isEn ? 'My Contribution & Project Status' : 'Kontribusi Saya & Status Proyek'}</span>
                     </h2>
                     <div className="detail-prose">
-                      <ul className="detail-list">
-                        <li className="detail-list-item">
-                          <span className="detail-list-bullet">▪</span>
-                          <span>
-                            <strong>ESP32-S3:</strong>{' '}
-                            {isEn
-                              ? 'Core microcontroller powering the ALEKSA AI voice assistant robot.'
-                              : 'Mikrokontroler inti yang menjadi basis robot asisten suara AI ALEKSA.'}
-                          </span>
-                        </li>
-                        <li className="detail-list-item">
-                          <span className="detail-list-bullet">▪</span>
-                          <span>
-                            <strong>Xiaozhi:</strong>{' '}
-                            {isEn
-                              ? 'AI voice assistant platform running on the device.'
-                              : 'Platform asisten suara AI yang dijalankan pada perangkat ALEKSA.'}
-                          </span>
-                        </li>
-                      </ul>
+                      {provenRole && <p style={{ marginBottom: '1.25rem' }}>{provenRole}</p>}
+                      {implementationStatus && (
+                        <div className="status-matrix-grid">
+                          <div className="status-matrix-card status-done">
+                            <span className="status-matrix-label">{isEn ? 'Implemented' : 'Sudah Diimplementasikan'}</span>
+                            <p>{implementationStatus.implemented.join(' ')}</p>
+                          </div>
+                          <div className="status-matrix-card status-tested">
+                            <span className="status-matrix-label">{isEn ? 'Tested' : 'Sudah Diuji'}</span>
+                            <p>{implementationStatus.tested.join(' ')}</p>
+                          </div>
+                          <div className="status-matrix-card status-wip">
+                            <span className="status-matrix-label">{isEn ? 'In Development' : 'Masih Dalam Pengembangan'}</span>
+                            <p>{implementationStatus.inDevelopment.join(' ')}</p>
+                          </div>
+                          <div className="status-matrix-card status-pending">
+                            <span className="status-matrix-label">{isEn ? 'Operational Note' : 'Catatan Operasional'}</span>
+                            <p>{implementationStatus.notFullyTested.join(' ')}</p>
+                          </div>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </Reveal>
@@ -486,10 +702,10 @@ function ProjectDetailPage() {
                         <li className="detail-list-item">
                           <span className="detail-list-bullet">▪</span>
                           <span>
-                            <strong>{isEn ? 'High Performance (PageSpeed 95+):' : 'Performa Tinggi (PageSpeed 95+):'}</strong>{' '}
+                            <strong>{isEn ? 'Lightweight Assets & Fast Bundling:' : 'Aset Ringan & Bundel Cepat:'}</strong>{' '}
                             {isEn
-                              ? 'Built with Vite and modern WebP assets for fast mobile loading.'
-                              : 'Menggunakan Vite dan gambar format WebP modern untuk waktu muat instan di perangkat seluler.'}
+                              ? 'Built with Vite and compressed WebP assets to keep mobile page loads light.'
+                              : 'Menggunakan Vite dan aset WebP terkompresi agar waktu muat di jaringan seluler tetap ringan.'}
                           </span>
                         </li>
                         <li className="detail-list-item">
@@ -862,6 +1078,69 @@ function ProjectDetailPage() {
           </div>
         </Reveal>
       </div>
+
+      {/* Interactive Screenshot Lightbox */}
+      {activeShot && (
+        <div
+          className="project-lightbox-backdrop"
+          onClick={closeLightbox}
+          role="dialog"
+          aria-modal="true"
+          aria-label={isEn ? activeShot.titleEn : activeShot.titleId}
+        >
+          <div
+            className="project-lightbox-dialog"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="project-lightbox-header">
+              <h3 className="project-lightbox-title">
+                [{activeShotIndex + 1}/{galleryShots.length}] {isEn ? activeShot.titleEn : activeShot.titleId}
+              </h3>
+              <button
+                type="button"
+                className="project-lightbox-close"
+                onClick={closeLightbox}
+                aria-label={isEn ? 'Close screenshot preview' : 'Tutup pratinjau gambar'}
+              >
+                &times;
+              </button>
+            </div>
+            <div className="project-lightbox-body">
+              <button
+                type="button"
+                className="project-lightbox-nav"
+                onClick={prevShot}
+                aria-label={isEn ? 'Previous screenshot' : 'Gambar sebelumnya'}
+              >
+                ←
+              </button>
+              <picture>
+                {activeShot.src.endsWith('.webp') && (
+                  <source srcSet={activeShot.src} type="image/webp" />
+                )}
+                <img
+                  src={activeShot.fallbackSrc || activeShot.src}
+                  alt={isEn ? activeShot.altEn : activeShot.altId}
+                  width={activeShot.width}
+                  height={activeShot.height}
+                  className="project-lightbox-img"
+                />
+              </picture>
+              <button
+                type="button"
+                className="project-lightbox-nav"
+                onClick={nextShot}
+                aria-label={isEn ? 'Next screenshot' : 'Gambar berikutnya'}
+              >
+                →
+              </button>
+            </div>
+            <div className="project-lightbox-footer">
+              {isEn ? activeShot.captionEn : activeShot.captionId}
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   )
 }

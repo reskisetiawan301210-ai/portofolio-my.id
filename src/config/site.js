@@ -25,8 +25,8 @@ export const siteConfig = {
   name: 'Reski Setiawan',
   role: 'Software Developer & Web Developer',
   school: 'SMKN 1 Talaga',
-  program: 'Rekayasa Perangkat Lunak (RPL)',
-  educationLabel: 'Siswa SMKN 1 Talaga — RPL',
+  program: 'Rekayasa Perangkat Lunak',
+  educationLabel: 'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak',
   title: 'Reski Setiawan – Software Developer & Web Developer',
   description:
     'Portofolio resmi Reski Setiawan, Software Developer & Web Developer asal Majalengka, Jawa Barat. Mengembangkan aplikasi Android OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA.',

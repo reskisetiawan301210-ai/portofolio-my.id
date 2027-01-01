@@ -11,7 +11,7 @@ function About() {
   const highlights = [
     {
       label: 'STATUS & PENDIDIKAN',
-      value: 'Siswa SMKN 1 Talaga — RPL',
+      value: 'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak',
       delay: 200,
     },
     {

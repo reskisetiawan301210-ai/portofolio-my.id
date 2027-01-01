@@ -18,24 +18,65 @@ export const omnisphereConfig = {
   /** Tautan formulir/kontak untuk mode 'invite' (biarkan kosong jika belum dipakai) */
   inviteUrl: '',
 
-  /** Versi rilis publik (contoh: 'v1.0.3'), isi saat APK dirilis */
-  releaseVersion: '',
+  /** Versi rilis terbaru yang dibangun dan diuji */
+  releaseVersion: 'v1.3.1',
 
-  /** Tautan video demo (MP4 langsung atau URL YouTube), biarkan kosong jika belum tersedia */
-  demoVideoUrl: '',
+  /** Tautan video demo lokal (rekaman fitur asli OmniSphere v1.3.1, 1080x1920 H.264/AAC) */
+  demoVideoUrl: '/videos/omnisphere-demo.mp4',
+  demoVideoPoster: '/images/projects/omnisphere-demo-poster.webp',
+  demoVideoWidth: 1080,
+  demoVideoHeight: 1920,
+  demoVideoCaptionId:
+    'Video demonstrasi OmniSphere v1.3.1 di Android: pemutar Liquid Glass, lirik sinkron, Omni Island, jalur audio Rust JNI DSP, equalizer 10-band, visualizer FFT, dan studio poster reaktif (musik demo: Already There — Josh Woodward, CC BY 4.0).',
+  demoVideoCaptionEn:
+    'OmniSphere v1.3.1 Android demo: Liquid Glass player, synced lyrics, Omni Island, Rust JNI DSP signal path, 10-band equalizer, FFT visualizer, and beat-reactive poster studio (demo track: Already There by Josh Woodward, CC BY 4.0).',
 
-  /** Galeri tangkapan layar asli OmniSphere */
+  /** Galeri 3 tangkapan layar asli OmniSphere v1.3.1 (1080x2400, tiga bagian berbeda) */
   screenshots: [
     {
-      id: 'home',
-      src: '/images/projects/omnisphere-home.webp',
-      fallbackSrc: '/images/projects/omnisphere-home.jpg',
-      width: 460,
-      height: 1024,
-      altId: 'Tangkapan layar Beranda aplikasi pemutar musik Android OmniSphere dengan Mini Player dan Liquid Glass Dock',
-      altEn: 'Home screen screenshot of OmniSphere Android music player featuring Mini Player and Liquid Glass Dock',
-      captionId: 'Tampilan Beranda OmniSphere dengan Mini Player dan Liquid Glass Dock',
-      captionEn: 'OmniSphere Home screen with Mini Player and Liquid Glass Dock',
+      id: 'signal-path',
+      src: '/images/projects/omnisphere-signal-path.webp',
+      fallbackSrc: '/images/projects/omnisphere-signal-path.jpg',
+      width: 1080,
+      height: 2400,
+      titleId: 'Pemutar Penuh & Signal Path Rust DSP',
+      titleEn: 'Now Playing & Rust DSP Signal Path',
+      altId: 'Tangkapan layar Pemutar Penuh OmniSphere dengan Signal Path Inspector yang menampilkan jalur PCM Media3 Zero-Copy DirectBuffer ke Rust JNI DSP',
+      altEn: 'OmniSphere Now Playing screenshot with Signal Path Inspector showing Media3 Zero-Copy DirectBuffer PCM into Rust JNI DSP',
+      captionId:
+        'Inspektor Signal Path di layar pemutar: menampilkan sumber AAC, buffer PCM 16-bit Media3 zero-copy, dan pemrosesan Rust JNI DSP in-process (10-band EQ, Haas, limiter).',
+      captionEn:
+        'In-player Signal Path Inspector showing AAC input, Media3 16-bit zero-copy PCM buffer, and in-process Rust JNI DSP (10-band EQ, Haas delay, limiter).',
+    },
+    {
+      id: 'equalizer-dsp',
+      src: '/images/projects/omnisphere-equalizer-dsp.webp',
+      fallbackSrc: '/images/projects/omnisphere-equalizer-dsp.jpg',
+      width: 1080,
+      height: 2400,
+      titleId: 'Equalizer 10-Band & Kalibrasi AutoEQ',
+      titleEn: '10-Band Equalizer & AutoEQ Calibration',
+      altId: 'Tangkapan layar halaman Equalizer dan DSP 10-Band OmniSphere beserta preset karakter suara dan kalibrasi AutoEQ Headphone/IEM',
+      altEn: 'OmniSphere 10-Band Equalizer and DSP screen with sound profiles and Headphone/IEM AutoEQ calibration',
+      captionId:
+        'Halaman Equalizer 10-Band (-12 dB sampai +12 dB), pengatur preamp gain, 7 profil karakter suara, serta preset kalibrasi AutoEQ headphone/IEM.',
+      captionEn:
+        '10-Band Equalizer (-12 dB to +12 dB), preamp gain control, 7 sound profiles, and Headphone/IEM AutoEQ calibration presets.',
+    },
+    {
+      id: 'poster-studio',
+      src: '/images/projects/omnisphere-poster-studio.webp',
+      fallbackSrc: '/images/projects/omnisphere-poster-studio.jpg',
+      width: 1080,
+      height: 2400,
+      titleId: 'Studio Poster Musik 9:16',
+      titleEn: '9:16 Music Poster Studio',
+      altId: 'Tangkapan layar Editor Poster Musik 9:16 OmniSphere dengan pilihan gaya kartu Kaca Gelap, Liquid Glass, Polaroid, dan Piringan Vinyl',
+      altEn: 'OmniSphere 9:16 Music Poster Editor showing Dark Glass, Liquid Glass, Polaroid, and Vinyl card styles',
+      captionId:
+        'Editor Poster Musik 9:16 untuk menyusun kartu lagu di atas foto atau video dengan pilihan gaya Liquid Glass, Kaca Gelap, Polaroid, Vinyl, tipografi, dan warna aksen.',
+      captionEn:
+        '9:16 Music Poster Editor for composing song cards over photos or videos with Liquid Glass, Dark Glass, Polaroid, and Vinyl styles.',
     },
   ],
 

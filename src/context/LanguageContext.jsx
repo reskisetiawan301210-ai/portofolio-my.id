@@ -16,9 +16,9 @@ export const translations = {
     
     // Hero
     hero_role: 'Software Developer & Web Developer',
-    hero_lead: 'Halo, saya Reski Setiawan, seorang Software Developer dan Web Developer asal Majalengka, Jawa Barat. Saya membangun aplikasi Android OmniSphere, web modern, LifeHub AI, dan eksperimen perangkat keras AI. Siswa SMKN 1 Talaga — RPL.',
+    hero_lead: 'Saya Reski Setiawan, Software Developer dan Web Developer dari Majalengka, Jawa Barat. Saya mengembangkan aplikasi Android OmniSphere (Flutter & Rust Audio DSP), situs layanan web AURA GLOBAL, LifeHub AI, dan robot suara ESP32-S3 ALEKSA. Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak.',
     hero_collab: 'Mari Berkolaborasi',
-    hero_badge_edu: 'Siswa SMKN 1 Talaga — RPL',
+    hero_badge_edu: 'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak',
     hero_badge_tech: 'Web, Android, IoT & Cybersecurity',
     hero_slogan: 'Build — Create — Innovate',
     
@@ -116,7 +116,7 @@ export const translations = {
     
     // Hero
     hero_role: 'Software Developer & Web Developer',
-    hero_lead: "Hello, I'm Reski Setiawan, a Software Developer and Web Developer from Majalengka, West Java. I build Android apps like OmniSphere, modern web platforms, LifeHub AI, and ESP32-S3 AI hardware projects. SMKN 1 Talaga — Rekayasa Perangkat Lunak.",
+    hero_lead: "I'm Reski Setiawan, a Software Developer and Web Developer from Majalengka, West Java. I build the OmniSphere Android app (Flutter & Rust Audio DSP), AURA GLOBAL web projects, LifeHub AI, and the ALEKSA ESP32-S3 voice robot. SMKN 1 Talaga — Rekayasa Perangkat Lunak.",
     hero_collab: "Let's Collaborate",
     hero_badge_edu: 'SMKN 1 Talaga — Rekayasa Perangkat Lunak',
     hero_badge_tech: 'Web, Android, IoT & Cybersecurity',

@@ -7,34 +7,34 @@
 - **Full Name:** Reski Setiawan
 - **Primary Positioning:** Software Developer & Web Developer
 - **Location:** Majalengka, West Java, Indonesia
-- **Education (Supporting Context):** Siswa SMKN 1 Talaga — RPL (Rekayasa Perangkat Lunak)
-- **Focus Areas:** Modern Web Development (React, Vite, Tailwind CSS, PWA), Android App Development (Flutter), Embedded Hardware & AI Voice Robotics (ESP32-S3, Arduino), and Cybersecurity Fundamentals.
+- **Education (Supporting Context):** Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak
+- **Focus Areas:** Web Development (React, Vite, Tailwind CSS, PWA), Android App Development (Flutter, Kotlin/Java, Media3, Rust JNI Audio DSP), Embedded Hardware & AI Voice Robotics (ESP32-S3, ESP-IDF, XiaoZhi custom boards), and Cybersecurity Fundamentals.
 
 ## 2. Core Projects & Initiatives
 1. **OmniSphere** (https://reskisetiawan-dev.my.id/proyek/omnisphere)
    - **Role:** Solo Developer
-   - **Description:** Flutter-based Android music player app featuring synced lyrics, Liquid Glass UI, Music Poster Studio, 5-band equalizer, offline downloads, and native Android home screen widgets.
-   - **Tech Stack:** Flutter, Dart, Android (Kotlin/Java), just_audio, Media3.
+   - **Description:** Independently built Android music player (v1.3.1, build 23) combining a Flutter/Dart UI and custom GLSL Liquid Glass shaders with a custom `just_audio_omni` Android Media3/ExoPlayer audio hook and an in-process Rust Audio DSP engine (`libomnisphere_dsp.so` via zero-copy `DirectByteBuffer` JNI). Includes 10-band parametric biquad EQ, Bauer/Meier crossfeed, Haas stereo delay, soft-clip limiter, 32-band FFT visualizer, live chord/BPM analyzer, multi-source synced lyrics, Omni Island floating controls, home screen widgets, and a 9:16 Music Poster & beat-reactive Video Poster Studio.
+   - **Tech Stack:** Flutter, Dart, Rust (JNI Audio DSP), Kotlin/Java, Android Media3 / ExoPlayer, GLSL Shaders.
 
 2. **AURA GLOBAL Web Studio** (https://auraglobal.my.id/ | https://reskisetiawan-dev.my.id/proyek/aura-global)
    - **Role:** Developer & Initiator
-   - **Description:** Web studio showcase for modern business websites, SME landing pages, and technical SEO setup.
+   - **Description:** Web studio showcase for business websites, SME landing pages, and technical SEO setup.
    - **Tech Stack:** React, Tailwind CSS, Vite, Technical SEO.
 
 3. **LifeHub AI Workspace** (https://lifehub-ai.my.id/ | https://reskisetiawan-dev.my.id/proyek/lifehub-ai)
    - **Role:** Solo Developer
-   - **Description:** Personal productivity web workspace combining notes, tasks, and finance logs with zero-friction guest mode, optional Supabase Auth sync, and PWA offline support.
+   - **Description:** Personal productivity web workspace combining notes, tasks, and finance logs with instant guest mode, optional Supabase Auth sync, and PWA offline support.
    - **Tech Stack:** JavaScript, Tailwind CSS, Supabase Auth, PWA, Vite.
 
 4. **NEXUS AI OFFICE** (https://reskisetiawan-dev.my.id/proyek/nexus-ai-office)
    - **Role:** Concept Architect & Prototype Developer
-   - **Description:** Conceptual architecture and interactive visual dashboard prototype exploring multi-agent AI collaboration via a shared workspace context.
+   - **Description:** Conceptual architecture and visual dashboard prototype exploring multi-agent AI collaboration via a shared workspace context.
    - **Status:** Active concept & visual prototype.
 
 5. **ALEKSA, Robot Asisten Suara AI** (https://reskisetiawan-dev.my.id/proyek/aleksa-robot-ai)
-   - **Role:** Hardware Builder & Experimenter
-   - **Description:** AI voice assistant robot powered by an ESP32-S3 microcontroller running on the Xiaozhi platform.
-   - **Tech Stack:** ESP32-S3, Xiaozhi.
+   - **Role:** Hardware Builder & Firmware Developer
+   - **Description:** Physical AI voice assistant robot built on ESP32-S3-N16R8 by extending the open-source XiaoZhi v2.6.0 firmware with two custom ILI9341 2.4-inch TFT board targets (`bread-compact-wifi-ili9341` Standard & Plus), Octal PSRAM-safe GPIO mapping, dual-slot `I2S_STD_SLOT_BOTH` MAX98357A amplifier fix, and a custom C++ `RadioPlayer` (`minimp3` with 16.6 KB PSRAM scratch buffer, `esp_ae_rate_cvt` resampler, and 4 MCP voice tools).
+   - **Tech Stack:** ESP32-S3-N16R8, ESP-IDF (C/C++), XiaoZhi v2.6.0 (custom board & RadioPlayer modifications), ILI9341 TFT, INMP441, MAX98357A, minimp3, MCP Tools.
 
 ## 3. Verified Certifications (8 Total — https://reskisetiawan-dev.my.id/sertifikat)
 1. **Belajar Dasar AI** – Dicoding Indonesia

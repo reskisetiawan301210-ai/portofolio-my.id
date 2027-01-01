@@ -13,7 +13,7 @@ function EducationDetailPage() {
     '@type': 'Article',
     headline: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
     description:
-      'Ringkasan jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL) serta penerapannya dalam proyek pengembangan perangkat lunak.',
+      'Ringkasan jalur pendidikan vokasi Reski Setiawan sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak serta penerapannya dalam proyek pengembangan perangkat lunak.',
     author: {
       '@type': 'Person',
       '@id': `${siteConfig.siteUrl}/#person`,
@@ -43,7 +43,7 @@ function EducationDetailPage() {
     <main className="detail-page-wrap page-enter" style={{ minHeight: '80vh', paddingTop: 'calc(var(--nav-height, 80px) + 2rem)', paddingBottom: '6rem' }}>
       <SEO
         title="Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan"
-        description="Ringkasan jalur pendidikan vokasi Reski Setiawan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL) serta penerapannya dalam proyek pengembangan perangkat lunak."
+        description="Ringkasan jalur pendidikan vokasi Reski Setiawan sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak serta penerapannya dalam proyek pengembangan perangkat lunak."
         path="/pendidikan"
         image="/images/og-image.png"
       />
@@ -58,7 +58,7 @@ function EducationDetailPage() {
           <div className="detail-status-pill">
             <span className="status-dot status-dot-pulse"></span>
             <span className="pill-accent-emerald" style={{ padding: '0.15rem 0.6rem', borderRadius: '9999px', fontWeight: 700 }}>
-              Siswa SMKN 1 Talaga — RPL
+              Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak
             </span>
           </div>
         </div>
@@ -78,7 +78,7 @@ function EducationDetailPage() {
           <Reveal effect="fade-up" delay={80}>
             <div className="detail-badges-row">
               <span className="detail-pill-tag">/ JALUR PENDIDIKAN FORMAL</span>
-              <span className="detail-pill-status pill-accent-emerald">SMKN 1 TALAGA — RPL</span>
+              <span className="detail-pill-status pill-accent-emerald">SMKN 1 TALAGA</span>
               <span className="detail-pill-status pill-accent-blue">REKAYASA PERANGKAT LUNAK</span>
             </div>
             <div className="detail-title-row">
@@ -103,7 +103,7 @@ function EducationDetailPage() {
                 </h2>
                 <div className="detail-prose">
                   <p>
-                    Sebagai konteks pendukung di samping pengerjaan proyek perangkat lunak mandiri, saya menempuh pendidikan kejuruan di <strong>SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL)</strong> di Kabupaten Majalengka, Jawa Barat.
+                    Sebagai konteks pendukung di samping pengerjaan proyek perangkat lunak mandiri, saya menempuh pendidikan kejuruan sebagai <strong>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong> di Kabupaten Majalengka, Jawa Barat.
                   </p>
                   <p>
                     Keputusan saya untuk menempuh jalur vokasi berakar dari ketertarikan sejak dini terhadap dunia komputasi. Saya menyadari bahwa saya belajar paling efektif ketika teori langsung diterapkan ke dalam praktik. Di SMK, saya mendapatkan lingkungan yang mendorong pemecahan masalah teknis, logika algoritma terstruktur, serta kebiasaan menulis kode dengan disiplin.
@@ -293,7 +293,7 @@ function EducationDetailPage() {
                       Kesimpulan
                     </h4>
                     <p>
-                      Pendidikan kejuruan di SMKN 1 Talaga memberikan saya akar dan fondasi yang kokoh, sementara eksplorasi mandiri dan pengerjaan proyek memberikan saya sayap untuk terus terbang maju. Keduanya saling melengkapi dalam membentuk diri saya menjadi calon software engineer yang bertanggung jawab, adaptif, dan berorientasi pada pemecahan masalah nyata.
+                      Pendidikan kejuruan di SMKN 1 Talaga memberi dasar logika dan disiplin kode, sementara pengerjaan proyek mandiri seperti OmniSphere, LifeHub AI, dan ALEKSA melatih penyelesaian masalah teknis secara langsung.
                     </p>
                   </div>
                 </div>
@@ -311,10 +311,10 @@ function EducationDetailPage() {
                   SMKN 1 Talaga
                 </span>
                 <span className="side-badge-status pill-accent-emerald">
-                  Siswa SMKN 1 Talaga — RPL
+                  Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak
                 </span>
                 <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.5, marginTop: '0.25rem' }}>
-                  Program Keahlian: <strong>Rekayasa Perangkat Lunak (RPL)</strong>.
+                  Program Keahlian: <strong>Rekayasa Perangkat Lunak</strong>.
                 </p>
                 <p style={{ fontSize: '0.8125rem', color: 'var(--text-muted)' }}>
                   Lokasi: Talaga, Majalengka, Jawa Barat.

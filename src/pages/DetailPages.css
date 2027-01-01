@@ -589,10 +589,77 @@
   text-transform: uppercase;
 }
 
-/* OmniSphere Gallery & Demo Video Slot */
+/* OmniSphere Gallery, Architecture Layers, Status Matrix & Demo Video */
+.arch-layers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.arch-layer-box {
+  padding: 1.15rem 1.3rem;
+  border-radius: 14px;
+  background: var(--bg-secondary, #f5f6f8);
+  border: 1px solid var(--border-light);
+}
+
+.arch-layer-highlight {
+  background: rgba(234, 88, 12, 0.04);
+  border-color: rgba(234, 88, 12, 0.22);
+}
+
+.arch-layer-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 0.45rem 0;
+}
+
+.arch-layer-desc {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.status-matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.status-matrix-card {
+  padding: 1.1rem 1.2rem;
+  border-radius: 14px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-secondary, #f5f6f8);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.status-matrix-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.status-matrix-label {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.status-done .status-matrix-label { color: #059669; }
+.status-tested .status-matrix-label { color: #0284c7; }
+.status-wip .status-matrix-label { color: #d97706; }
+.status-pending .status-matrix-label { color: #64748b; }
+
 .omni-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 280px));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
@@ -600,31 +667,189 @@
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.omni-gallery-trigger {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  border-radius: 20px;
+}
+
+.omni-gallery-trigger:focus-visible {
+  outline: 2px solid var(--text-primary, #0f1115);
+  outline-offset: 4px;
 }
 
 .omni-gallery-frame {
-  padding: 0.75rem;
+  padding: 0.65rem;
   border-radius: 20px;
-  background: linear-gradient(145deg, #07171a 0%, #0d2b30 100%);
+  background: linear-gradient(145deg, #0b1320 0%, #162235 100%);
   border: 1px solid var(--border-light);
   display: flex;
   justify-content: center;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+}
+
+.omni-gallery-trigger:hover .omni-gallery-frame {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(15, 17, 21, 0.14);
 }
 
 .omni-gallery-img {
   width: 100%;
-  max-width: 240px;
   height: auto;
+  aspect-ratio: 9 / 20;
+  object-fit: cover;
   border-radius: 14px;
   display: block;
-  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.32);
+}
+
+.omni-gallery-zoom-hint {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  align-self: flex-start;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .omni-gallery-caption {
-  font-size: 0.82rem;
-  line-height: 1.5;
-  color: var(--text-muted);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.omni-gallery-caption-title {
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.omni-video-figure {
+  margin: 0;
+}
+
+.omni-video-stage {
+  display: flex;
+  justify-content: center;
+  padding: 1.25rem;
+  border-radius: 20px;
+  background: linear-gradient(160deg, #0a0f18 0%, #141d2e 100%);
+  border: 1px solid var(--border-light);
+}
+
+.omni-video-portrait {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 16px;
+  background: #000000;
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.45);
+}
+
+/* Lightbox modal for project gallery */
+.project-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(9, 11, 16, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.project-lightbox-dialog {
+  width: 100%;
+  max-width: 780px;
+  max-height: 92vh;
+  background: #11151d;
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.project-lightbox-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-lightbox-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.project-lightbox-close {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.project-lightbox-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  overflow: auto;
+  flex: 1;
+}
+
+.project-lightbox-img {
+  max-height: 68vh;
+  width: auto;
+  max-width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+
+.project-lightbox-nav {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 1.15rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.project-lightbox-footer {
+  padding: 0.85rem 1.25rem 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #cbd5e1;
 }
 
 .omni-video-coming-soon {
@@ -663,6 +888,12 @@
   display: block;
 }
 
+@media (max-width: 900px) {
+  .omni-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 640px) {
   .projects-catalog-card {
     grid-template-columns: 1fr;
@@ -670,8 +901,13 @@
     gap: 1.35rem;
   }
 
-  .omni-gallery-grid {
+  .omni-gallery-grid,
+  .status-matrix-grid {
     grid-template-columns: 1fr;
+  }
+
+  .omni-video-stage {
+    padding: 0.85rem;
   }
 }
 

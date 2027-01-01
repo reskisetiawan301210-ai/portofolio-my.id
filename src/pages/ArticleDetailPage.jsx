@@ -61,7 +61,7 @@ function ArticleDetailPage() {
         affiliation: {
           '@type': 'EducationalOrganization',
           name: 'SMKN 1 Talaga',
-          department: 'Rekayasa Perangkat Lunak (RPL)',
+          department: 'Rekayasa Perangkat Lunak',
         },
       },
       publisher: {
@@ -234,7 +234,7 @@ function ArticleDetailPage() {
           </div>
           <ul className="entity-box-list">
             <li>
-              <strong>Identitas &amp; Latar Belakang:</strong> Reski Setiawan adalah Software Developer &amp; Web Developer asal Majalengka, Jawa Barat (<strong>Siswa SMKN 1 Talaga — RPL</strong>).
+              <strong>Identitas &amp; Latar Belakang:</strong> Reski Setiawan adalah Software Developer &amp; Web Developer dari Majalengka, Jawa Barat (<strong>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong>).
             </li>
             <li>
               <strong>Proyek &amp; Karya Nyata:</strong> Pengembang aplikasi Android <strong>OmniSphere</strong>, <strong>AURA GLOBAL Web Studio</strong>, platform workspace <strong>LifeHub AI</strong> (<a href="https://lifehub-ai.my.id" target="_blank" rel="noopener noreferrer">lifehub-ai.my.id</a>), robot AI <strong>ALEKSA</strong>, dan konsep <strong>NEXUS AI OFFICE</strong>.
@@ -268,7 +268,7 @@ function ArticleDetailPage() {
           <div className="bottom-bio-content">
             <h2 className="bottom-bio-title">Ditulis oleh <Link to="/profil" style={{ color: 'inherit', textDecoration: 'underline' }}>Reski Setiawan</Link></h2>
             <p className="bottom-bio-text">
-              <Link to="/" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>Software Developer &amp; Web Developer</Link> asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Pengembang OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Pelajari lebih lanjut di <Link to="/profil" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>profil lengkap</Link> atau jelajahi <Link to="/proyek" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>katalog karya</Link>.
+              <Link to="/" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>Software Developer &amp; Web Developer</Link> dari Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak). Pengembang OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Pelajari lebih lanjut di <Link to="/profil" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>profil lengkap</Link> atau jelajahi <Link to="/proyek" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'none', fontWeight: 600 }}>katalog karya</Link>.
             </p>
           </div>
         </section>

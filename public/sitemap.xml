@@ -231,7 +231,7 @@
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/software-development-study.webp</image:loc>
       <image:title>Belajar Rekayasa Perangkat Lunak di SMKN 1 Talaga - Reski Setiawan</image:title>
-      <image:caption>Catatan pembelajaran Rekayasa Perangkat Lunak (RPL) dan penerapannya pada proyek nyata</image:caption>
+      <image:caption>Catatan pembelajaran Rekayasa Perangkat Lunak dan penerapannya pada proyek nyata</image:caption>
     </image:image>
   </url>
 
@@ -257,7 +257,7 @@
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/articles/developer-workspace-reski.webp</image:loc>
       <image:title>Siapa Reski Setiawan? Profil Software Developer &amp; Web Developer Asal Jawa Barat</image:title>
-      <image:caption>Profil resmi dan disambiguasi identitas Reski Setiawan (Siswa SMKN 1 Talaga — RPL) dan pengembang OmniSphere serta LifeHub AI</image:caption>
+      <image:caption>Profil resmi dan disambiguasi identitas Reski Setiawan (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak) dan pengembang OmniSphere serta LifeHub AI</image:caption>
     </image:image>
   </url>
 
@@ -292,13 +292,28 @@
        ======================================================== -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/omnisphere</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-home.webp</image:loc>
-      <image:title>OmniSphere – Aplikasi Pemutar Musik Android (Flutter)</image:title>
+      <image:title>OmniSphere – Aplikasi Pemutar Musik Android (Flutter &amp; Rust Audio DSP)</image:title>
       <image:caption>Tangkapan layar Beranda aplikasi pemutar musik Android OmniSphere karya Reski Setiawan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-signal-path.webp</image:loc>
+      <image:title>OmniSphere – Inspektor Signal Path Rust JNI DSP &amp; Media3</image:title>
+      <image:caption>Tangkapan layar Signal Path Inspector OmniSphere menampilkan jalur PCM Media3 Zero-Copy ke Rust JNI DSP</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-equalizer-dsp.webp</image:loc>
+      <image:title>OmniSphere – Equalizer 10-Band &amp; Kalibrasi AutoEQ</image:title>
+      <image:caption>Tangkapan layar halaman Equalizer 10-Band dan kalibrasi AutoEQ Headphone/IEM pada aplikasi OmniSphere</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://reskisetiawan-dev.my.id/images/projects/omnisphere-poster-studio.webp</image:loc>
+      <image:title>OmniSphere – Studio Poster Musik 9:16</image:title>
+      <image:caption>Tangkapan layar Editor Poster Musik 9:16 dengan gaya kartu Liquid Glass, Kaca Gelap, Polaroid, dan Vinyl di OmniSphere</image:caption>
     </image:image>
   </url>
   <url>
@@ -336,13 +351,13 @@
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/proyek/aleksa-robot-ai</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://reskisetiawan-dev.my.id/images/projects/aleksa-robot-ai.webp</image:loc>
-      <image:title>ALEKSA, Robot Asisten Suara AI (ESP32-S3 &amp; Xiaozhi)</image:title>
-      <image:caption>Foto asli ALEKSA, robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi</image:caption>
+      <image:title>ALEKSA, Robot Asisten Suara AI (ESP32-S3-N16R8 &amp; Firmware Kustom XiaoZhi)</image:title>
+      <image:caption>Foto asli ALEKSA, robot asisten suara AI berbasis ESP32-S3-N16R8 dengan layar ILI9341 dan modifikasi firmware di atas basis XiaoZhi v2.6.0</image:caption>
     </image:image>
   </url>
 

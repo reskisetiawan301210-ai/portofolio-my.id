@@ -8,7 +8,7 @@ const FAQ_ITEMS_ID = [
   {
     question: 'Siapa itu Reski Setiawan?',
     answer:
-      'Reski Setiawan adalah Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Ia berfokus pada pengembangan aplikasi web modern, aplikasi Android, eksperimen perangkat keras ESP32-S3, serta keamanan siber.',
+      'Reski Setiawan adalah Software Developer dan Web Developer dari Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak). Fokus kerjanya mencakup pengembangan web, aplikasi Android dengan Flutter dan Rust DSP, perangkat keras ESP32-S3, serta dasar keamanan siber.',
   },
   {
     question: 'Apa yang membedakan Reski Setiawan dari individu lain dengan nama serupa?',
@@ -23,7 +23,7 @@ const FAQ_ITEMS_ID = [
   {
     question: 'Proyek dan karya apa saja yang telah dibangun oleh Reski Setiawan?',
     answer:
-      'Karya yang dikembangkan meliputi aplikasi pemutar musik Android OmniSphere (Flutter), AURA GLOBAL Web Studio (https://auraglobal.my.id/), platform ruang kerja produktivitas LifeHub AI (https://lifehub-ai.my.id/), konsep sistem multi-agent NEXUS AI OFFICE, serta robot asisten suara AI ALEKSA berbasis ESP32-S3.',
+      'Karya yang dikembangkan meliputi aplikasi pemutar musik Android OmniSphere (Flutter, Kotlin/Media3, dan Rust Audio DSP), AURA GLOBAL Web Studio (https://auraglobal.my.id/), ruang kerja produktivitas LifeHub AI (https://lifehub-ai.my.id/), eksplorasi sistem multi-agent NEXUS AI OFFICE, serta robot asisten suara AI ALEKSA berbasis ESP32-S3 dengan modifikasi board ILI9341 dan RadioPlayer di atas basis XiaoZhi.',
   },
   {
     question: 'Sertifikasi industri apa saja yang dimiliki oleh Reski Setiawan?',
@@ -56,7 +56,7 @@ const FAQ_ITEMS_EN = [
   {
     question: 'What key projects and software has Reski Setiawan built?',
     answer:
-      'Key projects include the OmniSphere Android music player (Flutter), AURA GLOBAL Web Studio (https://auraglobal.my.id/), LifeHub AI personal workspace (https://lifehub-ai.my.id/), the NEXUS AI OFFICE multi-agent concept, and the ALEKSA ESP32-S3 AI voice robot.',
+      'Key projects include the OmniSphere Android music player (Flutter, Kotlin/Media3, and Rust Audio DSP), AURA GLOBAL Web Studio (https://auraglobal.my.id/), LifeHub AI personal workspace (https://lifehub-ai.my.id/), the NEXUS AI OFFICE multi-agent concept, and the ALEKSA ESP32-S3 AI voice robot with custom ILI9341 board support and PSRAM MP3 radio extensions built on XiaoZhi.',
   },
   {
     question: 'What industry certifications does Reski Setiawan hold?',

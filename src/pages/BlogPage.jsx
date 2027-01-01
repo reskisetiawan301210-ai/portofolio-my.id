@@ -55,7 +55,7 @@ function BlogPage() {
     '@type': 'CollectionPage',
     name: 'Kumpulan Artikel & Studi Kasus Reski Setiawan',
     description:
-      'Dokumentasi pengembangan perangkat lunak, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, eksperimen mikrokontroler IoT, keamanan siber, dan praktik Rekayasa Perangkat Lunak (RPL).',
+      'Dokumentasi pengembangan perangkat lunak, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, eksperimen mikrokontroler IoT, keamanan siber, dan praktik Rekayasa Perangkat Lunak.',
     url: `${siteConfig.siteUrl}/blog`,
     author: {
       '@type': 'Person',
@@ -65,7 +65,7 @@ function BlogPage() {
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Rekayasa Perangkat Lunak (RPL)',
+        department: 'Rekayasa Perangkat Lunak',
       },
     },
     mainEntity: {

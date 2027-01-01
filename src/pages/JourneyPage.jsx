@@ -55,8 +55,8 @@ function JourneyPage() {
       step: '02',
       badge: 'FONDASI REKAYASA',
       accentClass: 'pill-accent-emerald',
-      title: 'Memperkuat Fondasi di SMKN 1 Talaga — RPL',
-      desc: 'Untuk memperkuat fondasi teknis secara formal, saya menempuh pendidikan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL). Pendidikan kejuruan memberi pemahaman terstruktur mengenai diagram alur (flowchart), algoritma, pemodelan data relasional, dan etika kerja pengembang.',
+      title: 'Memperkuat Fondasi di SMKN 1 Talaga — Rekayasa Perangkat Lunak',
+      desc: 'Untuk memperkuat fondasi teknis secara formal, saya menempuh pendidikan sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak. Pendidikan kejuruan memberi pemahaman terstruktur mengenai diagram alur (flowchart), algoritma, pemodelan data relasional, dan etika kerja pengembang.',
       highlights: [
         'Memahami disiplin version control dengan Git dan repositori GitHub',
         'Mempelajari dasar arsitektur backend menggunakan PHP dan konsep MVC',

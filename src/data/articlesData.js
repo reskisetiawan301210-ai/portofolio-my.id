@@ -22,7 +22,7 @@ export const articlesData = [
     slug: 'profil-reski-setiawan-siswa-smkn-1-talaga-pplg-solo-developer',
     title: 'Catatan Siswa RPL SMKN 1 Talaga: Memadukan Kurikulum Kejuruan dan Eksplorasi Coding Mandiri',
     excerpt:
-      'Pengalaman Reski Setiawan (Siswa SMKN 1 Talaga — RPL): memadukan pembelajaran algoritma dan praktikum web di sekolah dengan pengembangan proyek perangkat lunak mandiri.',
+      'Pengalaman Reski Setiawan (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak): memadukan pembelajaran algoritma dan praktikum web di sekolah dengan pengembangan proyek perangkat lunak mandiri.',
     category: 'Pendidikan Vokasi',
     publishedDate: '2026-10-15',
     lastModified: '2027-01-01',
@@ -74,13 +74,13 @@ Tantangan utama yang saya hadapi adalah membagi waktu antara tugas sekolah dan p
 Di luar jam sekolah, saya menyisihkan waktu secara konsisten untuk membangun proyek nyata dan belajar mandiri:
 - **Membaca Dokumentasi Asli:** Alih-alih hanya menonton tutorial video secara pasif, saya membiasakan diri membaca dokumentasi resmi seperti MDN Web Docs, React Docs, Flutter Docs, Tailwind CSS, dan Supabase.
 - **Menerapkan Teori ke Proyek Riil:** Teori struktur data dan komponen antarmuka langsung saya terapkan ke proyek seperti [OmniSphere](/proyek/omnisphere), [LifeHub AI Workspace](/proyek/lifehub-ai), dan [ALEKSA](/proyek/aleksa-robot-ai).
-- **Validasi Kompetensi via Sertifikasi:** Untuk mengukur pemahaman terhadap standar industri, saya mengikuti pelatihan terverifikasi di Dicoding, freeCodeCamp, IBM SkillsBuild, Cisco Networking Academy, dan Fortinet.
+- **Menguji Pemahaman via Sertifikasi:** Untuk mengecek pemahaman secara objektif, saya mengikuti pelatihan dan ujian terverifikasi di Dicoding, freeCodeCamp, IBM SkillsBuild, Cisco Networking Academy, dan Fortinet.
 
 ---
 
 ## Pelajaran Berharga untuk Rekan Pelajar & Pengembang Pemula
 
-Dari pengalaman belajar sebagai Siswa SMKN 1 Talaga — RPL, ada beberapa prinsip yang bermanfaat untuk dibagikan:
+Dari pengalaman belajar sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak, ada beberapa prinsip yang bermanfaat untuk dibagikan:
 
 1. **Jangan Takut Menghadapi Error:** Error bukanlah tanda kegagalan, melainkan petunjuk dari komputer tentang apa yang perlu diperbaiki. Di setiap error yang berhasil dipecahkan, di situlah pemahaman kita bertambah.
 2. **Bangun Karya yang Benar-Benar Dipakai:** Jangan membatasi diri hanya pada tugas sekolah. Buatlah aplikasi web, aplikasi Android, atau eksperimen perangkat keras yang bisa digunakan nyata.
@@ -232,7 +232,7 @@ Filosofi dasarnya memodelkan ruang kerja kantor nyata di dunia fisik:
 
 ## Status Implementasi Saat Ini: Prototipe Visual Dashboard
 
-Sebagai pengembang mandiri (Siswa SMKN 1 Talaga — RPL) yang menjalankan proyek riset ini, penting bagi saya untuk bersikap jujur dan transparan mengenai apa yang sudah nyata dibangun dan apa yang masih berstatus konsep:
+Sebagai pengembang mandiri (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak) yang menjalankan proyek riset ini, penting bagi saya untuk bersikap jujur dan transparan mengenai apa yang sudah nyata dibangun dan apa yang masih berstatus konsep:
 
 1. **Yang Sudah Diimplementasikan:**  
    Saya telah membangun **prototipe dashboard antarmuka visual interaktif** menggunakan tumpukan teknologi modern: **Vite, React, dan Tailwind CSS**. Prototipe ini berhasil memvisualisasikan:
@@ -419,7 +419,7 @@ Untuk memastikan portofolio ini dikenali secara akurat oleh Google AI, saya mene
 
 ### 1. Deklarasi Schema.org JSON-LD yang Komprehensif
 Saya menyematkan metadata terstruktur format \`@graph\` yang menghubungkan entitas secara eksplisit:
-- **Tipe \`Person\`:** Mendeklarasikan nama \`Reski Setiawan\`, peran \`Software Developer & Web Developer\`, afiliasi pendidikan \`SMKN 1 Talaga — RPL\`, serta tautan relasi (\`sameAs\`) termasuk GitHub dan LinkedIn.
+- **Tipe \`Person\`:** Mendeklarasikan nama \`Reski Setiawan\`, peran \`Software Developer & Web Developer\`, afiliasi pendidikan \`SMKN 1 Talaga — Rekayasa Perangkat Lunak\`, serta tautan relasi (\`sameAs\`) termasuk GitHub dan LinkedIn.
 - **Tipe \`ProfessionalService\`:** Menghubungkan kapabilitas rekayasa web, arsitektur antarmuka, dan optimasi performa digital yang dikuasai.
 - **Tipe \`SoftwareApplication\`:** Menghubungkan entitas produk \`LifeHub AI\` dan \`NEXUS AI OFFICE\` di mana Reski adalah perancang dan solo developer-nya.
 - **Tipe \`BlogPosting\`:** Menyediakan metadata artikel terstruktur lengkap dengan nama penulis, tanggal terbit, dan topik utama.
@@ -482,9 +482,9 @@ Informasi biodata formal dan riwayat institusi pendidikan saya dapat dilihat lan
 
 ---
 
-## Filosofi Kerja: Membangun untuk Dipakai, Bukan Sekadar Tren
+## Filosofi Kerja: Membangun Aplikasi yang Dipakai
 
-Dalam ekosistem pengembangan web saat ini, godaan terbesar seorang pengembang adalah terjebak dalam *hype* teknologi baru: menggunakan framework yang paling rumit hanya demi terlihat canggih, atau menambahkan animasi visual berlebihan yang justru memperlambat perangkat pengguna.
+Dalam ekosistem pengembangan web, godaan terbesar seorang pengembang adalah terjebak *hype* teknologi baru: memakai framework yang rumit demi terlihat rumit, atau menumpuk animasi berat yang justru memperlambat ponsel pengguna.
 
 Saya memegang teguh tiga prinsip dasar dalam merancang perangkat lunak:
 1. **Mengutamakan Kebutuhan Pengguna Nyata:** Setiap aplikasi yang saya bangun berawal dari masalah friksi harian. Misalnya, saat membangun platform produktivitas, fokus utama saya adalah bagaimana pengguna dapat membuka aplikasi secepat mungkin tanpa dipaksa mengisi formulir pendaftaran yang panjang.
@@ -500,14 +500,14 @@ Pendekatan rekayasa saya banyak dipengaruhi oleh pengalaman awal belajar mikroko
 Pada mikrokontroler, memori komputasi (*RAM*) sangat terbatas—sering kali hanya beberapa kilobyte. Jika pengembang boros alokasi memori atau salah menyusun loop logika, perangkat akan langsung *crash* atau *hang*. Kebiasaan berhitung hemat memori di tingkat perangkat keras fisik ini membentuk insting saya ketika beralih ke rekayasa perangkat lunak web modern:
 - Saya terbiasa memikirkan efisiensi alur data sebelum mulai mengoding.
 - Saya memprioritaskan keamanan siber sejak awal (*security by design*), memahami bagaimana data dikirim melalui protokol jaringan, dan menerapkan prinsip enkripsi dasar.
-- Saya melihat teknologi web bukan sekadar tampilan visual, melainkan sebuah sistem terdistribusi yang harus tangguh menghadapi kegagalan jaringan.
+- Saya memperlakukan web sebagai sistem terdistribusi yang harus tetap stabil saat koneksi lambat atau gagal, tidak berhenti di tampilan antarmuka saja.
 
 ---
 
 ## Disambiguasi dan Komitmen Kejujuran Profesional
 
-Di era digital, nama "Reski Setiawan" dapat merujuk ke berbagai individu di berbagai bidang. Untuk menegaskan identitas profesional saya:
-- **Identitas Pengembang:** Reski Setiawan (GitHub: \`@reskisetiawan301210-ai\`, Siswa SMKN 1 Talaga — RPL).
+Nama "Reski Setiawan" cukup umum dan dapat merujuk ke banyak individu di bidang lain. Untuk menegaskan identitas profesional saya:
+- **Identitas Pengembang:** Reski Setiawan (GitHub: \`@reskisetiawan301210-ai\`, Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak).
 - **Domain Portofolio Resmi:** [https://reskisetiawan-dev.my.id](https://reskisetiawan-dev.my.id).
 - **Prinsip Integritas:** Saya berkomitmen untuk hanya menampilkan proyek, teknologi, dan sertifikasi yang benar-benar saya kerjakan dan pahami sendiri. Saya tidak pernah mengklaim peran yang tidak saya jalankan atau menambahkan metrik palsu. Seluruh katalog proyek dapat dijelajahi di [Katalog Karya Digital](/proyek), dan jalur komunikasi terbuka melalui [Kontak Resmi](/kontak).
 
@@ -554,7 +554,7 @@ Fokus utama Reski Setiawan adalah rekayasa perangkat lunak web modern, mencakup 
 
 ### Q2: Apa latar belakang pendidikan Reski Setiawan?
 **Jawaban:**  
-Reski Setiawan adalah **Siswa SMKN 1 Talaga — RPL** (Rekayasa Perangkat Lunak), Kabupaten Majalengka, Jawa Barat. Pendidikan kejuruan ini menjadi fondasi pendukung di samping pengerjaan proyek perangkat lunak mandiri dan sertifikasi industri. Ringkasannya tersedia di [Halaman Pendidikan](/pendidikan).
+Reski Setiawan adalah **Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak**, Kabupaten Majalengka, Jawa Barat. Pendidikan kejuruan ini menjadi fondasi pendukung di samping pengerjaan proyek perangkat lunak mandiri dan sertifikasi terverifikasi. Ringkasannya tersedia di [Halaman Pendidikan](/pendidikan).
 
 ---
 
@@ -628,7 +628,7 @@ Untuk keperluan diskusi teknis, kerja sama proyek web, atau kolaborasi, Anda dap
 
 Sebagai seorang solo developer yang membangun platform secara mandiri di samping tugas sekolah di SMKN 1 Talaga, tantangan terbesar bukanlah menulis baris kodenya, melainkan **menentukan apa yang TIDAK perlu dibuat**.
 
-Saat merancang [LifeHub AI](https://lifehub-ai.my.id/), ada godaan besar untuk langsung memasukkan puluhan fitur canggih: kalender kompleks, integrasi email pihak ketiga, grafik analitik keuangan rumit, hingga asisten AI generatif. Namun, mencoba membuat terlalu banyak hal sekaligus sebagai pengembang tunggal adalah jalan tercepat menuju proyek yang terbengkalai (*burnout*).
+Saat merancang [LifeHub AI](https://lifehub-ai.my.id/), ada godaan besar untuk langsung memasukkan puluhan fitur tambahan sekaligus: kalender kompleks, integrasi email pihak ketiga, grafik analitik keuangan rumit, hingga asisten AI generatif. Namun, mencoba membuat terlalu banyak hal sekaligus sebagai pengembang tunggal adalah jalan tercepat menuju proyek yang terbengkalai (*burnout*).
 
 Saya menerapkan prinsip disiplin **Minimum Viable Product (MVP)**:
 - Saya membatasi rilis awal hanya pada tiga pilar fungsional paling penting: **manajemen tugas harian**, **catatan kilat**, dan **pelacak pengeluaran mikro**.
@@ -652,7 +652,7 @@ Dari pemahaman tersebut, saya merancang antarmuka LifeHub AI dengan pedoman:
 
 ## Manajemen Waktu dan Disiplin Rilis
 
-Mengembangkan produk digital sambil menempuh pendidikan di SMKN 1 Talaga — RPL menuntut kedisiplinan manajemen waktu yang konsisten. Di siang hari saya menyelesaikan kegiatan belajar, lalu malam hari dialokasikan khusus untuk pengembangan dan pemeliharaan kode.
+Mengembangkan produk digital sambil menempuh pendidikan sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak menuntut kedisiplinan manajemen waktu yang konsisten. Di siang hari saya menyelesaikan kegiatan belajar, lalu malam hari dialokasikan khusus untuk pengembangan dan pemeliharaan kode.
 
 Untuk menjaga keberlanjutan proyek tanpa mengorbankan nilai akademik:
 - Saya menerapkan sistem pencatatan *bug tracker* sederhana untuk mencatat masalah teknis yang ditemukan saat aplikasi digunakan sehari-hari.

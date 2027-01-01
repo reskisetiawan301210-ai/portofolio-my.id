@@ -13,6 +13,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 
 import siteConfig, { SITE_URL, getVerifiedSameAs } from '../src/config/site.js'
+import omnisphereConfig from '../src/config/omnisphereConfig.js'
 import {
   projectsData,
   servicesData,
@@ -135,7 +136,7 @@ function generatePages() {
               <span>Software Developer &amp;</span>
               <span>Web Developer</span>
             </h1>
-            <p class="hero-bio-lead">Halo, saya Reski Setiawan, seorang Software Developer dan Web Developer asal Majalengka, Jawa Barat. Saya membangun aplikasi Android OmniSphere, web modern, LifeHub AI, dan eksperimen perangkat keras AI ALEKSA. Siswa SMKN 1 Talaga — RPL.</p>
+            <p class="hero-bio-lead">Saya Reski Setiawan, Software Developer dan Web Developer dari Majalengka, Jawa Barat. Saya mengembangkan aplikasi Android OmniSphere (Flutter &amp; Rust Audio DSP), situs layanan web AURA GLOBAL, LifeHub AI, dan robot suara ESP32-S3 ALEKSA. Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak.</p>
           </div>
         </div>
       </section>
@@ -201,7 +202,7 @@ function generatePages() {
           <h2><a href="/pendidikan">Latar Belakang Pendidikan</a></h2>
           <article>
             <h3>SMKN 1 Talaga — Rekayasa Perangkat Lunak</h3>
-            <p>Siswa SMKN 1 Talaga — RPL (konteks pendidikan pendukung di samping pengembangan proyek perangkat lunak nyata).</p>
+            <p>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak (konteks pendidikan pendukung di samping pengembangan proyek perangkat lunak nyata).</p>
           </article>
         </section>
       </div>
@@ -220,7 +221,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'AboutPage',
     name: 'Profil Reski Setiawan – Software Developer & Web Developer',
-    description: 'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL.',
+    description: 'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak.',
     url: `${SITE_URL}/profil`,
     mainEntity: {
       '@type': 'Person',
@@ -233,7 +234,7 @@ function generatePages() {
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Rekayasa Perangkat Lunak (RPL)',
+        department: 'Rekayasa Perangkat Lunak',
       },
     },
     breadcrumb: {
@@ -250,7 +251,7 @@ function generatePages() {
       <div class="container">
         <header class="detail-header-block">
           <h1 class="detail-title">Profil Reski Setiawan</h1>
-          <p class="detail-lead">Halo, saya <strong>Reski Setiawan</strong>, Software Developer dan Web Developer asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Saya berfokus membangun aplikasi web modern, aplikasi Android, eksperimen perangkat keras AI, dan fondasi keamanan siber.</p>
+          <p class="detail-lead">Saya <strong>Reski Setiawan</strong>, Software Developer dan Web Developer dari Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak). Pekerjaan saya berfokus pada aplikasi web, aplikasi Android dengan Flutter dan Rust DSP, perangkat keras ESP32-S3, serta dasar keamanan siber.</p>
         </header>
         <figure class="author-profile-figure" style="margin: 0 0 2rem 0;">
           <img src="${SITE_URL}/images/og-image.png" alt="Reski Setiawan – Software Developer &amp; Web Developer" title="Reski Setiawan" width="1200" height="630" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
@@ -260,8 +261,8 @@ function generatePages() {
           <article class="detail-main-col">
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>01. Siapa Saya &amp; Mengapa Saya Tertarik pada Teknologi</h2>
-              <p>Saya adalah seorang pelajar dan pengembang perangkat lunak dari Jawa Barat, Indonesia. Sejak pertama kali mengenal komputer, saya selalu terpesona pada bagaimana barisan kode instruksi yang logis dapat diterjemahkan menjadi antarmuka interaktif yang membantu ribuan orang menyelesaikan tugas sehari-hari.</p>
-              <p>Saya tertarik pada bagaimana teknologi dapat digunakan untuk menyelesaikan masalah nyata. Bukan sekadar mengejar tren visual yang cepat usang, melainkan merancang sistem yang cepat dimuat, mudah dipahami navigasinya, dan memiliki struktur kode yang bersih.</p>
+              <p>Saya adalah pelajar dan pengembang perangkat lunak dari Jawa Barat, Indonesia. Ketertarikan saya berawal dari melihat bagaimana barisan kode logis dapat diwujudkan menjadi antarmuka interaktif dan perangkat fisik yang bisa langsung digunakan.</p>
+              <p>Saya tertarik pada perangkat lunak yang benar-benar memecahkan masalah harian. Fokus saya ada pada kecepatan muat halaman, navigasi yang jelas, dan kode yang tetap mudah dirawat saat fitur bertambah.</p>
               <p><strong>Filosofi Saya:</strong> Produk digital terbaik adalah produk yang benar-benar dipakai dan memberi kemudahan bagi penggunanya. Setiap proyek yang saya kerjakan selalu berawal dari pertanyaan: <em>&quot;Masalah apa yang sedang ingin diselesaikan?&quot;</em></p>
             </section>
 
@@ -270,7 +271,7 @@ function generatePages() {
               <p>Saat ini waktu saya di luar jam sekolah dihabiskan untuk mengembangkan dan memelihara empat inisiatif utama:</p>
               <div style="margin-top: 1rem;">
                 <h3>1. <a href="/proyek/omnisphere">OmniSphere ↗</a></h3>
-                <p>Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.</p>
+                <p>Aplikasi pemutar musik Android buatan sendiri dengan antarmuka Flutter, pipeline audio Media3/Kotlin, dan mesin pemrosesan audio Rust DSP (JNI).</p>
               </div>
               <div style="margin-top: 1rem;">
                 <h3>2. <a href="/proyek/lifehub-ai">LifeHub AI Workspace ↗</a></h3>
@@ -278,22 +279,22 @@ function generatePages() {
               </div>
               <div style="margin-top: 1rem;">
                 <h3>3. <a href="/proyek/aleksa-robot-ai">ALEKSA, Robot Asisten Suara AI ↗</a></h3>
-                <p>Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.</p>
+                <p>Robot asisten suara AI berbasis ESP32-S3-N16R8 dengan dukungan board layar ILI9341 kustom, perbaikan I2S MAX98357A, dan pemutar radio MP3 berbasis PSRAM di atas basis XiaoZhi v2.6.0.</p>
               </div>
               <div style="margin-top: 1rem;">
                 <h3>4. <a href="/proyek/nexus-ai-office">NEXUS AI OFFICE (NEXUS Kantor AI) ↗</a></h3>
-                <p>Sebuah proyek eksplorasi arsitektur konseptual yang meneliti bagaimana beberapa agen kecerdasan buatan dapat bekerja sama secara harmonis di dalam satu shared workspace virtual.</p>
+                <p>Sebuah proyek eksplorasi arsitektur konseptual yang meneliti bagaimana beberapa agen kecerdasan buatan dapat berbagi konteks kerja di dalam satu shared workspace virtual.</p>
               </div>
             </section>
 
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>03. Cara Saya Belajar &amp; Membagi Waktu</h2>
-              <p>Sebagai <strong>Siswa SMKN 1 Talaga — RPL</strong>, saya memadukan fondasi kurikulum Rekayasa Perangkat Lunak di sekolah (algoritma, logika pemrograman, pemodelan basis data, dan etika kerja) dengan praktik pengembangan perangkat lunak mandiri.</p>
+              <p>Sebagai <strong>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong>, saya memadukan dasar algoritma, logika pemrograman, dan pemodelan basis data dari sekolah dengan pengerjaan proyek perangkat lunak secara mandiri.</p>
               <p>Di luar jam sekolah, saya mengatur jadwal belajar mandiri secara teratur:</p>
               <ul>
-                <li><strong>Membaca Dokumentasi Asli:</strong> Membiasakan diri membaca dokumentasi resmi MDN Web Docs, React Docs, Tailwind CSS, dan Supabase daripada sekadar menyalin kode tanpa paham.</li>
-                <li><strong>Validasi Standar Industri:</strong> Menguji pemahaman melalui program sertifikasi berbobot (freeCodeCamp Responsive Web Design, Dicoding Dasar Pemrograman Web, Cisco Cybersecurity, Fortinet Network Security Expert).</li>
-                <li><strong>Membangun untuk Dipakai:</strong> Setiap konsep baru yang saya pelajari langsung saya aplikasikan pada fitur nyata di LifeHub AI atau proyek eksperimen IoT.</li>
+                <li><strong>Membaca Dokumentasi Resmi:</strong> Membiasakan diri merujuk dokumentasi MDN Web Docs, React, Flutter, ESP-IDF, dan Supabase agar memahami perilaku sistem hingga ke akar masalahnya.</li>
+                <li><strong>Menguji Pemahaman Lewat Sertifikasi:</strong> Mengikuti pelatihan dan ujian terverifikasi di freeCodeCamp (Responsive Web Design), Dicoding (Belajar Dasar AI), Cisco (Introduction to Cybersecurity), Fortinet (NSE 3 &amp; FortiGate 7.6), Google, SoloLearn, dan IBM SkillsBuild.</li>
+                <li><strong>Langsung Dipraktikkan di Proyek:</strong> Konsep baru yang saya pelajari langsung diterapkan pada fitur nyata di OmniSphere, LifeHub AI, atau firmware ESP32-S3 ALEKSA.</li>
               </ul>
             </section>
 
@@ -312,7 +313,7 @@ function generatePages() {
           <aside class="detail-sidebar-col">
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Identitas Resmi</h3>
-              <p><strong>Reski Setiawan</strong> – Siswa SMKN 1 Talaga — RPL</p>
+              <p><strong>Reski Setiawan</strong> – Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</p>
               <p>Software Developer &amp; Web Developer · Majalengka, Jawa Barat, Indonesia.</p>
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
@@ -321,7 +322,7 @@ function generatePages() {
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Halaman Terkait</h3>
-              <p><a href="/pendidikan">Baca ringkasan pendidikan SMKN 1 Talaga — RPL ↗</a></p>
+              <p><a href="/pendidikan">Baca ringkasan pendidikan SMKN 1 Talaga — Rekayasa Perangkat Lunak ↗</a></p>
               <p><a href="/perjalanan">Simak kronologi perjalanan belajar coding ↗</a></p>
               <p><a href="/blog/faq-reski-setiawan-pendidikan-proyek-keahlian">Buka FAQ Reski Setiawan ↗</a></p>
               <p><a href="/blog/siapa-reski-setiawan-profil-software-engineer-web-developer">Filosofi Rekayasa Perangkat Lunak ↗</a></p>
@@ -340,7 +341,7 @@ function generatePages() {
 
   writeRoute('/profil', {
     title: 'Profil Reski Setiawan – Software Developer & Web Developer',
-    description: 'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — RPL.',
+    description: 'Profil Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak.',
     path: '/profil',
     schema: profileSchema,
     contentHtml: aboutContent,
@@ -351,7 +352,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
-    description: 'Ringkasan latar belakang pendidikan Reski Setiawan (Siswa SMKN 1 Talaga — RPL) serta penerapannya dalam proyek pengembangan perangkat lunak.',
+    description: 'Ringkasan latar belakang pendidikan Reski Setiawan (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak) serta penerapannya dalam proyek pengembangan perangkat lunak.',
     author: {
       '@type': 'Person',
       '@id': `${SITE_URL}/#person`,
@@ -387,7 +388,7 @@ function generatePages() {
           <article class="detail-main-col">
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>01. Latar Belakang Pendidikan Saya</h2>
-              <p>Sebagai konteks pendukung di samping pengerjaan proyek perangkat lunak mandiri, saya menempuh pendidikan kejuruan di <strong>SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL)</strong> di Kabupaten Majalengka, Jawa Barat.</p>
+              <p>Sebagai konteks pendukung di samping pengerjaan proyek perangkat lunak mandiri, saya menempuh pendidikan kejuruan sebagai <strong>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong> di Kabupaten Majalengka, Jawa Barat.</p>
               <p>Keputusan saya untuk menempuh jalur vokasi berakar dari ketertarikan sejak dini terhadap dunia komputasi. Saya menyadari bahwa saya belajar paling efektif ketika teori langsung diterapkan ke dalam praktik. Di SMK, saya mendapatkan lingkungan yang mendorong pemecahan masalah teknis, logika algoritma terstruktur, serta kebiasaan menulis kode dengan disiplin.</p>
               <p><strong>Fokus Utama Vokasi:</strong> Pembelajaran tidak hanya ditujukan untuk menghafal sintaks, melainkan melatih cara berpikir komputasional (<em>computational thinking</em>)—bagaimana membedah masalah besar menjadi modul-modul kecil yang dapat diselesaikan oleh mesin.</p>
             </section>
@@ -460,7 +461,7 @@ function generatePages() {
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
               <h3>Identitas Pendidikan</h3>
               <p><strong>SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong></p>
-              <p>Status: <strong>Siswa SMKN 1 Talaga — RPL</strong>.</p>
+              <p>Status: <strong>Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak</strong>.</p>
               <p>Lokasi: Talaga, Majalengka, Jawa Barat.</p>
             </div>
             <div class="detail-side-card" style="margin-bottom: 1.5rem;">
@@ -489,7 +490,7 @@ function generatePages() {
 
   writeRoute('/pendidikan', {
     title: 'Pendidikan & Studi Rekayasa Perangkat Lunak – Reski Setiawan',
-    description: 'Ringkasan latar belakang pendidikan Reski Setiawan (Siswa SMKN 1 Talaga — RPL) serta penerapannya dalam proyek pengembangan perangkat lunak.',
+    description: 'Ringkasan latar belakang pendidikan Reski Setiawan (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak) serta penerapannya dalam proyek pengembangan perangkat lunak.',
     path: '/pendidikan',
     schema: eduSchema,
     contentHtml: eduContent,
@@ -720,17 +721,93 @@ function generatePages() {
                 <h2>Ringkasan Proyek</h2>
                 <p>${escapeHtml(p.summary)}</p>
               </section>
+              ${p.architecture && p.architecture.length > 0 ? `
+              <section>
+                <h2>Arsitektur &amp; Alur Teknologi</h2>
+                ${p.architecture.map((layer) => `
+                  <div>
+                    <h3>${escapeHtml(layer.layer)}</h3>
+                    <p>${escapeHtml(layer.detail)}</p>
+                  </div>
+                `).join('')}
+              </section>
+              ` : ''}
+              ${p.baseVsCustom ? `
+              <section>
+                <h2>Basis XiaoZhi vs Modifikasi ALEKSA</h2>
+                <h3>${escapeHtml(p.baseVsCustom.baseTitle)}</h3>
+                <ul>
+                  ${p.baseVsCustom.baseItems.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                </ul>
+                <h3>${escapeHtml(p.baseVsCustom.customTitle)}</h3>
+                <ul>
+                  ${p.baseVsCustom.customItems.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              ${p.hardwareStack && p.hardwareStack.length > 0 ? `
+              <section>
+                <h2>Perangkat Keras &amp; Arsitektur Firmware</h2>
+                <ul>
+                  ${p.hardwareStack.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
               ${p.features && p.features.length > 0 ? `
               <section>
-                <h2>Fitur Unggulan</h2>
+                <h2>Fitur Utama yang Tersedia</h2>
                 <ul>
-                  ${p.features.slice(0, 6).map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+                  ${p.features.map((f) => `<li>${escapeHtml(f)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              ${p.slug === 'omnisphere' && omnisphereConfig.screenshots.length > 0 ? `
+              <section>
+                <h2>Galeri Tangkapan Layar (3 Foto Asli)</h2>
+                <div>
+                  ${omnisphereConfig.screenshots.map((shot) => `
+                    <figure style="margin: 0 0 1.5rem 0;">
+                      <picture>
+                        <source srcset="${SITE_URL}${shot.src}" type="image/webp" />
+                        <img src="${SITE_URL}${shot.fallbackSrc || shot.src}" alt="${escapeHtml(shot.altId)}" width="${shot.width}" height="${shot.height}" loading="lazy" style="max-width: 320px; width: 100%; height: auto; border-radius: 12px; display: block;" />
+                      </picture>
+                      <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.4rem;"><strong>${escapeHtml(shot.titleId)}</strong> — ${escapeHtml(shot.captionId)}</figcaption>
+                    </figure>
+                  `).join('')}
+                </div>
+              </section>
+              <section>
+                <h2>Video Demonstrasi</h2>
+                <figure style="margin: 0 0 1.5rem 0;">
+                  <video controls preload="metadata" playsinline poster="${SITE_URL}${omnisphereConfig.demoVideoPoster}" width="${omnisphereConfig.demoVideoWidth}" height="${omnisphereConfig.demoVideoHeight}" style="max-width: 340px; width: 100%; height: auto; border-radius: 14px; display: block;">
+                    <source src="${SITE_URL}${omnisphereConfig.demoVideoUrl}" type="video/mp4" />
+                  </video>
+                  <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.4rem;">${escapeHtml(omnisphereConfig.demoVideoCaptionId)}</figcaption>
+                </figure>
+              </section>
+              ` : ''}
+              ${p.challenges && p.challenges.length > 0 ? `
+              <section>
+                <h2>Tantangan Teknis &amp; Penyelesaian</h2>
+                <ul>
+                  ${p.challenges.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              ${p.implementationStatus ? `
+              <section>
+                <h2>Tingkat Implementasi &amp; Pengujian</h2>
+                <ul>
+                  <li><strong>Sudah Diimplementasikan:</strong> ${escapeHtml(p.implementationStatus.implemented.join(' '))}</li>
+                  <li><strong>Sudah Diuji:</strong> ${escapeHtml(p.implementationStatus.tested.join(' '))}</li>
+                  <li><strong>Masih Dalam Pengembangan:</strong> ${escapeHtml(p.implementationStatus.inDevelopment.join(' '))}</li>
+                  <li><strong>Belum Diuji Menyeluruh / Catatan:</strong> ${escapeHtml(p.implementationStatus.notFullyTested.join(' '))}</li>
                 </ul>
               </section>
               ` : ''}
               ${p.provenRole ? `
               <section>
-                <h2>Peran &amp; Rekayasa</h2>
+                <h2>Kontribusi Saya &amp; Rekayasa</h2>
                 <p>${escapeHtml(p.provenRole)}</p>
               </section>
               ` : ''}
@@ -996,7 +1073,7 @@ function generatePages() {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'Kumpulan Artikel & Studi Kasus Reski Setiawan',
-    description: 'Dokumentasi pengembangan perangkat lunak, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, eksperimen mikrokontroler IoT, keamanan siber, dan praktik Rekayasa Perangkat Lunak (RPL).',
+    description: 'Dokumentasi pengembangan perangkat lunak, studi kasus LifeHub AI, arsitektur NEXUS AI OFFICE, eksperimen mikrokontroler IoT, keamanan siber, dan praktik Rekayasa Perangkat Lunak.',
     url: `${SITE_URL}/blog`,
     author: {
       '@type': 'Person',
@@ -1006,7 +1083,7 @@ function generatePages() {
       affiliation: {
         '@type': 'EducationalOrganization',
         name: 'SMKN 1 Talaga',
-        department: 'Rekayasa Perangkat Lunak (RPL)',
+        department: 'Rekayasa Perangkat Lunak',
       },
     },
     mainEntity: {
@@ -1144,7 +1221,7 @@ function generatePages() {
               <footer class="article-bottom-bio" style="margin-top: 3rem; padding: 1.5rem; background: rgba(0,0,0,0.02); border-radius: 8px;">
                 <h2>Ditulis oleh <a href="${SITE_URL}/profil">Reski Setiawan</a></h2>
                 <p>
-                  <a href="${SITE_URL}/">Software Developer &amp; Web Developer</a> asal Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — RPL). Pengembang OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Pelajari lebih lanjut di <a href="${SITE_URL}/profil">profil lengkap</a> atau jelajahi <a href="${SITE_URL}/proyek">katalog karya</a>.
+                  <a href="${SITE_URL}/">Software Developer &amp; Web Developer</a> dari Majalengka, Jawa Barat (Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak). Pengembang OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot AI ALEKSA. Pelajari lebih lanjut di <a href="${SITE_URL}/profil">profil lengkap</a> atau jelajahi <a href="${SITE_URL}/proyek">katalog karya</a>.
                 </p>
               </footer>
               <aside class="article-related-section" aria-label="Artikel terkait" style="margin-top: 3rem;">

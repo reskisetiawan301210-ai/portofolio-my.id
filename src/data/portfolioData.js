@@ -10,13 +10,13 @@ export const aboutData = {
   name: 'Reski Setiawan',
   role: 'Software Developer & Web Developer',
   location: 'Jawa Barat, Indonesia',
-  p1: 'Halo, saya Reski Setiawan, Software Developer dan Web Developer asal Majalengka, Jawa Barat. Saya mengembangkan aplikasi Android OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan eksperimen perangkat keras AI ALEKSA.',
-  p2: 'Fokus utama saya adalah rekayasa web modern, aplikasi Android Flutter, sistem tertanam ESP32-S3, dan fondasi keamanan siber. Sebagai latar belakang pendukung, saya merupakan Siswa SMKN 1 Talaga — RPL.',
+  p1: 'Saya Reski Setiawan, Software Developer dan Web Developer dari Majalengka, Jawa Barat. Saya mengembangkan aplikasi pemutar musik Android OmniSphere, AURA GLOBAL Web Studio, LifeHub AI, dan robot asisten suara AI ALEKSA.',
+  p2: 'Fokus kerja saya berada pada pengembangan web, aplikasi Android dengan Flutter dan modul native Kotlin/Rust, sistem tertanam ESP32-S3, serta dasar keamanan siber. Sebagai latar belakang pendukung, saya merupakan Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak.',
   currentFocus: [
-    'Pengembangan aplikasi Android OmniSphere (Flutter) dan antarmuka web modern',
-    'Pengembangan dan pemeliharaan platform mandiri LifeHub AI serta AURA GLOBAL Web Studio',
-    'Eksperimen perangkat keras AI ALEKSA (ESP32-S3) dan riset multi-agent NEXUS AI OFFICE',
-    'Memperkuat fondasi teknis di bidang web, AI, dan keamanan siber (Siswa SMKN 1 Talaga — RPL)',
+    'Pengembangan aplikasi Android OmniSphere (Flutter, Kotlin/Media3, dan Rust Audio DSP)',
+    'Pengelolaan platform mandiri LifeHub AI serta layanan pembuatan website AURA GLOBAL Web Studio',
+    'Pengembangan hardware & firmware kustom ALEKSA (ESP32-S3 berbasis XiaoZhi) serta riset NEXUS AI OFFICE',
+    'Memperdalam praktik rekayasa web, sistem tertanam, dan keamanan siber sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak',
   ],
 }
 
@@ -234,7 +234,7 @@ export const experienceData = [
     summary:
       'AURA GLOBAL Web Studio adalah inisiatif mandiri yang saya jalankan untuk membantu bisnis lokal, UMKM, dan personal branding membangun website profesional berkinerja tinggi.',
     provenRole:
-      'Saya merancang arsitektur website, menyusun strategi SEO teknis lokal, dan mengoptimalkan performa halaman hingga mencapai skor PageSpeed optimal.',
+      'Saya membangun antarmuka React dan Tailwind CSS, menata struktur SEO teknis lokal, dan mengoptimalkan ukuran bundel serta aset gambar WebP.',
     scope: [
       'Pengembangan website responsif dengan React, Tailwind CSS, dan Vite',
       'Optimasi SEO teknis, metadata Schema.org, dan integrasi Google Maps/Search Console',
@@ -276,11 +276,11 @@ export const experienceData = [
     status: 'Dalam Pengembangan (20+ Fitur)',
     tag: '03',
     oneLiner:
-      'Platform ruang kerja multi-agent AI yang sedang aktif dikembangkan dengan peta jalan 20+ fitur otomatisasi alur kerja cerdas.',
+      'Eksplorasi ruang kerja multi-agent AI untuk membagi tugas riset, koding, dan peninjauan melalui papan konteks bersama.',
     shortDesc:
-      'Platform ruang kerja multi-agent AI yang sedang aktif dikembangkan dengan peta jalan 20+ fitur otomatisasi alur kerja cerdas.',
+      'Eksplorasi ruang kerja multi-agent AI untuk membagi tugas riset, koding, dan peninjauan melalui papan konteks bersama.',
     summary:
-      'NEXUS AI OFFICE adalah inisiatif platform cerdas yang sedang dalam tahap pengembangan aktif oleh saya. Dirancang untuk menghadirkan lebih dari 20 fitur fungsional yang memungkinkan multi-agent AI berkoordinasi dalam menyelesaikan riset, koding, dan manajemen konteks.',
+      'NEXUS AI OFFICE adalah proyek eksplorasi arsitektur ruang kerja multi-agent yang sedang saya kembangkan untuk memetakan koordinasi antar agen AI dalam satu antarmuka pantau.',
     provenRole:
       'Saya merancang arsitektur koordinasi multi-agent, memetakan spesifikasi 20+ fitur produktivitas, serta membangun prototipe antarmuka workspace terpadu.',
     scope: [
@@ -294,25 +294,25 @@ export const experienceData = [
   },
 ]
 
-// PENDIDIKAN (Konteks pendukung singkat — SMKN 1 Talaga — RPL)
+// PENDIDIKAN (Konteks pendukung singkat — SMKN 1 Talaga — Rekayasa Perangkat Lunak)
 export const educationData = {
   institution: 'SMKN 1 Talaga',
-  program: 'Rekayasa Perangkat Lunak (RPL)',
-  degree: 'Siswa SMKN 1 Talaga — RPL',
+  program: 'Rekayasa Perangkat Lunak',
+  degree: 'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak',
   period: 'SMKN 1 Talaga — Rekayasa Perangkat Lunak',
   location: 'Majalengka, Jawa Barat, Indonesia',
   oneLiner:
-    'Siswa SMKN 1 Talaga — RPL (Rekayasa Perangkat Lunak) yang memadukan fondasi kejuruan dengan praktik pengembangan perangkat lunak mandiri.',
+    'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak yang memadukan fondasi sekolah kejuruan dengan pengembangan aplikasi nyata.',
   shortDesc:
-    'Siswa SMKN 1 Talaga — RPL (Rekayasa Perangkat Lunak) dengan fokus pada praktik pengembangan web, aplikasi Android, dan perangkat keras tertanam.',
+    'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak dengan fokus praktik pada web, aplikasi Android, dan perangkat keras tertanam.',
   detail:
-    'Saya menempuh pendidikan kejuruan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL), Jawa Barat, sambil aktif membangun proyek perangkat lunak nyata.',
+    'Saya menempuh pendidikan kejuruan sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak di Jawa Barat sambil mengerjakan proyek perangkat lunak mandiri.',
   summary:
-    'Saya menempuh pendidikan kejuruan di SMKN 1 Talaga — Rekayasa Perangkat Lunak (RPL), Jawa Barat, sambil aktif membangun proyek perangkat lunak nyata.',
+    'Saya menempuh pendidikan kejuruan sebagai Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak di Jawa Barat sambil mengerjakan proyek perangkat lunak mandiri.',
   badge: 'PENDIDIKAN KEJURUAN',
-  status: 'Siswa SMKN 1 Talaga — RPL',
+  status: 'Siswa SMKN 1 Talaga — Rekayasa Perangkat Lunak',
   provenRole:
-    'Memadukan fondasi algoritma, basis data, dan pemrograman web dari kurikulum RPL dengan pengembangan produk nyata.',
+    'Memadukan dasar algoritma, basis data, dan pemrograman web dari jurusan Rekayasa Perangkat Lunak dengan pengerjaan proyek mandiri.',
   scope: [
     'Fondasi logika pemrograman dan algoritma komputer',
     'Pemrograman web dasar (HTML, CSS, JavaScript)',
@@ -336,53 +336,132 @@ export const projectsData = [
     title: 'OmniSphere',
     titleEn: 'OmniSphere',
     oneLiner:
-      'Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.',
+      'Aplikasi pemutar musik Android buatan sendiri dengan antarmuka Flutter, pipeline audio Media3/Kotlin, dan mesin pemrosesan audio DSP berbahasa Rust.',
     oneLinerEn:
-      'Flutter-based Android music player app with synced lyrics, a Liquid Glass interface, and a music poster studio.',
+      'Independently built Android music player combining a Flutter UI, custom Media3/Kotlin audio pipeline, and an in-process Rust DSP engine.',
     shortDesc:
-      'Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.',
+      'Aplikasi pemutar musik Android buatan sendiri dengan Flutter, Android Media3/Kotlin, Rust Audio DSP (JNI), lirik sinkron, Liquid Glass, dan Studio Poster Musik.',
     shortDescEn:
-      'Flutter-based Android music player app with synced lyrics, a Liquid Glass interface, and a music poster studio.',
+      'Independently built Android music player with Flutter, Android Media3/Kotlin, Rust Audio DSP (JNI), synced lyrics, Liquid Glass UI, and Music Poster Studio.',
     summary:
-      'OmniSphere adalah aplikasi pemutar musik Android berbasis Flutter yang saya kembangkan secara mandiri dengan fokus pada kelancaran perpindahan lagu, sampul album tajam, lirik sinkron otomatis, tampilan Liquid Glass, dan fitur kreatif Studio Poster Musik.',
+      'OmniSphere adalah aplikasi pemutar musik Android yang saya bangun dan uji sendiri (saat ini mencapai versi v1.3.1, build 23). Proyek ini berangkat dari kebutuhan memiliki pemutar musik yang perpindahan lagunya cepat, liriknya tidak mudah meleset, punya kontrol audio lebih dalam daripada efek bawaan Android, serta tetap nyaman dipakai baik untuk streaming maupun koleksi file audio lokal. Ini adalah aplikasi nyata yang sudah dibangun menjadi APK ARM64, diverifikasi lewat tes otomatis, dan direkam langsung pada perangkat Android fisik, bukan sekadar konsep atau mockup antarmuka.',
     summaryEn:
-      'OmniSphere is a Flutter-based Android music player app I independently engineered with a focus on instant track switching, sharp album artwork, automatic synced lyrics, a Liquid Glass interface, and a creative Music Poster Studio.',
+      'OmniSphere is an Android music player I built and tested independently (currently v1.3.1, build 23). It addresses slow track switching, out-of-sync lyrics, and limited stock Android audio controls by uniting streaming and local library playback in one app. It is a working ARM64 Android application verified through automated tests and real-device capture, not a static concept or UI mockup.',
     provenRole:
-      'Solo Developer — merancang antarmuka Flutter, arsitektur pemutar audio (just_audio & Media3), sistem lirik multi-sumber, Studio Poster Musik, serta integrasi modul native Android (Kotlin/Java).',
+      'Saya mengerjakan keseluruhan aplikasi secara mandiri: desain antarmuka Flutter dan shader GLSL Liquid Glass, modifikasi fork just_audio_omni untuk menyisipkan AudioProcessor ke Media3/ExoPlayer, jembatan JNI Kotlin-ke-Rust, crate Rust DSP (libomnisphere_dsp.so), modul native Android (Omni Island, widget, segmentasi subjek poster, pemindai media lokal), hingga pengujian otomatis dan pengujian di perangkat fisik.',
     provenRoleEn:
-      'Solo Developer — designed the Flutter interface, audio playback architecture (just_audio & Media3), multi-source lyrics engine, Music Poster Studio, and native Android (Kotlin/Java) integrations.',
+      'Solo developer responsible for the entire stack: Flutter UI and custom GLSL Liquid Glass shaders, a custom just_audio_omni fork injecting an AudioProcessor into Media3/ExoPlayer, the Kotlin-to-Rust JNI bridge, the Rust DSP crate (libomnisphere_dsp.so), native Android services (Omni Island, home widgets, subject segmentation, local media scanner), and automated plus on-device testing.',
+    architecture: [
+      {
+        layer: 'Antarmuka & State (Flutter / Dart)',
+        detail:
+          'Menangani navigasi 4 tab (Beranda, Cari, Pustaka, Kamu), shader fragment GLSL kustom untuk efek Liquid Glass, sistem token warna terpusat (OmniColorTokens) yang memisahkan mode warna otomatis dari sampul lagu dengan mode preset manual terkunci, serta isolasi pembaruan posisi pemutaran lewat ValueNotifier agar tick audio tidak membangun ulang seluruh pohon widget.',
+      },
+      {
+        layer: 'Pipeline Pemutaran & Integrasi Native Android (Kotlin / Java / Media3)',
+        detail:
+          'Menggunakan fork lokal just_audio_omni dengan OmniAudioProcessorHook.java agar OmniDspAudioProcessor.kt dapat menyadap aliran PCM 16-bit langsung dari Android Media3/ExoPlayer. Di sisi jaringan dan cache, OmniAudioCacheManager.kt mengelola SimpleCache 512 MB LRU + proxy loopback lokal + prefetch antrean. Modul Kotlin native terpisah juga menangani FloatingIslandService (Omni Island), OmniMusicWidgetProvider, OmniModnetSegmenter, OmniPosterVideoExporter, OmniLocalMediaScanner, OmniAudioTagEditor, dan LockScreenLyricsActivity.',
+      },
+      {
+        layer: 'Mesin Audio DSP Native (Rust + JNI)',
+        detail:
+          'Crate native/omnisphere_dsp dikompilasi menjadi pustaka libomnisphere_dsp.so (arm64-v8a, 16 KB page-aligned) dan terhubung via jni 0.21.1. Buffer PCM 16-bit diteruskan langsung lewat DirectByteBuffer zero-copy tanpa salin scratch buffer, dengan pengaman std::panic::catch_unwind di setiap fungsi ekspor JNI dan fallback otomatis ke Kotlin bila native DSP tidak aktif. Di dalamnya berjalan Parametric Biquad EQ 10-band, Bauer/Meier binaural crossfeed, pelebaran stereo M/S & Haas delay, soft-clip lookahead limiter, peredam vokal karaoke, FFT 1024-titik 32 pita, serta analisis akor/nada dasar/BPM live.',
+      },
+    ],
+    architectureEn: [
+      {
+        layer: 'UI & State Layer (Flutter / Dart)',
+        detail:
+          'Drives the 4-tab layout, custom GLSL fragment shaders for Liquid Glass surfaces, centralized OmniColorTokens separating automatic cover-derived palettes from locked manual presets, and isolated ValueNotifier playback position updates so playback ticks do not rebuild the full widget tree.',
+      },
+      {
+        layer: 'Playback Pipeline & Android Native Integrations (Kotlin / Java / Media3)',
+        detail:
+          'Uses a local just_audio_omni fork with OmniAudioProcessorHook.java to attach OmniDspAudioProcessor.kt directly to Android Media3/ExoPlayer 16-bit PCM output, paired with OmniAudioCacheManager.kt (512 MB LRU SimpleCache, local loopback proxy, and prefetching). Dedicated Kotlin modules power FloatingIslandService (Omni Island), home widgets, on-device subject segmentation, video poster export, local audio scanning/tag editing, and lock-screen lyrics.',
+      },
+      {
+        layer: 'Native Audio DSP Engine (Rust + JNI)',
+        detail:
+          'The native/omnisphere_dsp crate compiles to a 16 KB page-aligned arm64-v8a shared library (libomnisphere_dsp.so) bound via jni 0.21.1. Media3 passes 16-bit PCM via a zero-copy DirectByteBuffer fast path guarded by std::panic::catch_unwind across the JNI boundary (with automatic Kotlin fallback). Modules include a 10-band parametric biquad EQ, Bauer/Meier binaural crossfeed, M/S stereo width and Haas delay, soft-clip lookahead limiter, vocal attenuation karaoke mode, 1024-point 32-band FFT, and streaming chord/key/BPM analysis.',
+      },
+    ],
     features: [
-      'Pemutar musik Android dengan perpindahan lagu cepat, prefetch antrean, dan latar adaptif warna sampul',
-      'Lirik karaoke sinkron otomatis dari berbagai sumber publik gratis beserta tampilan lirik layar kunci',
-      'Antarmuka Liquid Glass transparan dengan dock melayang, mini player geser, dan mode hemat daya',
-      'Studio Poster Musik untuk membuat kartu lagu di atas foto, video, atau Foto Live (Motion Photo)',
-      'Statistik Jejak Dengarmu, streak harian, serta Kilas Balik (Recap) bulanan dan tahunan',
-      'Ekualiser 5-band, unduhan audio offline, dan widget layar beranda Android dalam 4 ukuran',
+      'Pemutar musik online & pustaka audio lokal dengan cache disk Media3 512 MB, prefetch antrean, pengatur kecepatan/A-B loop, dan editor tag lokal',
+      'Equalizer 10-band + Rust JNI DSP in-process (Preamp, kalibrasi AutoEQ headphone/IEM, Haas delay, crossfeed binaural, limiter/soft-clip, mode karaoke) lengkap dengan Signal Path Inspector langsung di layar pemutar',
+      'Sinkronisasi lirik multi-sumber dengan validasi artis dan durasi, parser LRC multi-timestamp, penggeser offset manual (+/- detik), lirik layar kunci, dan mode interlinear dua bahasa',
+      'Antarmuka Liquid Glass berbasis shader GLSL kustom, mode tema Otomatis (warna sampul) vs Manual terkunci, OLED Ambient Standby, dan Mode Kemudi bebas-pandang',
+      'Omni Island (kapsul kontrol melayang native Android), widget layar beranda Android, serta Studio Poster Foto & Video Poster reaktif ketukan berbasis FFT32 Rust',
+      'Statistik aktivitas mendengarkan (heatmap 24 jam, streak harian, Recap), sleep timer, alarm musik, smart playlist, dan impor/ekspor playlist (.m3u8/.pls/.csv)',
     ],
     featuresEn: [
-      'Android music player with instant track switching, queue prefetching, and cover-adaptive backdrops',
-      'Automatic synced karaoke lyrics from multiple free public sources plus lock-screen lyrics support',
-      'Translucent Liquid Glass UI with a floating dock, swipeable mini player, and power-saver mode',
-      'Music Poster Studio to compose song cards over photos, videos, or Live Photos (Motion Photo)',
-      'Listening stats, daily streak tracking, and monthly/yearly Recap summaries',
-      '5-band equalizer, offline audio downloads, and 4 native Android home screen widget sizes',
+      'Online streaming and local audio library playback backed by a 512 MB Media3 disk cache, queue prefetching, speed/A-B loop controls, and local tag editing',
+      '10-band equalizer and in-process Rust JNI DSP (preamp, headphone/IEM AutoEQ profiles, Haas delay, binaural crossfeed, soft-clip limiter, karaoke vocal reducer) with a live Signal Path Inspector',
+      'Multi-source synced lyrics with artist/duration validation, multi-timestamp LRC parsing, manual time-offset slider, lock-screen lyrics, and dual-language interlinear view',
+      'Custom GLSL Liquid Glass interface, Automatic cover-art palette vs locked Manual theme presets, OLED Ambient Standby, and Eyes-Free driving gesture mode',
+      'Omni Island native Android floating capsule, home screen widgets, and a 9:16 Music Poster & beat-reactive Video Poster Studio powered by Rust FFT32 envelopes',
+      'Listening activity insights (24-hour heatmap, daily streaks, Recap), sleep timer, music alarm, rule-based smart playlists, and .m3u8/.pls/.csv playlist import/export',
     ],
+    challenges: [
+      'Menjaga pemrosesan audio Rust aman dan ringan di Android: awal integrasi berisiko overhead salin buffer PCM dan crash lintas JNI. Diselesaikan dengan jalur zero-copy DirectByteBuffer dari Media3, guard catch_unwind di seluruh simbol JNI, active-band bitmask pada biquad EQ, dan tabel twiddle FFT pra-hitung sehingga waktu proses benchmark host turun dari 0,3902 ms/buf menjadi 0,1977 ms/buf (10 band aktif).',
+      'Mencegah lirik dan sumber audio tertukar: fallback pencarian tanpa validasi sempat memutar audio berbeda atau memuat lirik versi durasi lain. Diselesaikan dengan menambahkan MetadataValidator (skor judul, artis, durasi) serta kunci cache kanonis berbasis ID sumber.',
+      'Menghilangkan warna terkunci gelap saat ganti tema dan rebuild berlebih saat lagu berputar: diselesaikan dengan memindahkan seluruh layar ke token tema terpusat OmniColorTokens (mode Automatic vs Manual) dan memisahkan positionNotifier dari state global.',
+    ],
+    challengesEn: [
+      'Keeping Rust audio DSP fast and crash-safe over JNI: solved by passing Media3 PCM through a zero-copy DirectByteBuffer fast path, wrapping every JNI entrypoint in std::panic::catch_unwind with Kotlin fallback, skipping flat 0 dB biquad bands via an active-band bitmask, and precomputing FFT twiddle tables (host benchmark dropped from 0.3902 ms/buf to 0.1977 ms/buf with all 10 bands active).',
+      'Preventing mismatched audio fallbacks and out-of-sync lyrics: solved with a strict MetadataValidator checking title, artist, and duration before accepting fallback streams or LRCLIB tracks, plus canonical source-prefixed cache keys.',
+      'Eliminating theme inconsistencies and excessive UI rebuilds during playback: solved by migrating screens to centralized OmniColorTokens (Automatic vs Manual modes) and isolating playback ticks inside a dedicated ValueNotifier.',
+    ],
+    implementationStatus: {
+      implemented: [
+        'Pemutar online & lokal, Media3 SimpleCache 512 MB, jalur audio zero-copy Media3 -> Kotlin -> Rust JNI DSP (libomnisphere_dsp.so), 10-band EQ, AutoEQ, Signal Path Inspector, lirik sinkron multi-sumber, Studio Poster Foto & Video reaktif, Liquid Glass shader, Omni Island, widget layar beranda, statistik mendengarkan, dan sleep timer.',
+      ],
+      tested: [
+        'Terverifikasi pada build v1.3.1 (build 23): cargo test --release 15/15 lulus, 86 berkas tes Flutter (369/369 kasus) lulus, flutter analyze 0 isu, verifikasi APK arm64-v8a 16 KB page-aligned (zipalign & apksigner), serta perekaman 32 screenshot dan 7 video fungsi nyata pada Vivo Y100 4G (Android 16).',
+      ],
+      inDevelopment: [
+        'Ekspansi fitur lanjutan di branch pengembangan aktif (Sesi Bareng 2.0 yang memerlukan server relay sinkronisasi eksternal, profil audio otomatis per perangkat, dan penyempurnaan editor tag/duplikat lokal).',
+      ],
+      notFullyTested: [
+        'Kompatibilitas lintas berbagai merek, versi Android lama, dan variasi chip audio di luar perangkat uji utama (Vivo Y100 4G) belum diuji secara menyeluruh untuk rilis publik massal.',
+      ],
+    },
+    implementationStatusEn: {
+      implemented: [
+        'Online and local playback, 512 MB Media3 SimpleCache, zero-copy Media3 -> Kotlin -> Rust JNI DSP pipeline (libomnisphere_dsp.so), 10-band EQ, AutoEQ, Signal Path Inspector, multi-source synced lyrics, Photo & beat-reactive Video Poster Studio, Liquid Glass shaders, Omni Island, home widgets, listening stats, and sleep timer.',
+      ],
+      tested: [
+        'Verified on build v1.3.1 (build 23): cargo test --release (15/15 passed), 86 Flutter test suites (369/369 passed), flutter analyze (0 issues), 16 KB page-aligned arm64-v8a APK signing/alignment checks, and live capture of 32 screenshots and 7 screen recordings on Vivo Y100 4G (Android 16).',
+      ],
+      inDevelopment: [
+        'Ongoing expansion work on the active development branch (Listen Together 2.0 requiring an external sync relay server, per-device auto-switching audio profiles, and local tag/duplicate management refinements).',
+      ],
+      notFullyTested: [
+        'Broad cross-device testing across older Android versions and diverse OEM audio stacks beyond the primary Vivo Y100 4G test device has not yet been completed for wide public release.',
+      ],
+    },
     scope: [
-      'Pengembangan antarmuka dan navigasi Flutter berkinerja halus untuk perangkat Android',
-      'Integrasi pemutar audio background just_audio/Media3, ekualiser 5-band, dan unduhan offline',
-      'Pengembangan sistem lirik sinkron otomatis, Studio Poster Musik, serta widget native Android',
+      'Arsitektur UI Flutter, shader GLSL Liquid Glass, dan token tema terpusat Automatic/Manual',
+      'Modifikasi fork just_audio_omni (Media3/ExoPlayer) + jembatan JNI ke mesin audio DSP Rust',
+      'Pengembangan modul native Android Kotlin (Omni Island, widget, pemindai media, Studio Poster)',
     ],
     scopeEn: [
-      'Smooth Flutter UI and tab navigation engineering optimized for Android devices',
-      'Background audio playback via just_audio/Media3, 5-band equalizer, and offline downloads',
-      'Automatic synced lyrics engine, Music Poster Studio, and native Android home widgets',
+      'Flutter UI architecture, custom GLSL Liquid Glass shaders, and centralized Automatic/Manual theme tokens',
+      'Custom just_audio_omni (Media3/ExoPlayer) fork plus Kotlin-to-Rust JNI audio DSP pipeline',
+      'Native Android Kotlin modules (Omni Island, home widgets, local media scanner, Poster Studio)',
     ],
-    status: 'Real Project · Android',
-    statusEn: 'Real Project · Android',
-    tags: ['Flutter', 'Android', 'Musik', 'Real Project'],
-    tagsEn: ['Flutter', 'Android', 'Music', 'Real Project'],
-    tech: 'Flutter · Dart · Android (Kotlin/Java) · just_audio · Media3',
-    techList: ['Flutter', 'Dart', 'Android (Kotlin/Java)', 'just_audio', 'Media3'],
+    status: 'Real Project · Android (v1.3.1)',
+    statusEn: 'Real Project · Android (v1.3.1)',
+    tags: ['Flutter', 'Rust DSP', 'Kotlin/JNI', 'Media3', 'Android'],
+    tagsEn: ['Flutter', 'Rust DSP', 'Kotlin/JNI', 'Media3', 'Android'],
+    tech: 'Flutter · Dart · Rust (JNI Audio DSP) · Kotlin/Java · Android Media3 / ExoPlayer',
+    techList: [
+      'Flutter & Dart',
+      'Rust Audio DSP (JNI)',
+      'Kotlin & Java (Android)',
+      'Android Media3 / ExoPlayer',
+      'GLSL Shaders',
+      'SQLite / Local Cache',
+    ],
     link: null,
     hasExternalLink: false,
     image: '/images/projects/omnisphere-home.webp',
@@ -410,30 +489,30 @@ export const projectsData = [
     title: 'AURA GLOBAL Web Studio',
     titleEn: 'AURA GLOBAL Web Studio',
     oneLiner:
-      'Platform web studio modern untuk layanan pembuatan website bisnis, UMKM, dan profil profesional dengan performa optimal.',
+      'Situs layanan pembuatan website profil bisnis, UMKM, dan landing page yang fokus pada kecepatan muat dan struktur SEO rapi.',
     oneLinerEn:
-      'Modern web studio platform delivering fast, responsive business websites, SME landing pages, and professional profiles.',
+      'Web studio showcase for business, SME, and profile websites focused on fast loading and clean technical SEO.',
     shortDesc:
-      'Platform web studio modern untuk layanan pembuatan website bisnis, UMKM, dan profil profesional dengan performa optimal.',
+      'Situs layanan pembuatan website profil bisnis, UMKM, dan landing page yang fokus pada kecepatan muat dan struktur SEO rapi.',
     shortDescEn:
-      'Modern web studio platform delivering fast, responsive business websites, SME landing pages, and professional profiles.',
+      'Web studio showcase for business, SME, and profile websites focused on fast loading and clean technical SEO.',
     summary:
-      'AURA GLOBAL Web Studio adalah showcase layanan digital dan website agensi yang saya rancang dengan standar performa modern, tipografi bersih, dan arsitektur responsif.',
+      'AURA GLOBAL Web Studio adalah situs layanan pembuatan website yang saya bangun untuk menampilkan paket layanan, contoh struktur halaman, dan jalur pemesanan bagi pelaku usaha lokal maupun individu.',
     summaryEn:
-      'AURA GLOBAL Web Studio is a digital service showcase and agency website I engineered with modern web performance standards, clean typography, and responsive architecture.',
+      'AURA GLOBAL Web Studio is a web development service site I built to present service scopes, responsive layouts, and direct contact flows for local businesses and independent clients.',
     provenRole:
-      'Saya merancang seluruh antarmuka web, menerapkan optimasi performa gambar WebP, menyusun struktur data terstruktur Schema.org, dan mengintegrasikan form pemesanan.',
+      'Saya membangun antarmuka React dan Tailwind CSS, mengonversi aset ke format WebP, menyusun metadata Schema.org dan Open Graph, serta menyiapkan alur kontak calon klien.',
     provenRoleEn:
-      'I designed the full web interface, implemented WebP image performance optimization, structured Schema.org metadata, and integrated client inquiry flows.',
+      'I built the React and Tailwind CSS frontend, converted visual assets to WebP, structured Schema.org and Open Graph metadata, and wired the client inquiry flow.',
     scope: [
-      'Perancangan antarmuka agensi digital yang responsif dan elegan',
-      'Optimasi performa muat halaman dengan skor Google PageSpeed 95+',
-      'Penerapan metadata Open Graph dan Schema.org untuk indexing optimal',
+      'Perancangan antarmuka katalog layanan web yang responsif di ponsel dan desktop',
+      'Optimasi ukuran bundel Vite serta kompresi aset gambar ke format WebP',
+      'Penerapan metadata Open Graph, canonical, dan Schema.org untuk pengindeksan mesin pencari',
     ],
     scopeEn: [
-      'Responsive and clean digital agency interface design',
-      'Page load optimization achieving 95+ Google PageSpeed scores',
-      'Open Graph and Schema.org structured metadata for search indexing',
+      'Responsive service showcase layout across mobile and desktop screens',
+      'Lightweight Vite bundling and WebP asset optimization',
+      'Open Graph, canonical, and Schema.org structured metadata for search indexing',
     ],
     status: 'Platform Live',
     statusEn: 'Live Platform',
@@ -530,9 +609,9 @@ export const projectsData = [
     shortDescEn:
       'Multi-agent AI collaborative workspace in active development, designed around a roadmap of 20+ intelligent workflow features.',
     summary:
-      'NEXUS AI OFFICE adalah proyek platform inovatif yang sedang saya kembangkan secara aktif. Platform ini diproyeksikan menghadirkan lebih dari 20 fitur cerdas yang menyatukan orkestrasi agent otonom, pembagian tugas simultan, dan ruang kerja kolaborasi terpadu.',
+      'NEXUS AI OFFICE adalah proyek eksplorasi arsitektur ruang kerja multi-agent yang sedang saya kembangkan. Fokus utamanya adalah memetakan bagaimana beberapa agen AI dapat berbagi konteks kerja dan membagi tugas secara terstruktur melalui satu antarmuka pantau.',
     summaryEn:
-      'NEXUS AI OFFICE is an active multi-agent workspace exploration designed to coordinate autonomous AI agents across a shared context pool with a roadmap of 20+ productivity workflows.',
+      'NEXUS AI OFFICE is an ongoing multi-agent workspace exploration focused on coordinating specialized AI agents around a shared context board and structured task handoffs.',
     provenRole:
       'Saya merancang spesifikasi sistem multi-node, menyusun arsitektur alur kerja 20+ fitur, dan membangun prototipe antarmuka visual ruang kerja cerdas.',
     provenRoleEn:
@@ -576,29 +655,128 @@ export const projectsData = [
     title: 'ALEKSA, Robot Asisten Suara AI',
     titleEn: 'ALEKSA, AI Voice Assistant Robot',
     oneLiner:
-      'Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.',
+      'Robot asisten suara AI berbasis ESP32-S3-N16R8 dengan layar TFT ILI9341 dan firmware kustom di atas ekosistem XiaoZhi (termasuk pemutar radio MP3 native & MCP tools).',
     oneLinerEn:
-      'AI voice assistant robot based on ESP32-S3 running on the Xiaozhi platform.',
+      'ESP32-S3-N16R8 AI voice assistant robot with an ILI9341 TFT display and custom firmware extensions built on XiaoZhi (including native MP3 web radio and MCP tools).',
     shortDesc:
-      'Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.',
+      'Robot asisten suara AI berbasis ESP32-S3-N16R8 dengan driver layar ILI9341 kustom, perbaikan I2S MAX98357A, dan pemutar radio MP3 PSRAM di atas basis XiaoZhi v2.6.0.',
     shortDescEn:
-      'AI voice assistant robot based on ESP32-S3 running on the Xiaozhi platform.',
+      'ESP32-S3-N16R8 AI voice assistant robot with custom ILI9341 board support, MAX98357A I2S fix, and PSRAM MP3 radio streaming built on XiaoZhi v2.6.0.',
     summary:
-      'ALEKSA adalah robot asisten suara AI berbasis mikrokontroler ESP32-S3 yang berjalan di platform Xiaozhi.',
+      'ALEKSA adalah robot asisten suara AI fisik berbasis mikrokontroler ESP32-S3-N16R8 yang saya rakit dan sesuaikan firmware-nya di atas ekosistem open-source XiaoZhi (v2.6.0). Alih-alih menggunakan firmware bawaan mentah, proyek ini menambahkan dukungan target board khusus untuk modul LCD TFT 2,4 inci ILI9341, pemetaan GPIO yang aman dari jalur Octal PSRAM, perbaikan output audio I2S dual-slot untuk amplifier MAX98357A, serta modul pemutar radio online & streaming MP3 berbasis perintah suara (MCP) pada varian Plus.',
     summaryEn:
-      'ALEKSA is an AI voice assistant robot powered by the ESP32-S3 microcontroller running on the Xiaozhi platform.',
-    provenRole: '',
-    provenRoleEn: '',
+      'ALEKSA is a physical AI voice assistant robot built on the ESP32-S3-N16R8 microcontroller by extending the open-source XiaoZhi (v2.6.0) ecosystem. Rather than running stock unmodified firmware, this build adds custom board targets for a 2.4-inch ILI9341 SPI TFT display, Octal PSRAM-safe GPIO mapping, dual-slot I2S audio compatibility for the MAX98357A amplifier, and a voice-controlled MP3 web radio module on the Plus variant.',
+    provenRole:
+      'Saya merakit rangkaian perangkat keras ESP32-S3 (layar ILI9341, mikrofon INMP441, amplifier MAX98357A, dan tombol kontrol), menelusuri bug layar putih akibat ketidakcocokan driver ST7789, menulis definisi board kustom (bread-compact-wifi-ili9341 Standard dan Plus), memperbaiki mode slot I2S amplifier, serta membangun modul RadioPlayer C++ berbasis minimp3 dan PSRAM yang terhubung ke server MCP.',
+    provenRoleEn:
+      'I assembled and wired the ESP32-S3 hardware (ILI9341 TFT, INMP441 mic, MAX98357A amp, and control button), diagnosed the blank white screen caused by the stock ST7789 driver mismatch, authored two custom board definitions (bread-compact-wifi-ili9341 Standard and Plus), fixed MAX98357A dual-slot I2S output, and built the C++ PSRAM-backed minimp3 RadioPlayer integrated with MCP voice tools.',
+    baseVsCustom: {
+      baseTitle: 'Bagian dari Basis Firmware XiaoZhi (xiaozhi-esp32 v2.6.0)',
+      baseItems: [
+        'Fondasi konektivitas Wi-Fi (WifiBoard), pairing/konfigurasi jaringan, dan protokol komunikasi WebSocket ke layanan AI suara XiaoZhi.',
+        'Mesin status percakapan suara bawaan (Starting, Listening, Speaking), rendering antarmuka dasar LVGL, serta kerangka kerja McpServer dan SingleLed/Button.',
+      ],
+      customTitle: 'Modifikasi, Integrasi & Kode yang Dikembangkan untuk ALEKSA',
+      customItems: [
+        'Dua target board baru di main/boards/ (bread-compact-wifi-ili9341 Standard dan bread-compact-wifi-ili9341-plus) beserta integrasi Kconfig/CMakeLists menggunakan driver resmi espressif/esp_lcd_ili9341 di bus SPI3 40 MHz (240x320 RGB565, urutan sub-piksel BGR, color inversion disesuaikan untuk panel non-IPS).',
+        'Pemetaan ulang seluruh pin GPIO layar (GPIO 21, 40, 41, 45, 47) dan audio simplex I2S (GPIO 4–7, 15, 16) agar benar-benar terisolasi dari pin Octal PSRAM internal ESP32-S3-N16R8 (GPIO 33–37).',
+        'Perbaikan output audio di audio_codec.cc & NoAudioCodecSimplex dengan mengaktifkan I2S_STD_SLOT_BOTH agar kompatibel dengan amplifier MAX98357A serta optimasi volume keluaran.',
+        'Pengembangan modul native RadioPlayer (radio_player.cc/.h + minimp3.h) pada varian Plus: streaming 11 stasiun radio Indonesia dan URL MP3 langsung, alokasi buffer scratch 16,6 KB dan PCM ke Octal PSRAM (MALLOC_CAP_SPIRAM), resampling dinamis ke 24 kHz lewat esp_ae_rate_cvt, downmix mono, jeda otomatis saat AI mendengarkan/berbicara, pembaruan layar thread-safe, 4 tool suara MCP (self.radio.play, stop, get_status, list_stations), serta integrasi LampController pada GPIO 18.',
+      ],
+    },
+    baseVsCustomEn: {
+      baseTitle: 'Inherited from XiaoZhi Base Firmware (xiaozhi-esp32 v2.6.0)',
+      baseItems: [
+        'Core Wi-Fi management (WifiBoard), network provisioning, and WebSocket voice communication with the XiaoZhi AI backend.',
+        'Voice interaction state machine (Starting, Listening, Speaking), LVGL display framework, and base McpServer/Button/LED abstractions.',
+      ],
+      customTitle: 'Custom Modifications & Code Built for ALEKSA',
+      customItems: [
+        'Added two custom board targets under main/boards/ (bread-compact-wifi-ili9341 Standard and bread-compact-wifi-ili9341-plus) wired into Kconfig/CMakeLists using espressif/esp_lcd_ili9341 over SPI3 at 40 MHz (240x320 RGB565 BGR with corrected color inversion for non-IPS V1.3 modules).',
+        'Isolated all SPI display pins (GPIO 21, 40, 41, 45, 47) and simplex I2S audio pins (GPIO 4–7, 15, 16) away from ESP32-S3-N16R8 dedicated Octal PSRAM pins (GPIO 33–37) to avoid memory panics.',
+        'Patched audio_codec.cc and NoAudioCodecSimplex to enable dual-slot I2S_STD_SLOT_BOTH output for MAX98357A amplifier compatibility and tuned audio volume.',
+        'Built the C++ RadioPlayer module (radio_player.cc/.h + minimp3.h) scoped to the Plus variant: 11 Indonesian radio streams plus direct MP3 URLs, 16.6 KB minimp3 scratch and stream buffers allocated in Octal PSRAM (MALLOC_CAP_SPIRAM), dynamic esp_ae_rate_cvt resampling to 24 kHz, mono downmixing, auto-pause during AI speech/listening, thread-safe LCD updates, 4 MCP voice tools (self.radio.play, stop, get_status, list_stations), and optional LampController on GPIO 18.',
+      ],
+    },
+    hardwareStack: [
+      'Mikrokontroler: ESP32-S3-N16R8 (Wi-Fi, 16 MB Flash, 8 MB Octal PSRAM)',
+      'Display: Modul LCD TFT SPI 2,4 inci ILI9341 (240x320 RGB565, PCB V1.3, bus SPI3 40 MHz, mode write-only tanpa touch/SD)',
+      'Input Audio: Mikrofon MEMS I2S INMP441 (simplex I2S 16 kHz pada GPIO 4, 5, 6)',
+      'Output Audio: Amplifier I2S MAX98357A + speaker (simplex I2S 24 kHz dual-slot pada GPIO 7, 15, 16)',
+      'Kontrol & Periferal: Tombol Boot (GPIO 0 untuk stop radio / toggle chat / konfigurasi Wi-Fi), LED status RGB (GPIO 48), dan pin kontrol lampu MCP (GPIO 18)',
+      'Firmware & Pustaka: ESP-IDF (C/C++), basis XiaoZhi v2.6.0, esp_lcd_ili9341, LVGL, minimp3, esp_ae_rate_cvt, dan MCP Tools',
+    ],
+    hardwareStackEn: [
+      'Microcontroller: ESP32-S3-N16R8 (Wi-Fi, 16 MB Flash, 8 MB Octal PSRAM)',
+      'Display: 2.4-inch ILI9341 SPI TFT LCD (240x320 RGB565, V1.3 PCB, SPI3 40 MHz write-only without touch/SD)',
+      'Audio Input: INMP441 I2S MEMS microphone (16 kHz simplex I2S on GPIO 4, 5, 6)',
+      'Audio Output: MAX98357A I2S amplifier + speaker (24 kHz dual-slot simplex I2S on GPIO 7, 15, 16)',
+      'Controls & Peripherals: Boot button (GPIO 0 for stopping radio / toggling chat / Wi-Fi config), built-in status LED (GPIO 48), and optional MCP lamp pin (GPIO 18)',
+      'Firmware & Libraries: ESP-IDF (C/C++), XiaoZhi v2.6.0 base, esp_lcd_ili9341, LVGL, minimp3, esp_ae_rate_cvt, and MCP Tools',
+    ],
+    challenges: [
+      'Layar putih permanen pada firmware bawaan: board bawaan bread-compact-wifi-lcd memanggil driver ST7789 dengan inversi warna aktif, padahal panel fisik memakai controller ILI9341. Diselesaikan dengan menulis target board ILI9341 terpisah memakai esp_lcd_ili9341 dan mematikan inversi warna untuk panel non-IPS.',
+      'Suara tidak keluar optimal di MAX98357A: konfigurasi slot I2S tunggal tidak selalu cocok dengan modul amplifier. Diselesaikan dengan mengaktifkan I2S_STD_SLOT_BOTH pada jalur speaker simplex.',
+      'Crash/reboot saat memutar stream MP3 radio: dekoder minimp3 memakai scratch buffer ~16,6 KB yang menguras stack task FreeRTOS dan update layar lintas thread memicu konflik LVGL. Diselesaikan dengan memindahkan seluruh buffer ke Octal PSRAM (MALLOC_CAP_SPIRAM), menaikkan stack task menjadi 16 KB, dan menjadwalkan pembaruan LCD lewat Application::GetInstance().Schedule().',
+    ],
+    challengesEn: [
+      'Blank white screen on stock firmware: the default bread-compact-wifi-lcd target hardcoded the ST7789 driver with color inversion enabled, whereas the physical 2.4-inch module uses an ILI9341 controller. Resolved by creating dedicated ILI9341 board targets using esp_lcd_ili9341.',
+      'Audio compatibility on MAX98357A: resolved by switching the simplex I2S speaker output to dual-slot I2S_STD_SLOT_BOTH.',
+      'Stack overflow reboots during live MP3 radio playback: minimp3 required a ~16.6 KB scratch buffer that overflowed task stack, while cross-thread display calls conflicted with LVGL. Resolved by allocating decoder and stream buffers in Octal PSRAM (MALLOC_CAP_SPIRAM), expanding task stack to 16 KB, and routing LCD updates through Application::GetInstance().Schedule().',
+    ],
+    implementationStatus: {
+      implemented: [
+        'Rangkaian hardware ESP32-S3-N16R8 + ILI9341 + INMP441 + MAX98357A, dua varian board firmware (Standard dan Plus dengan RadioPlayer MP3 + 4 tool MCP), serta konfigurasi Kconfig/CMakeLists ESP-IDF.',
+      ],
+      tested: [
+        'Build firmware ESP-IDF untuk kedua varian ILI9341 serta verifikasi fisik layar TFT, input suara mikrofon, keluaran speaker MAX98357A, dan stabilitas memori PSRAM saat streaming MP3.',
+      ],
+      inDevelopment: [
+        'Penyesuaian daftar stasiun radio aktif dan penyempurnaan respons interaksi di perangkat fisik.',
+      ],
+      notFullyTested: [
+        'Ketersediaan jangka panjang setiap URL stream radio pihak ketiga bergantung pada server stasiun masing-masing dan dapat berubah sewaktu-waktu.',
+      ],
+    },
+    implementationStatusEn: {
+      implemented: [
+        'Physical ESP32-S3-N16R8 + ILI9341 + INMP441 + MAX98357A assembly, both Standard and Plus (PSRAM MP3 RadioPlayer + 4 MCP tools) firmware board targets, and ESP-IDF Kconfig/CMake integration.',
+      ],
+      tested: [
+        'Compiled ESP-IDF builds for both ILI9341 variants and verified display initialization, microphone capture, MAX98357A speaker output, and PSRAM stability during MP3 playback on hardware.',
+      ],
+      inDevelopment: [
+        'Refining active Indonesian radio stream endpoints and on-device interaction behavior.',
+      ],
+      notFullyTested: [
+        'Long-term uptime of individual third-party radio stream URLs depends on external broadcasters.',
+      ],
+    },
     features: [],
     featuresEn: [],
-    scope: [],
-    scopeEn: [],
-    status: 'Perangkat Keras AI',
-    statusEn: 'AI Hardware',
-    tags: ['ESP32-S3', 'Xiaozhi', 'AI', 'Real Project'],
-    tagsEn: ['ESP32-S3', 'Xiaozhi', 'AI', 'Real Project'],
-    tech: 'ESP32-S3 · Xiaozhi',
-    techList: ['ESP32-S3', 'Xiaozhi'],
+    scope: [
+      'Perakitan & wiring hardware ESP32-S3-N16R8, LCD TFT ILI9341, INMP441, dan MAX98357A',
+      'Pengembangan dua board target kustom di atas basis XiaoZhi v2.6.0 (Standard & Plus)',
+      'Implementasi modul RadioPlayer MP3 berbasis minimp3, Octal PSRAM, dan MCP voice tools',
+    ],
+    scopeEn: [
+      'Hardware wiring for ESP32-S3-N16R8, ILI9341 TFT LCD, INMP441 mic, and MAX98357A amp',
+      'Custom Standard and Plus ESP-IDF board targets extending XiaoZhi v2.6.0',
+      'PSRAM-backed minimp3 RadioPlayer module integrated with MCP voice tools',
+    ],
+    status: 'Perangkat Keras AI · ESP32-S3',
+    statusEn: 'AI Hardware · ESP32-S3',
+    tags: ['ESP32-S3', 'ESP-IDF / C++', 'XiaoZhi (Custom)', 'ILI9341', 'I2S Audio'],
+    tagsEn: ['ESP32-S3', 'ESP-IDF / C++', 'XiaoZhi (Custom)', 'ILI9341', 'I2S Audio'],
+    tech: 'ESP32-S3-N16R8 · ESP-IDF (C++) · XiaoZhi v2.6.0 (Custom Board & RadioPlayer) · ILI9341 · INMP441 · MAX98357A',
+    techList: [
+      'ESP32-S3-N16R8 (16MB / 8MB PSRAM)',
+      'ESP-IDF (C/C++)',
+      'XiaoZhi v2.6.0 (Modified)',
+      'ILI9341 SPI TFT (esp_lcd)',
+      'I2S (INMP441 & MAX98357A)',
+      'minimp3 & MCP Tools',
+    ],
     link: null,
     hasExternalLink: false,
     image: '/images/projects/aleksa-robot-ai.webp',

@@ -6,6 +6,7 @@ import sharp from 'sharp'
 import { articlesData } from '../src/data/articlesData.js'
 import { certificatesData } from '../src/data/certificatesData.js'
 import { focusAreasData, projectsData } from '../src/data/portfolioData.js'
+import omnisphereConfig from '../src/config/omnisphereConfig.js'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -448,6 +449,26 @@ for (const c of certificatesData) {
   }
 }
 console.log(`✓ Verified exact pixel dimensions for ${projectsData.length} projects & ${certificatesData.length} certificates`)
+for (const shot of omnisphereConfig.screenshots) {
+  const full = path.join(rootDir, 'public', shot.src.replace(/^\//, ''))
+  if (!fs.existsSync(full)) {
+    console.error(`❌ Missing OmniSphere gallery photo: ${shot.src}`)
+    errorCount++
+  } else {
+    const meta = await sharp(full).metadata()
+    if (shot.width !== meta.width || shot.height !== meta.height) {
+      console.error(`❌ OmniSphere shot ${shot.id}: declared ${shot.width}x${shot.height} != actual ${meta.width}x${meta.height}`)
+      errorCount++
+    }
+  }
+}
+const videoFull = path.join(rootDir, 'public', omnisphereConfig.demoVideoUrl.replace(/^\//, ''))
+if (!fs.existsSync(videoFull) || fs.statSync(videoFull).size < 100_000) {
+  console.error(`❌ Missing or invalid OmniSphere demo video: ${omnisphereConfig.demoVideoUrl}`)
+  errorCount++
+} else {
+  console.log(`✓ Verified OmniSphere gallery (${omnisphereConfig.screenshots.length} photos) & demo video (${(fs.statSync(videoFull).size / (1024 * 1024)).toFixed(2)} MB)`)
+}
 
 // Check 10: Embedded HTTP server tests emulating vercel.json
 console.log('\n--- HTTP Server Validation (Vercel Emulation) ---')
