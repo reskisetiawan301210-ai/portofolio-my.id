@@ -95,7 +95,14 @@ function buildHtmlPage(template, pageMeta) {
 
   // 7. Inject Semantic Static Content into #root (Hydration compatible)
   if (contentHtml) {
-    html = html.replace('<div id="root"></div>', `<div id="root">${contentHtml}</div>`)
+    const isErrorPage = routePath === '/404'
+    const staticNavHtml = isErrorPage
+      ? ''
+      : `<header class="static-nav-shell"><nav aria-label="Navigasi Utama"><a href="/">Beranda</a> · <a href="/proyek">Karya</a> · <a href="/layanan">Layanan</a> · <a href="/sertifikat">Sertifikat</a> · <a href="/blog">Blog</a> · <a href="/profil">Profil</a> · <a href="/perjalanan">Perjalanan</a> · <a href="/pendidikan">Pendidikan</a> · <a href="/kontak">Kontak</a></nav></header>`
+    const staticFooterHtml = isErrorPage
+      ? ''
+      : `<footer class="static-footer-shell"><p>© ${new Date().getFullYear()} ${escapeHtml(siteConfig.name)} — ${escapeHtml(siteConfig.role)} (${escapeHtml(siteConfig.location)}).</p><nav aria-label="Navigasi Footer"><a href="/proyek">Karya</a> · <a href="/layanan">Layanan</a> · <a href="/sertifikat">Sertifikat</a> · <a href="/blog">Blog</a> · <a href="/profil">Profil</a> · <a href="/perjalanan">Perjalanan</a> · <a href="/pendidikan">Pendidikan</a> · <a href="/kontak">Kontak</a></nav></footer>`
+    html = html.replace('<div id="root"></div>', `<div id="root">${staticNavHtml}${contentHtml}${staticFooterHtml}</div>`)
   }
 
   return html
@@ -155,8 +162,23 @@ function generatePages() {
           </div>
         </section>
 
+        <section class="home-semantic-services" style="margin-bottom: 3.5rem;">
+          <h2><a href="/layanan">Layanan Pembuatan Website &amp; Rekayasa Web</a></h2>
+          <p>Solusi pengembangan antarmuka web modern, responsif, dan terstruktur semantik untuk bisnis lokal dan portofolio:</p>
+          <ul>
+            ${servicesData.map(s => `<li><a href="/layanan/${s.slug}">${escapeHtml(s.title)}</a> — ${escapeHtml(s.shortDesc)}</li>`).join('')}
+          </ul>
+        </section>
+
+        <section class="home-semantic-focus" style="margin-bottom: 3.5rem;">
+          <h2>Area Fokus Teknis &amp; Eksplorasi</h2>
+          <ul>
+            ${focusAreasData.map(f => `<li><a href="/area-fokus/${f.slug}">${escapeHtml(f.title)}</a> — ${escapeHtml(f.oneLiner)}</li>`).join('')}
+          </ul>
+        </section>
+
         <section class="home-semantic-certs" style="margin-bottom: 3.5rem;">
-          <h2>Sertifikasi &amp; Kredensial Resmi Terverifikasi</h2>
+          <h2><a href="/sertifikat">Sertifikasi &amp; Kredensial Resmi Terverifikasi</a></h2>
           <p>Kredensial dan sertifikat kompetensi resmi yang diraih oleh Reski Setiawan:</p>
           <div class="certs-list">
             ${certificatesData.map(c => `
@@ -255,17 +277,21 @@ function generatePages() {
 
             <section class="detail-card" style="margin-bottom: 2rem;">
               <h2>02. Aktivitas &amp; Proyek yang Sedang Saya Jalankan</h2>
-              <p>Saat ini waktu saya di luar jam sekolah dihabiskan untuk mengembangkan dan memelihara tiga inisiatif utama:</p>
+              <p>Saat ini waktu saya di luar jam sekolah dihabiskan untuk mengembangkan dan memelihara empat inisiatif utama:</p>
               <div style="margin-top: 1rem;">
-                <h3>1. <a href="/proyek/lifehub-ai">LifeHub AI Workspace ↗</a></h3>
+                <h3>1. <a href="/proyek/omnisphere">OmniSphere ↗</a></h3>
+                <p>Aplikasi pemutar musik Android berbasis Flutter dengan lirik sinkron, antarmuka Liquid Glass, dan studio poster musik.</p>
+              </div>
+              <div style="margin-top: 1rem;">
+                <h3>2. <a href="/proyek/lifehub-ai">LifeHub AI Workspace ↗</a></h3>
                 <p>Sebagai solo developer, saya merancang dan mengoperasikan platform personal workspace produktivitas yang menyatukan pencatatan tugas, catatan kilat, dan keuangan harian. Dilengkapi alur Supabase Cloud, Guest Mode tanpa login wajib, dan kapabilitas Progressive Web App (PWA).</p>
               </div>
               <div style="margin-top: 1rem;">
-                <h3>2. <a href="/proyek/iot-embedded-automation">Lab IoT &amp; Embedded Systems ↗</a></h3>
-                <p>Eksplorasi mikrokontroler berbasis Arduino dan modul ESP (Internet of Things) sejak awal kelas 9 SMP untuk otomasi fisik, sensor telemetri nirkabel, dan fondasi logika firmware C++.</p>
+                <h3>3. <a href="/proyek/aleksa-robot-ai">ALEKSA, Robot Asisten Suara AI ↗</a></h3>
+                <p>Robot asisten suara AI berbasis ESP32-S3 yang berjalan di platform Xiaozhi.</p>
               </div>
               <div style="margin-top: 1rem;">
-                <h3>3. <a href="/proyek/nexus-ai-office">NEXUS AI OFFICE (NEXUS Kantor AI) ↗</a></h3>
+                <h3>4. <a href="/proyek/nexus-ai-office">NEXUS AI OFFICE (NEXUS Kantor AI) ↗</a></h3>
                 <p>Sebuah proyek eksplorasi arsitektur konseptual yang meneliti bagaimana beberapa agen kecerdasan buatan dapat bekerja sama secara harmonis di dalam satu shared workspace virtual.</p>
               </div>
             </section>
@@ -498,16 +524,68 @@ function generatePages() {
 
   writeRoute('/perjalanan', {
     title: 'Perjalanan Rekayasa & Belajar Coding – Reski Setiawan',
-    description: 'Narasi jujur perjalanan belajar Reski Setiawan: langkah awal belajar coding sejak kelas 9 SMP melalui Arduino & ESP, menempuh studi di SMKN 1 Talaga PPLG, hingga membangun LifeHub AI.',
+    description: 'Narasi jujur perjalanan belajar Reski Setiawan: langkah awal belajar coding melalui Arduino & ESP, menempuh studi di SMKN 1 Talaga, hingga membangun LifeHub AI, OmniSphere, dan ALEKSA.',
     path: '/perjalanan',
     schema: journeySchema,
     contentHtml: `
       <main class="detail-page-wrap">
         <div class="container">
           <header class="detail-header-block">
-            <h1 class="detail-title">Perjalanan Belajar & Rekayasa Produk Digital</h1>
-            <p class="detail-lead">Catatan perjalanan saya dari baris kode pertama di mikrokontroler kelas 9 SMP, menempuh pendidikan vokasi di SMKN 1 Talaga, hingga membangun platform LifeHub AI dan riset kecerdasan buatan.</p>
+            <h1 class="detail-title">Perjalanan Saya Mempelajari Pemrograman &amp; Membangun Produk Digital</h1>
+            <p class="detail-lead">Sebuah catatan reflektif mengenai bagaimana saya memulai belajar coding dari nol, menempuh pendidikan di <strong>SMKN 1 Talaga</strong>, menghadapi tantangan teknis, dan secara konsisten membangun produk yang bermanfaat nyata.</p>
           </header>
+          <article class="detail-main-col">
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>01. Eksplorasi Awal: Mikrokontroler Arduino &amp; ESP</h2>
+              <p>Perjalanan saya bermula melalui eksplorasi perangkat keras dan mikrokontroler: Arduino Uno dan modul ESP (IoT). Dari melihat sebaris kode C++ mampu menggerakkan sensor fisik dan mengirim data nirkabel, rasa ingin tahu saya berkembang pesat ke ranah rekayasa perangkat lunak hingga merakit robot suara AI <a href="/proyek/aleksa-robot-ai">ALEKSA (ESP32-S3 &amp; Xiaozhi)</a>.</p>
+              <ul>
+                <li>Bereksperimen dengan modul ESP8266/ESP32 dan pemrograman firmware C++</li>
+                <li>Memahami alur data serial, logika percabangan, dan alokasi memori hardware</li>
+                <li>Menyelesaikan sertifikasi dasar dan fondasi algoritma pemrograman</li>
+              </ul>
+            </section>
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>02. Memperkuat Fondasi di SMKN 1 Talaga</h2>
+              <p>Untuk memperkuat fondasi teknis secara formal, saya menempuh pendidikan kejuruan di <strong>SMKN 1 Talaga</strong>. Pendidikan kejuruan memberi saya pemahaman terstruktur mengenai diagram alur (flowchart), algoritma, pemodelan data relasional, serta etika profesi pengembang perangkat lunak. Simak rinciannya di halaman <a href="/pendidikan">Pendidikan</a>.</p>
+              <ul>
+                <li>Memahami disiplin version control dengan Git dan repositori GitHub</li>
+                <li>Mempelajari dasar arsitektur backend menggunakan PHP dan konsep MVC</li>
+                <li>Menyeimbangkan tugas kurikulum sekolah dengan pengerjaan proyek mandiri</li>
+              </ul>
+            </section>
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>03. Merancang &amp; Merilis Produk Nyata: LifeHub AI, AURA GLOBAL &amp; OmniSphere</h2>
+              <p>Saya merasa tidak cukup hanya membuat latihan kode yang disimpan di komputer lokal. Dari ide kebutuhan ruang kerja pribadi yang ringkas, saya mengembangkan <a href="/proyek/lifehub-ai">LifeHub AI Workspace</a> menggunakan React, Tailwind CSS, Supabase, dan arsitektur PWA, membangun <a href="/proyek/aura-global">AURA GLOBAL Web Studio</a> untuk kebutuhan website bisnis, serta mengembangkan aplikasi pemutar musik Android <a href="/proyek/omnisphere">OmniSphere</a> berbasis Flutter.</p>
+              <ul>
+                <li>Menghadapi tantangan sinkronisasi state dan mode offline PWA pada LifeHub AI</li>
+                <li>Menerapkan mode tamu (guest mode) agar aplikasi bisa dicoba instan tanpa registrasi paksa</li>
+                <li>Merilis aplikasi web publik di <a href="https://lifehub-ai.my.id/">lifehub-ai.my.id</a> dan <a href="https://auraglobal.my.id/">auraglobal.my.id</a></li>
+              </ul>
+            </section>
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>04. Mendalami Keamanan Siber (Cybersecurity) &amp; Jaringan</h2>
+              <p>Menyadari pentingnya aspek pertahanan sistem saat perangkat terhubung ke internet, saya mendalami arsitektur cybersecurity melalui pelatihan internasional hingga meraih kredensial Fortinet NSE 3, FortiGate 7.6 Operator, dan Cisco Networking Academy Cybersecurity. Lihat seluruh arsipnya di <a href="/sertifikat">Sertifikat &amp; Kredensial</a>.</p>
+              <ul>
+                <li>Memahami arsitektur keamanan jaringan bertingkat dan mitigasi risiko</li>
+                <li>Sertifikasi Fortinet NSE 3 Certified in Cybersecurity &amp; FortiGate 7.6 Operator</li>
+                <li>Sertifikasi Cisco Networking Academy: Introduction to Cybersecurity</li>
+              </ul>
+            </section>
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>05. Eksplorasi Konsep Multi-Agent: NEXUS AI OFFICE</h2>
+              <p>Saya juga merancang konsep arsitektur ruang kerja kolaboratif multi-agent <a href="/proyek/nexus-ai-office">NEXUS AI OFFICE</a>, di mana beberapa agen cerdas bekerja sama dalam satu workspace bersama. Proyek ini merupakan eksplorasi konseptual dan prototipe visual yang terus saya pelajari seiring perkembangan teknologi AI.</p>
+              <ul>
+                <li>Merumuskan diagram alur kerja pembagian tugas antar-node cerdas</li>
+                <li>Mempelajari integrasi API model bahasa dan prompt engineering terstruktur</li>
+                <li>Menjaga kejujuran teknis dengan membedakan tahap konsep desain dari implementasi nyata</li>
+              </ul>
+            </section>
+            <section class="detail-card" style="margin-bottom: 2rem;">
+              <h2>Tantangan Nyata &amp; Nilai yang Saya Pegang</h2>
+              <p>Perjalanan belajar teknologi menuntut ketekunan dalam melacak error dan kedisiplinan membagi waktu. Tiga prinsip yang saya pegang adalah kejujuran teknis, ketekunan memecahkan masalah, dan orientasi pada nilai nyata bagi pengguna.</p>
+              <p>Jelajahi halaman terkait: <a href="/profil">Profil Lengkap</a> · <a href="/proyek">Katalog Karya</a> · <a href="/layanan">Layanan Web</a> · <a href="/blog">Artikel &amp; Studi Kasus</a> · <a href="/kontak">Kontak Resmi</a>.</p>
+            </section>
+          </article>
         </div>
       </main>
     `,
@@ -1227,10 +1305,24 @@ function generatePages() {
             <p class="detail-lead">Saya terbuka untuk diskusi proyek web, konsultasi pembuatan website, dan kolaborasi teknologi.</p>
           </header>
           <article class="detail-main-col">
-            <p><strong>Email Utama:</strong> <a href="mailto:${siteConfig.contacts.email}">${siteConfig.contacts.email}</a></p>
-            <p><strong>Instagram:</strong> <a href="${siteConfig.contacts.instagram.url}">${siteConfig.contacts.instagram.handle}</a></p>
-            <p><strong>TikTok (NEXUS Office & Tech):</strong> <a href="${siteConfig.contacts.tiktokOffice.url}">${siteConfig.contacts.tiktokOffice.handle}</a></p>
-            <p><strong>Lokasi:</strong> ${siteConfig.location}</p>
+            <section>
+              <h2>Kanal Komunikasi Terverifikasi</h2>
+              <ul>
+                <li><strong>Email Utama:</strong> <a href="mailto:${siteConfig.contacts.email}">${siteConfig.contacts.email}</a> — kanal utama untuk diskusi proyek, tawaran kolaborasi, atau pertanyaan teknis.</li>
+                ${siteConfig.contacts.linkedin ? `<li><strong>LinkedIn Profesional:</strong> <a href="${siteConfig.contacts.linkedin.url}">${escapeHtml(siteConfig.contacts.linkedin.handle)}</a> — profil profesional dan jaringan karir rekayasa perangkat lunak.</li>` : ''}
+                <li><strong>Instagram Personal:</strong> <a href="${siteConfig.contacts.instagram.url}">${escapeHtml(siteConfig.contacts.instagram.handle)}</a> — pembaruan dan komunikasi personal.</li>
+                <li><strong>TikTok Utama (NEXUS Office):</strong> <a href="${siteConfig.contacts.tiktokOffice.url}">${escapeHtml(siteConfig.contacts.tiktokOffice.handle)}</a> — eksplorasi teknologi AI, coding, dan keseharian pengembang mandiri.</li>
+              </ul>
+              <p><strong>Lokasi:</strong> ${escapeHtml(siteConfig.location)}</p>
+            </section>
+            <section>
+              <h2>Topik yang Dapat Didiskusikan</h2>
+              <ul>
+                <li>Pembuatan website bisnis, UMKM, dan portofolio (<a href="/layanan">lihat daftar layanan web</a>)</li>
+                <li>Diskusi teknis seputar proyek <a href="/proyek/omnisphere">OmniSphere</a>, <a href="/proyek/lifehub-ai">LifeHub AI</a>, <a href="/proyek/aura-global">AURA GLOBAL Web Studio</a>, dan <a href="/proyek/aleksa-robot-ai">ALEKSA</a></li>
+                <li>Kolaborasi pengembangan perangkat lunak dan pertukaran wawasan teknis (<a href="/profil">lihat profil lengkap</a>)</li>
+              </ul>
+            </section>
           </article>
         </div>
       </main>

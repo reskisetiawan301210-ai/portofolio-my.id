@@ -7,7 +7,7 @@
   <!-- 1. HALAMAN UTAMA -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -25,7 +25,7 @@
   <!-- 2. HALAMAN PROFIL ENTITAS RESKI SETIAWAN -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/profil</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -71,7 +71,7 @@
   <!-- 4. HALAMAN DIREKTORI LAYANAN WEB -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -145,7 +145,7 @@
   <!-- 7. HALAMAN KONTAK RESMI -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/kontak</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -161,7 +161,7 @@
   <!-- 9. HALAMAN PERJALANAN BELAJAR -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/perjalanan</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>

@@ -139,7 +139,7 @@ function AboutPage() {
                 </h2>
                 <div className="detail-prose">
                   <p>
-                    Saat ini waktu saya di luar jam sekolah dihabiskan untuk mengembangkan dan memelihara tiga inisiatif utama:
+                    Saat ini waktu saya di luar jam sekolah dihabiskan untuk mengembangkan dan memelihara empat inisiatif utama:
                   </p>
 
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', marginTop: '1rem' }}>

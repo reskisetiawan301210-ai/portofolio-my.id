@@ -296,6 +296,47 @@ if (!fs.existsSync(notFoundFile)) {
   console.log('✓ Checked dist/404.html static metadata')
 }
 
+// Check 10b-pre: Internal link graph check across all static HTML routes (no orphans, no links to redirected/broken URLs)
+console.log('\n--- Internal Link Graph Check (Static HTML) ---')
+const validRouteSet = new Set(expectedRoutes)
+const redirectSourceSet = new Set(expectedRedirects.map((r) => r.source))
+const inboundCounts = new Map(expectedRoutes.map((r) => [r, 0]))
+for (const route of expectedRoutes) {
+  const filePath = route === '/'
+    ? path.join(distDir, 'index.html')
+    : path.join(distDir, route.replace(/^\//, ''), 'index.html')
+  const html = fs.readFileSync(filePath, 'utf8')
+  const hrefs = [...html.matchAll(/<a\b[^>]*href=["'](.*?)["']/gi)].map((m) => m[1])
+  const uniqueTargets = new Set()
+  for (const h of hrefs) {
+    let clean = ''
+    if (h.startsWith('/') && !h.startsWith('//')) {
+      clean = h.split('#')[0].split('?')[0] || '/'
+    } else if (h.startsWith('https://reskisetiawan-dev.my.id')) {
+      clean = h.replace('https://reskisetiawan-dev.my.id', '').split('#')[0].split('?')[0] || '/'
+    }
+    if (clean) uniqueTargets.add(clean)
+  }
+  for (const target of uniqueTargets) {
+    if (redirectSourceSet.has(target)) {
+      console.error(`❌ Internal link points to redirected URL: ${route} -> ${target}`)
+      errorCount++
+    } else if (!validRouteSet.has(target)) {
+      console.error(`❌ Internal link points to unknown URL: ${route} -> ${target}`)
+      errorCount++
+    } else if (target !== route) {
+      inboundCounts.set(target, (inboundCounts.get(target) || 0) + 1)
+    }
+  }
+}
+for (const [r, cnt] of inboundCounts.entries()) {
+  if (cnt === 0) {
+    console.error(`❌ Orphan page detected (0 incoming internal links in static HTML): ${r}`)
+    errorCount++
+  }
+}
+console.log(`✓ Checked internal links across ${expectedRoutes.length} routes (orphan count: ${[...inboundCounts.values()].filter((v) => v === 0).length})`)
+
 // Check 10: Embedded HTTP server tests emulating vercel.json
 console.log('\n--- HTTP Server Validation (Vercel Emulation) ---')
 const server = createVercelEmulationServer()
