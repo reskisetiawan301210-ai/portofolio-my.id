@@ -86,10 +86,10 @@
   margin: 0;
 }
 
-/* 3 APK Cards Grid */
+/* APK Cards Grid (adapts cleanly for 1 to 3 active builds) */
 .omni-apk-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.15rem;
 }
 
