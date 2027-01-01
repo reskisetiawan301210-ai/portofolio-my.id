@@ -162,6 +162,88 @@ function FocusAreaDetailPage() {
                 </div>
               </Reveal>
             )}
+
+            {/* 4. Implementasi & Eksperimen Nyata */}
+            {area.practicalExamples && area.practicalExamples.length > 0 && (
+              <Reveal effect="fade-up" delay={360}>
+                <div className="detail-card">
+                  <h2 className="detail-card-title">
+                    <span>✦</span>
+                    <span>Implementasi &amp; Eksperimen Nyata</span>
+                  </h2>
+                  <ul className="detail-list">
+                    {area.practicalExamples.map((ex, idx) => (
+                      <li key={idx} className="detail-list-item">
+                        <span className="detail-list-bullet">▪</span>
+                        <span>{ex}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )}
+
+            {/* 5. Proyek, Sertifikasi & Artikel Terkait */}
+            {((area.relatedProjects && area.relatedProjects.length > 0) ||
+              (area.relatedCertifications && area.relatedCertifications.length > 0) ||
+              (area.relatedArticles && area.relatedArticles.length > 0)) && (
+              <Reveal effect="fade-up" delay={390}>
+                <div className="detail-card">
+                  <h2 className="detail-card-title">
+                    <span>✦</span>
+                    <span>Proyek, Sertifikasi &amp; Dokumentasi Terkait</span>
+                  </h2>
+                  {area.relatedProjects && area.relatedProjects.length > 0 && (
+                    <div style={{ marginBottom: '1rem' }}>
+                      <h3 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: '0.5rem' }}>Proyek Terkait</h3>
+                      <ul className="detail-list">
+                        {area.relatedProjects.map((p) => (
+                          <li key={p.to} className="detail-list-item">
+                            <span className="detail-list-bullet">→</span>
+                            <Link to={p.to} style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
+                              {p.title}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {area.relatedCertifications && area.relatedCertifications.length > 0 && (
+                    <div style={{ marginBottom: '1rem' }}>
+                      <h3 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: '0.5rem' }}>Sertifikasi Terverifikasi</h3>
+                      <ul className="detail-list">
+                        {area.relatedCertifications.map((c) => (
+                          <li key={c} className="detail-list-item">
+                            <span className="detail-list-bullet">✓</span>
+                            <span>{c}</span>
+                          </li>
+                        ))}
+                      </ul>
+                      <p style={{ marginTop: '0.5rem', fontSize: '0.875rem' }}>
+                        <Link to="/sertifikat" style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
+                          Lihat arsip lengkap 8 sertifikat terverifikasi ↗
+                        </Link>
+                      </p>
+                    </div>
+                  )}
+                  {area.relatedArticles && area.relatedArticles.length > 0 && (
+                    <div>
+                      <h3 style={{ fontSize: '0.95rem', fontWeight: 700, marginBottom: '0.5rem' }}>Artikel Teknis Terkait</h3>
+                      <ul className="detail-list">
+                        {area.relatedArticles.map((art) => (
+                          <li key={art.to} className="detail-list-item">
+                            <span className="detail-list-bullet">✦</span>
+                            <Link to={art.to} style={{ color: 'var(--color-primary, #10b981)', textDecoration: 'underline' }}>
+                              {art.title}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </div>
+              </Reveal>
+            )}
           </div>
 
           {/* Sidebar Column */}
@@ -207,7 +289,7 @@ function FocusAreaDetailPage() {
             <p className="detail-cta-desc">
               Mari diskusikan arsitektur sistem cerdas, pengembangan web, atau pertukaran sudut pandang teknis lainnya.
             </p>
-            <Link to="/#contact" className="external-live-btn" style={{ padding: '0.85rem 2.25rem' }}>
+            <Link to="/kontak" className="external-live-btn" style={{ padding: '0.85rem 2.25rem' }}>
               <span>Mari Bicara</span>
               <span>↗</span>
             </Link>

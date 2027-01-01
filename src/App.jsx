@@ -10,7 +10,6 @@ import HomePage from './pages/HomePage'
 // Code-splitting per rute via React.lazy untuk optimasi performa dan Core Web Vitals
 const ServiceDetailPage = React.lazy(() => import('./pages/ServiceDetailPage'))
 const ProjectDetailPage = React.lazy(() => import('./pages/ProjectDetailPage'))
-const ExperienceDetailPage = React.lazy(() => import('./pages/ExperienceDetailPage'))
 const EducationDetailPage = React.lazy(() => import('./pages/EducationDetailPage'))
 const FocusAreaDetailPage = React.lazy(() => import('./pages/FocusAreaDetailPage'))
 const CertificatesPage = React.lazy(() => import('./pages/CertificatesPage'))
@@ -74,8 +73,22 @@ function App() {
             {/* Detail Proyek */}
             <Route path="/proyek/:slug" element={<ProjectDetailPage />} />
 
-            {/* Detail Pengalaman / Inisiatif */}
-            <Route path="/pengalaman/:slug" element={<ExperienceDetailPage />} />
+            {/* Konsolidasi rute pengalaman proyek lama ke halaman proyek kanonis */}
+            <Route
+              path="/pengalaman/aura-global"
+              element={<Navigate to="/proyek/aura-global" replace />}
+            />
+            <Route
+              path="/pengalaman/lifehub-ai"
+              element={<Navigate to="/proyek/lifehub-ai" replace />}
+            />
+            <Route
+              path="/pengalaman/nexus-ai-office"
+              element={<Navigate to="/proyek/nexus-ai-office" replace />}
+            />
+
+            {/* Detail Pengalaman / Inisiatif (fallback 404 untuk slug tak dikenal) */}
+            <Route path="/pengalaman/:slug" element={<NotFoundPage />} />
 
             {/* Detail Pendidikan & Kurikulum */}
             <Route path="/pendidikan" element={<EducationDetailPage />} />

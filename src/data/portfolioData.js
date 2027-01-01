@@ -55,16 +55,37 @@ export const servicesData = [
     clientBenefit:
       'Bisnis atau profil Anda memiliki kehadiran online profesional yang teratur dan memudahkan calon klien menemukan informasi resmi.',
     summary:
-      'Layanan rekayasa website yang saya hadirkan untuk membantu bisnis, organisasi, dan portofolio membangun kehadiran digital kredibel dengan struktur semantik bersih.',
+      'Layanan rekayasa website yang saya hadirkan melalui portofolio ini dan inisiatif AURA GLOBAL Web Studio untuk membantu UMKM, usaha lokal, organisasi, dan profesional membangun kehadiran digital kredibel dengan kode bersih serta performa ringan.',
     provenRole:
-      'Saya merancang tata letak antarmuka, menulis kode semantik HTML/CSS/JS, dan mengoptimalkan performa muat halaman di berbagai perangkat.',
+      'Saya merancang tata letak antarmuka, menulis kode semantik HTML/CSS/JS dan React/Vite, serta mengoptimalkan performa muat halaman di berbagai perangkat.',
+    suitableFor: [
+      'Pelaku UMKM dan bisnis lokal yang membutuhkan profil usaha resmi di Google',
+      'Profesional, kreator, atau freelancer yang memerlukan portofolio terstruktur',
+      'Lembaga, komunitas, atau penyedia jasa yang ingin mempermudah kontak calon klien via WhatsApp atau email',
+    ],
+    workflow: [
+      'Diskusi tujuan website, profil usaha, daftar layanan, dan bahan konten (teks & foto)',
+      'Penyusunan struktur halaman (wireframe) serta desain antarmuka responsif mobile-first',
+      'Implementasi kode bersih (HTML5/React, Tailwind CSS), optimasi gambar WebP, dan metadata SEO dasar',
+      'Pengujian tampilan di ponsel dan desktop, publikasi domain/hosting, serta serah terima akses',
+    ],
+    deliverables: [
+      'Website profil bisnis atau landing page responsif (mobile, tablet, desktop)',
+      'Tombol aksi kontak langsung (WhatsApp / email) dan tautan profil resmi usaha',
+      'Konfigurasi meta title, meta description, Open Graph, sitemap.xml, dan robots.txt dasar',
+      'Kode sumber rapi dan panduan singkat pembaruan konten',
+    ],
+    relatedLinks: [
+      { label: 'Contoh Implementasi: AURA GLOBAL Web Studio', to: '/proyek/aura-global' },
+      { label: 'Lihat Semua Layanan Web', to: '/layanan' },
+    ],
     scope: [
       'Pembuatan landing page profil bisnis atau portfolio representatif',
       'Desain responsif yang optimal diakses dari ponsel maupun desktop',
       'Penyusunan struktur semantik standar W3C yang siap dibaca mesin pencari',
       'Aset visual ringan demi kecepatan akses di jaringan seluler',
     ],
-    tech: ['HTML5', 'Tailwind CSS', 'JavaScript', 'Semantic SEO'],
+    tech: ['React', 'Vite', 'HTML5', 'Tailwind CSS', 'JavaScript', 'Semantic SEO'],
     status: 'Layanan Rekayasa Web',
   },
   {
@@ -77,16 +98,37 @@ export const servicesData = [
     clientBenefit:
       'Tampilan website menjadi lebih segar dan terstruktur, mengurangi kesan usang dan mempermudah pengunjung membaca informasi.',
     summary:
-      'Penyempurnaan tampilan antarmuka visual website yang saya kerjakan agar hierarki informasi lebih teratur dan nyaman digunakan pengunjung.',
+      'Penyempurnaan tampilan antarmuka visual website yang saya kerjakan agar hierarki informasi lebih teratur, kontras terbaca jelas, dan responsif di layar ponsel tanpa mengorbankan isi maupun struktur URL penting yang sudah ada.',
     provenRole:
-      'Saya menyesuaikan tipografi, memperbaiki tata letak kartu, menata palet warna kontras, serta membersihkan elemen visual yang membingungkan.',
+      'Saya menyesuaikan tipografi, memperbaiki tata letak grid dan kartu, menata palet warna kontras, serta membersihkan elemen visual yang membingungkan.',
+    suitableFor: [
+      'Pemilik website usaha lama yang tampilannya kurang rapi di layar ponsel',
+      'Website bisnis yang teks dan tombol aksinya sulit dibaca atau berantakan',
+      'Pengembang atau pemilik situs yang ingin mempercepat pemuatan halaman dengan aset gambar ringan',
+    ],
+    workflow: [
+      'Audit tampilan website saat ini pada layar mobile dan desktop untuk mencatat masalah keterbacaan',
+      'Penataan ulang hierarki tipografi, spasi, kontras warna, dan struktur navigasi',
+      'Implementasi CSS modern/Tailwind CSS, optimasi gambar WebP, serta perapian komponen berulang',
+      'Uji ulang lintas viewport (mobile, tablet, desktop) untuk memastikan tidak ada elemen terpotong atau overflow',
+    ],
+    deliverables: [
+      'Antarmuka halaman yang lebih bersih, modern, dan konsisten di seluruh ukuran layar',
+      'Perbaikan navigasi dan posisi tombol ajakan aksi (CTA) agar lebih mudah ditemukan',
+      'Optimasi ukuran gambar dan perapian CSS/HTML tanpa merusak tautan yang sudah terindeks',
+      'Catatan ringkas bagian yang diperbarui',
+    ],
+    relatedLinks: [
+      { label: 'Studi Visual: AURA GLOBAL Web Studio', to: '/proyek/aura-global' },
+      { label: 'Katalog Karya & Antarmuka', to: '/proyek' },
+    ],
     scope: [
       'Perbaikan hierarki tipografi dan keterbacaan teks',
       'Penyesuaian tata letak grid dan kontainer komponen',
       'Penyelarasan palet warna sesuai identitas brand',
       'Pengujian kenyamanan tampilan di berbagai resolusi layar',
     ],
-    tech: ['CSS3', 'Tailwind CSS', 'Responsive Layout'],
+    tech: ['CSS3', 'Tailwind CSS', 'React', 'Responsive Layout'],
     status: 'Layanan Frontend & UI',
   },
   {
@@ -99,16 +141,37 @@ export const servicesData = [
     clientBenefit:
       'Membantu mesin pencari mengidentifikasi struktur informasi halaman bisnis Anda dengan lebih akurat.',
     summary:
-      'Penerapan fondasi struktur web semantik standar W3C yang saya susun untuk memastikan mesin pencari dapat membaca dan mengindeks profil bisnis dengan baik.',
+      'Penerapan fondasi struktur web semantik dan SEO teknis dasar untuk memastikan mesin pencari dapat merayapi halaman secara bersih, memahami identitas bisnis, serta menghindari kesalahan umum seperti canonical ganda, Soft-404, atau gambar tanpa atribut deskriptif.',
     provenRole:
-      'Saya mengonfigurasi metadata Open Graph, tag meta robots, sitemap XML, dan elemen semantik HTML5 pada kode website.',
+      'Saya mengonfigurasi metadata judul dan deskripsi unik, Open Graph, canonical URL, Schema.org JSON-LD, sitemap XML, dan static prerendering pada proyek web modern.',
+    suitableFor: [
+      'Website bisnis atau portofolio berbasis React/Vite/HTML yang sulit terbaca atau belum terindeks rapi di Google',
+      'Pemilik situs yang ingin merapikan struktur heading, canonical, sitemap.xml, dan robots.txt',
+      'Usaha lokal yang ingin menampilkan informasi profil usaha secara konsisten di hasil pencarian',
+    ],
+    workflow: [
+      'Pemeriksaan kondisi awal: status HTTP, canonical, meta robots, heading (H1–H3), sitemap, dan JSON-LD',
+      'Perbaikan metadata unik per halaman, struktur HTML semantik, dan penyesuaian alt text gambar',
+      'Pemasangan Schema.org JSON-LD yang faktual sesuai isi halaman serta pembaruan sitemap.xml dan robots.txt',
+      'Verifikasi hasil build serta panduan pengecekan ulang di Google Search Console dan Rich Results Test',
+    ],
+    deliverables: [
+      'Konfigurasi title, meta description, canonical, dan Open Graph konsisten di tiap halaman',
+      'Structured data Schema.org JSON-LD tervalidasi tanpa duplikasi',
+      'Berkas sitemap.xml dan robots.txt bersih sesuai rute publik aktif',
+      'Daftar langkah verifikasi manual pada Google Search Console',
+    ],
+    relatedLinks: [
+      { label: 'Artikel Teknis: SEO Teknis & Knowledge Graph', to: '/blog/optimasi-seo-teknis-google-ai-overviews' },
+      { label: 'Contoh Implementasi: AURA GLOBAL Web Studio', to: '/proyek/aura-global' },
+    ],
     scope: [
       'Penyusunan metadata judul, deskripsi, dan Open Graph per halaman',
       'Penerapan hierarki heading semantik (H1, H2, H3) yang tepat',
       'Pembuatan struktur sitemap.xml dan robots.txt',
       'Pemeriksaan standar performa muat halaman dasar',
     ],
-    tech: ['Technical SEO', 'HTML5 Semantik', 'Core Web Vitals'],
+    tech: ['Technical SEO', 'Schema.org JSON-LD', 'HTML5 Semantik', 'Core Web Vitals'],
     status: 'Layanan Optimasi SEO',
   },
   {
@@ -121,15 +184,36 @@ export const servicesData = [
     clientBenefit:
       'Memudahkan pengunjung melihat rincian produk atau layanan yang ditawarkan secara langsung tanpa alur yang rumit.',
     summary:
-      'Pembuatan komponen tampilan etalase produk digital yang saya rancang secara bersih dan cepat diakses untuk menyajikan daftar produk usaha lokal.',
+      'Pembuatan tampilan etalase produk atau menu digital ringan berbasis web agar pelanggan dapat melihat foto, kategori, deskripsi, serta menghubungi pemilik usaha langsung dari ponsel tanpa harus mengunduh aplikasi tambahan.',
     provenRole:
-      'Saya membangun kartu etalase produk, penataan kategori barang, dan tampilan daftar layanan yang ringan di ponsel.',
+      'Saya membangun kartu etalase produk, filter kategori barang/menu, kompresi gambar WebP, dan tombol pemesanan langsung menuju WhatsApp usaha.',
+    suitableFor: [
+      'Usaha kuliner, kafe, atau katering yang membutuhkan menu digital cepat dibuka lewat QR code atau tautan bio',
+      'Toko lokal dan UMKM yang ingin memajang katalog barang/paket layanan secara rapi',
+      'Penjual yang menerima pesanan langsung lewat WhatsApp tanpa perlu sistem checkout rumit',
+    ],
+    workflow: [
+      'Pengumpulan daftar produk/menu, kategori, harga (jika ditampilkan), dan foto asli produk',
+      'Penyusunan tata letak kartu katalog dan filter kategori yang nyaman digulir di layar ponsel',
+      'Optimasi foto produk ke format WebP agar hemat kuota dan cepat terbuka',
+      'Integrasi tombol tanya/pesan langsung ke WhatsApp serta pengujian di perangkat mobile',
+    ],
+    deliverables: [
+      'Halaman katalog produk atau menu digital responsif dengan navigasi kategori',
+      'Kartu produk rapi memuat foto teroptimasi, nama item, deskripsi singkat, dan detail paket/harga',
+      'Tautan langsung ke WhatsApp usaha untuk mempercepat komunikasi calon pembeli',
+      'Struktur data katalog yang mudah ditambah atau diperbarui saat daftar produk berubah',
+    ],
+    relatedLinks: [
+      { label: 'Inisiatif Web Studio: AURA GLOBAL Web Studio', to: '/proyek/aura-global' },
+      { label: 'Lihat Layanan Website Profil Bisnis', to: '/layanan/website-bisnis-umkm' },
+    ],
     scope: [
       'Etalase produk atau paket layanan dengan rincian foto dan deskripsi',
       'Navigasi kategori yang ringkas dan mudah dipahami',
       'Struktur tata letak ringan tanpa dependensi yang memperlambat akses',
     ],
-    tech: ['JavaScript', 'HTML5', 'Tailwind CSS'],
+    tech: ['React', 'JavaScript', 'HTML5', 'Tailwind CSS'],
     status: 'Layanan Pengembangan Aplikasi',
   },
 ]
@@ -536,24 +620,42 @@ export const focusAreasData = [
     id: 1,
     slug: 'kecerdasan-buatan-agent',
     tag: 'FOKUS 01',
-    status: 'Area Belajar',
+    status: 'Area Belajar & Riset',
     title: 'Kecerdasan Buatan & Alur Kerja Agent',
     image: '/images/focus/ai-workflows.webp',
     imageAlt: 'Visualisasi riset kecerdasan buatan, machine learning, dan arsitektur alur kerja agent otonom',
     oneLiner:
-      'Mempelajari dasar orkestrasi alur kerja multi-agent dan integrasi antarmuka model bahasa ke dalam aplikasi web.',
+      'Mempelajari dasar orkestrasi alur kerja multi-agent, ruang kerja kolaboratif AI, dan integrasi asisten cerdas pada aplikasi web serta perangkat keras.',
     shortDesc:
       'Mempelajari dasar orkestrasi alur kerja multi-agent dan integrasi antarmuka model bahasa ke dalam aplikasi web.',
     summary:
-      'Eksplorasi yang saya jalankan untuk mempelajari bagaimana model bahasa dan konsep arsitektur agent otonom dapat diterapkan pada aplikasi web praktis.',
+      'Eksplorasi teknis yang saya jalankan untuk memahami cara kerja model bahasa, arsitektur multi-agent berbasis shared workspace, serta penerapan fitur asisten AI pada antarmuka web dan perangkat suara.',
     provenRole:
-      'Saya mempelajari dan mendokumentasikan prinsip kolaborasi multi-agent, perancangan prompt terstruktur, dan penanganan konteks.',
-    scope: [
-      'Studi kerangka kerja multi-agent (shared workspace, pembagian peran)',
-      'Eksplorasi prompt engineering terstruktur untuk instruksi sistem',
-      'Pemahaman integrasi API kecerdasan buatan pada aplikasi frontend',
+      'Saya mempelajari dan mendokumentasikan prinsip kolaborasi multi-agent, merancang prototipe antarmuka monitoring di NEXUS AI OFFICE, serta menyelesaikan pelatihan dasar AI dan Python.',
+    practicalExamples: [
+      'Merancang konsep Shared Workspace Context pada NEXUS AI OFFICE untuk memisahkan peran planner, worker, dan auditor dalam satu papan konteks bersama',
+      'Membangun antarmuka dashboard produktivitas LifeHub AI yang ringan dan responsif untuk mendukung alur kerja harian',
+      'Menguji interaksi suara berbasis AI pada perangkat keras ALEKSA (ESP32-S3 pada platform Xiaozhi)',
     ],
-    tech: ['Konsep Multi-Agent', 'Prompt Engineering', 'API Integration'],
+    scope: [
+      'Studi kerangka kerja multi-agent (shared workspace, pembagian peran, dan kontrol manusia/human-in-the-loop)',
+      'Eksplorasi prompt engineering terstruktur untuk instruksi sistem yang konsisten',
+      'Pemahaman integrasi API kecerdasan buatan pada aplikasi web dan skrip Python',
+    ],
+    relatedProjects: [
+      { title: 'NEXUS AI OFFICE (Konsep & Prototipe Multi-Agent)', to: '/proyek/nexus-ai-office' },
+      { title: 'LifeHub AI Workspace (Platform Live PWA)', to: '/proyek/lifehub-ai' },
+      { title: 'ALEKSA, Robot Asisten Suara AI (ESP32-S3)', to: '/proyek/aleksa-robot-ai' },
+    ],
+    relatedCertifications: [
+      'Belajar Dasar AI — Dicoding Indonesia',
+      'IBM Python for Data Science, AI & Development — IBM SkillsBuild / Coursera',
+    ],
+    relatedArticles: [
+      { title: 'NEXUS AI OFFICE: Eksplorasi Konsep Kantor Berbasis AI Agent', to: '/blog/arsitektur-nexus-ai-office-kantor-ai-multi-agent' },
+      { title: 'Studi Kasus Teknis LifeHub AI: PWA, Mode Tamu & Supabase', to: '/blog/membangun-lifehub-ai-personal-workspace-pwa' },
+    ],
+    tech: ['Konsep Multi-Agent', 'Prompt Engineering', 'Python', 'API Integration'],
     topics: [
       'Kerangka kerja kolaborasi multi-agent (shared workspace)',
       'Penyusunan instruksi terstruktur untuk model bahasa',
@@ -564,24 +666,42 @@ export const focusAreasData = [
     id: 2,
     slug: 'keamanan-siber-web',
     tag: 'FOKUS 02',
-    status: 'Fondasi Teknis',
+    status: 'Fondasi Teknis & Sertifikasi',
     title: 'Fondasi Keamanan Siber & Aplikasi Web',
     image: '/images/focus/cybersecurity.webp',
     imageAlt: 'Visualisasi keamanan siber, pertahanan jaringan digital, dan perlindungan aplikasi web',
     oneLiner:
-      'Mempelajari prinsip keamanan web dasar, mitigasi kerentanan umum, dan praktik autentikasi aman.',
+      'Mempelajari prinsip keamanan jaringan, pertahanan firewall, mitigasi kerentanan web dasar, dan praktik autentikasi aman.',
     shortDesc:
       'Mempelajari prinsip keamanan web dasar, mitigasi kerentanan umum, dan praktik autentikasi aman.',
     summary:
-      'Pembelajaran disiplin keamanan web yang saya dalami untuk memastikan aplikasi yang saya bangun memiliki fondasi aman dari kerentanan umum.',
+      'Pembelajaran disiplin keamanan siber dan keamanan aplikasi web yang saya dalami secara terstruktur melalui pelatihan Cisco dan Fortinet untuk memastikan sistem web dan jaringan yang dibangun memiliki fondasi proteksi yang benar.',
     provenRole:
-      'Saya mempelajari cara kerja protokol web aman, pencegahan serangan umum pada formulir dan sesi, serta manajemen autentikasi.',
-    scope: [
-      'Pemahaman risiko kerentanan web umum (OWASP dasar: XSS, CSRF)',
-      'Praktik autentikasi aman dan proteksi rute aplikasi',
-      'Fondasi konfigurasi header keamanan HTTP dasar',
+      'Saya menyelesaikan tiga sertifikasi dasar keamanan jaringan dan siber (Fortinet NSE 3, FortiGate 7.6 Operator, dan Cisco Introduction to Cybersecurity) serta menerapkan autentikasi terkelola pada aplikasi web.',
+    practicalExamples: [
+      'Mempelajari konfigurasi firewall Next-Generation Firewall (NGFW) dan prinsip segmentasi lalu lintas jaringan pada kurikulum FortiGate 7.6',
+      'Menerapkan autentikasi terkelola dan pemisahan data per pengguna (Supabase Auth & Row Level Security) pada LifeHub AI',
+      'Menjaga kebersihan kode frontend, sanitasi HTML pada static page generator, serta menghindari kebocoran kredensial di repositori publik',
     ],
-    tech: ['Keamanan Web Dasar', 'Autentikasi', 'OWASP Concepts'],
+    scope: [
+      'Pemahaman lanskap ancaman siber, pertahanan jaringan, dan dasar operasional firewall FortiGate',
+      'Pemahaman risiko kerentanan aplikasi web umum (OWASP dasar seperti XSS dan sanitasi input)',
+      'Praktik autentikasi aman, manajemen sesi pengguna, dan konfigurasi header keamanan HTTP dasar',
+    ],
+    relatedProjects: [
+      { title: 'LifeHub AI Workspace (Supabase Auth & Mode Tamu)', to: '/proyek/lifehub-ai' },
+      { title: 'AURA GLOBAL Web Studio', to: '/proyek/aura-global' },
+    ],
+    relatedCertifications: [
+      'NSE 3 Certified in Cybersecurity — Fortinet Training Institute',
+      'FortiGate 7.6 Operator Self-Paced — Fortinet Training Institute',
+      'Introduction to Cybersecurity — Cisco Networking Academy',
+    ],
+    relatedArticles: [
+      { title: 'Dari Arduino & ESP ke Software Engineering & Keamanan Siber', to: '/blog/dari-arduino-ke-software-engineering-iot-cybersecurity' },
+      { title: 'SEO Teknis dan Knowledge Graph untuk Web Modern', to: '/blog/optimasi-seo-teknis-google-ai-overviews' },
+    ],
+    tech: ['FortiGate 7.6', 'Network Security', 'Supabase Auth', 'OWASP Concepts'],
     topics: [
       'Pemahaman kerentanan web dasar (OWASP Top 10 dasar)',
       'Praktik autentikasi aman dan proteksi rute',
@@ -592,28 +712,44 @@ export const focusAreasData = [
     id: 3,
     slug: 'robotika-sistem-tertanam',
     tag: 'FOKUS 03',
-    status: 'Eksplorasi Minat',
+    status: 'Eksperimen Perangkat Keras',
     title: 'Robotika & Antarmuka Perangkat Keras',
     image: '/images/focus/robotics-hardware.webp',
     imageAlt: 'Visualisasi perangkat keras mikrokontroler Arduino, sensor elektronik, dan sistem tertanam',
     oneLiner:
-      'Mempelajari dasar logika mikrokontroler, pembacaan sensor, dan visualisasi data ke antarmuka web.',
+      'Mengeksplorasi mikrokontroler Arduino dan ESP32-S3, rangkaian sensor elektronik, serta eksperimen robot asisten suara AI.',
     shortDesc:
       'Mempelajari dasar logika mikrokontroler, pembacaan sensor, dan visualisasi data ke antarmuka web.',
     summary:
-      'Bidang minat yang saya eksplorasi untuk menghubungkan komputasi perangkat lunak dengan respons fisik perangkat keras mikrokontroler.',
+      'Bidang eksplorasi perangkat keras yang menjadi titik awal ketertarikan saya pada dunia pemrograman: menghubungkan kode C++ dan komunikasi jaringan dengan modul mikrokontroler fisik, layar TFT, serta asisten suara berbasis ESP32-S3.',
     provenRole:
-      'Saya mengeksplorasi pembacaan data sensor lingkungan dan pengiriman data ke antarmuka web lokal.',
-    scope: [
-      'Dasar pemrograman logika mikrokontroler',
-      'Pembacaan sensor telemetri lingkungan sederhana',
-      'Eksplorasi tampilan visualisasi data sensor pada antarmuka web',
+      'Saya bereksperimen dengan papan Arduino Uno, modul Wi-Fi ESP8266/ESP32, serta merakit dan menjalankan robot asisten suara AI ALEKSA berbasis ESP32-S3 pada platform Xiaozhi.',
+    practicalExamples: [
+      'Merakit dan mengoperasikan ALEKSA, robot asisten suara AI berbasis mikrokontroler ESP32-S3 dengan layar TFT yang berjalan di platform Xiaozhi',
+      'Memprogram logika input-output digital dan analog dasar menggunakan C++ pada papan mikrokontroler Arduino',
+      'Menghubungkan modul ESP ke jaringan Wi-Fi lokal untuk memahami keterkaitan antara perangkat keras tertanam dan keamanan jaringan',
     ],
-    tech: ['Mikrokontroler Dasar', 'Sensor Telemetri', 'Komunikasi Serial'],
+    scope: [
+      'Pemrograman dasar mikrokontroler Arduino dan modul ESP (ESP8266 / ESP32 / ESP32-S3)',
+      'Pengkabelan rangkaian breadboard, layar display, mikrofon/audio, dan sensor elektronik sederhana',
+      'Pemahaman efisiensi memori terbatas serta integrasi perangkat keras dengan layanan AI berbasis suara',
+    ],
+    relatedProjects: [
+      { title: 'ALEKSA, Robot Asisten Suara AI (ESP32-S3 & Xiaozhi)', to: '/proyek/aleksa-robot-ai' },
+      { title: 'Katalog Karya & Proyek Digital', to: '/proyek' },
+    ],
+    relatedCertifications: [
+      'Python 3 Tutorial Course — SoloLearn',
+      'Introduction to Cybersecurity — Cisco Networking Academy',
+    ],
+    relatedArticles: [
+      { title: 'Dari Arduino & ESP ke Software Engineering & Keamanan Siber', to: '/blog/dari-arduino-ke-software-engineering-iot-cybersecurity' },
+    ],
+    tech: ['ESP32-S3', 'Xiaozhi', 'Arduino', 'C++', 'Elektronika Dasar'],
     topics: [
       'Logika pemrosesan dasar pada mikrokontroler',
       'Pembacaan sensor dan komunikasi data serial',
-      'Visualisasi data lingkungan pada antarmuka web',
+      'Integrasi perangkat keras ESP32-S3 dengan asisten suara AI',
     ],
   },
 ]

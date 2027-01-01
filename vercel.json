@@ -13,6 +13,21 @@
       "statusCode": 301
     },
     {
+      "source": "/pengalaman/aura-global",
+      "destination": "/proyek/aura-global",
+      "statusCode": 301
+    },
+    {
+      "source": "/pengalaman/lifehub-ai",
+      "destination": "/proyek/lifehub-ai",
+      "statusCode": 301
+    },
+    {
+      "source": "/pengalaman/nexus-ai-office",
+      "destination": "/proyek/nexus-ai-office",
+      "statusCode": 301
+    },
+    {
       "source": "/proyek/iot-embedded-automation",
       "destination": "/proyek/aleksa-robot-ai",
       "statusCode": 301

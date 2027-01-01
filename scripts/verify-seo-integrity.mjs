@@ -36,9 +36,6 @@ const expectedRoutes = [
   '/blog/siapa-reski-setiawan-profil-software-engineer-web-developer',
   '/blog/faq-reski-setiawan-pendidikan-proyek-keahlian',
   '/blog/cara-reski-setiawan-merancang-lifehub-ai-solo-developer',
-  '/pengalaman/aura-global',
-  '/pengalaman/lifehub-ai',
-  '/pengalaman/nexus-ai-office',
   '/area-fokus/kecerdasan-buatan-agent',
   '/area-fokus/keamanan-siber-web',
   '/area-fokus/robotika-sistem-tertanam',
@@ -48,6 +45,9 @@ const expectedRoutes = [
 const expectedRedirects = [
   { source: '/tentang', status: 301, destination: '/profil' },
   { source: '/pengalaman', status: 301, destination: '/perjalanan' },
+  { source: '/pengalaman/aura-global', status: 301, destination: '/proyek/aura-global' },
+  { source: '/pengalaman/lifehub-ai', status: 301, destination: '/proyek/lifehub-ai' },
+  { source: '/pengalaman/nexus-ai-office', status: 301, destination: '/proyek/nexus-ai-office' },
   { source: '/proyek/iot-embedded-automation', status: 301, destination: '/proyek/aleksa-robot-ai' },
 ]
 
@@ -257,7 +257,13 @@ for (const route of expectedRoutes) {
 }
 
 // Check 8: Redirect alias routes must NOT exist as static HTML files in dist/
-for (const forbidden of ['tentang/index.html', 'pengalaman/index.html']) {
+for (const forbidden of [
+  'tentang/index.html',
+  'pengalaman/index.html',
+  'pengalaman/aura-global/index.html',
+  'pengalaman/lifehub-ai/index.html',
+  'pengalaman/nexus-ai-office/index.html',
+]) {
   const fp = path.join(distDir, forbidden)
   if (fs.existsSync(fp)) {
     console.error(`❌ Redirect route should not exist as static file: dist/${forbidden}`)
@@ -382,7 +388,7 @@ console.table(report.map(r => ({
 })))
 
 if (errorCount === 0) {
-  console.log(`\n🎉 ALL CHECKS PASSED! (${expectedRoutes.length} valid routes, 3 redirects, trailing slash, 5 404 tests — 0 errors)\n`)
+  console.log(`\n🎉 ALL CHECKS PASSED! (${expectedRoutes.length} valid routes, ${expectedRedirects.length} redirects, trailing slash, ${nonexistentPaths.length} 404 tests — 0 errors)\n`)
 } else {
   console.error(`\n❌ Validation finished with ${errorCount} errors.\n`)
   process.exit(1)

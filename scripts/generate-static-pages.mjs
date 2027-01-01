@@ -16,13 +16,10 @@ import siteConfig, { SITE_URL } from '../src/config/site.js'
 import {
   projectsData,
   servicesData,
-  experienceData,
   focusAreasData,
-  aboutData,
-  educationData,
   techStackData,
 } from '../src/data/portfolioData.js'
-import { articlesData, ARTICLE_CATEGORIES } from '../src/data/articlesData.js'
+import { articlesData } from '../src/data/articlesData.js'
 import { certificatesData } from '../src/data/certificatesData.js'
 
 const __filename = fileURLToPath(import.meta.url)
@@ -786,12 +783,54 @@ function generatePages() {
               <p class="detail-lead">${escapeHtml(s.shortDesc)}</p>
             </header>
             <article class="detail-main-col">
-              <p>${escapeHtml(s.summary)}</p>
-              <p><strong>Manfaat:</strong> ${escapeHtml(s.clientBenefit)}</p>
-              <h3>Ruang Lingkup &amp; Cakupan Layanan:</h3>
-              <ul>
-                ${(s.scope || []).map((d) => `<li>${escapeHtml(d)}</li>`).join('')}
-              </ul>
+              <section>
+                <h2>Ringkasan Layanan</h2>
+                <p>${escapeHtml(s.summary)}</p>
+                <p><strong>Manfaat:</strong> ${escapeHtml(s.clientBenefit)}</p>
+              </section>
+              <section>
+                <h2>Peran &amp; Implementasi</h2>
+                <p>${escapeHtml(s.provenRole)}</p>
+              </section>
+              <section>
+                <h2>Ruang Lingkup &amp; Cakupan Layanan</h2>
+                <ul>
+                  ${(s.scope || []).map((d) => `<li>${escapeHtml(d)}</li>`).join('')}
+                </ul>
+              </section>
+              ${s.suitableFor && s.suitableFor.length > 0 ? `
+              <section>
+                <h2>Cocok untuk Siapa?</h2>
+                <ul>
+                  ${s.suitableFor.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              ${s.workflow && s.workflow.length > 0 ? `
+              <section>
+                <h2>Alur Pengerjaan</h2>
+                <ol>
+                  ${s.workflow.map((step) => `<li>${escapeHtml(step)}</li>`).join('')}
+                </ol>
+              </section>
+              ` : ''}
+              ${s.deliverables && s.deliverables.length > 0 ? `
+              <section>
+                <h2>Hasil yang Diterima (Deliverables)</h2>
+                <ul>
+                  ${s.deliverables.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              <section>
+                <h2>Teknologi &amp; Referensi Terkait</h2>
+                <p>Teknologi: ${escapeHtml((s.tech || []).join(', '))}</p>
+                <ul>
+                  ${(s.relatedLinks || []).map((lnk) => `<li><a href="${lnk.to}">${escapeHtml(lnk.label)}</a></li>`).join('')}
+                  <li><a href="/layanan">Kembali ke Katalog Layanan</a></li>
+                  <li><a href="/kontak">Diskusikan Kebutuhan Website (Kontak Resmi)</a></li>
+                </ul>
+              </section>
             </article>
           </div>
         </main>
@@ -1056,51 +1095,8 @@ function generatePages() {
     })
   }
 
-  // 11. DETAIL PENGALAMAN (/pengalaman/:slug)
-  for (const exp of experienceData) {
-    const expSchema = {
-      '@context': 'https://schema.org',
-      '@type': 'Article',
-      headline: `${exp.institution} – ${exp.role}`,
-      description: exp.oneLiner,
-      url: `${SITE_URL}/pengalaman/${exp.slug}`,
-      author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
-      breadcrumb: {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Beranda', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'Pengalaman & Inisiatif', item: `${SITE_URL}/perjalanan` },
-          { '@type': 'ListItem', position: 3, name: exp.institution, item: `${SITE_URL}/pengalaman/${exp.slug}` },
-        ],
-      },
-    }
-
-    writeRoute(`/pengalaman/${exp.slug}`, {
-      title: `${exp.institution} – Pengalaman & Inisiatif | Reski Setiawan`,
-      description: exp.oneLiner,
-      path: `/pengalaman/${exp.slug}`,
-      schema: expSchema,
-      contentHtml: `
-        <main class="detail-page-wrap">
-          <div class="container">
-            <header class="detail-header-block">
-              <h1 class="detail-title">${escapeHtml(exp.institution)}</h1>
-              <p class="detail-lead">${escapeHtml(exp.role)} · ${escapeHtml(exp.status)}</p>
-            </header>
-            <article class="detail-main-col">
-              <p>${escapeHtml(exp.summary)}</p>
-              <p>${escapeHtml(exp.provenRole)}</p>
-              <ul>
-                ${exp.scope.map((s) => `<li>${escapeHtml(s)}</li>`).join('')}
-              </ul>
-            </article>
-          </div>
-        </main>
-      `,
-    })
-  }
-
-  // 12. DETAIL AREA FOKUS (/area-fokus/:slug)
+  // 11. DETAIL AREA FOKUS (/area-fokus/:slug)
+  // Catatan: Rute /pengalaman/:slug telah dikonsolidasikan via 301 redirect ke /proyek/:slug
   for (const area of focusAreasData) {
     const aSchema = {
       '@context': 'https://schema.org',
@@ -1108,7 +1104,9 @@ function generatePages() {
       headline: area.title,
       description: area.oneLiner,
       url: `${SITE_URL}/area-fokus/${area.slug}`,
-      author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name },
+      image: area.image ? `${SITE_URL}${area.image}` : `${SITE_URL}/images/og-image.png`,
+      author: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name, url: `${SITE_URL}/profil` },
+      publisher: { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: siteConfig.name, url: `${SITE_URL}/profil` },
       breadcrumb: {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -1123,6 +1121,7 @@ function generatePages() {
       title: `${area.title} – Jalur Belajar Reski Setiawan`,
       description: area.oneLiner,
       path: `/area-fokus/${area.slug}`,
+      image: area.image,
       schema: aSchema,
       contentHtml: `
         <main class="detail-page-wrap">
@@ -1134,11 +1133,53 @@ function generatePages() {
             <article class="detail-main-col">
               ${area.image ? `
               <figure class="detail-hero-figure" style="margin: 0 0 2rem 0;">
-                <img src="${SITE_URL}${area.image}" alt="${escapeHtml(area.imageAlt || `${area.title} - Reski Setiawan`)}" title="${escapeHtml(area.title)} - Reski Setiawan" width="1200" height="700" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
+                <img src="${SITE_URL}${area.image}" alt="${escapeHtml(area.imageAlt || `${area.title} - Reski Setiawan`)}" title="${escapeHtml(area.title)} - Reski Setiawan" width="800" height="600" loading="eager" style="width: 100%; height: auto; border-radius: 12px; display: block;" />
                 <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Eksplorasi ${escapeHtml(area.title)} oleh Reski Setiawan</figcaption>
               </figure>
               ` : ''}
-              <p>${escapeHtml(area.summary)}</p>
+              <section>
+                <h2>Ringkasan Area Fokus</h2>
+                <p>${escapeHtml(area.summary)}</p>
+                <p>${escapeHtml(area.provenRole)}</p>
+              </section>
+              ${area.practicalExamples && area.practicalExamples.length > 0 ? `
+              <section>
+                <h2>Implementasi &amp; Eksperimen Nyata</h2>
+                <ul>
+                  ${area.practicalExamples.map((ex) => `<li>${escapeHtml(ex)}</li>`).join('')}
+                </ul>
+              </section>
+              ` : ''}
+              <section>
+                <h2>Cakupan &amp; Topik Teknis</h2>
+                <ul>
+                  ${(area.scope || []).map((t) => `<li>${escapeHtml(t)}</li>`).join('')}
+                </ul>
+                <p>Teknologi &amp; Konsep: ${escapeHtml((area.tech || []).join(', '))}</p>
+              </section>
+              <section>
+                <h2>Proyek, Sertifikasi &amp; Dokumentasi Terkait</h2>
+                ${area.relatedProjects && area.relatedProjects.length > 0 ? `
+                <h3>Proyek Terkait</h3>
+                <ul>
+                  ${area.relatedProjects.map((p) => `<li><a href="${p.to}">${escapeHtml(p.title)}</a></li>`).join('')}
+                </ul>
+                ` : ''}
+                ${area.relatedCertifications && area.relatedCertifications.length > 0 ? `
+                <h3>Sertifikasi Terverifikasi</h3>
+                <ul>
+                  ${area.relatedCertifications.map((c) => `<li>${escapeHtml(c)}</li>`).join('')}
+                </ul>
+                <p><a href="/sertifikat">Lihat arsip lengkap 8 sertifikat terverifikasi ↗</a></p>
+                ` : ''}
+                ${area.relatedArticles && area.relatedArticles.length > 0 ? `
+                <h3>Artikel Teknis Terkait</h3>
+                <ul>
+                  ${area.relatedArticles.map((art) => `<li><a href="${art.to}">${escapeHtml(art.title)}</a></li>`).join('')}
+                </ul>
+                ` : ''}
+                <p><a href="/kontak">Diskusikan topik ini bersama Reski Setiawan ↗</a></p>
+              </section>
             </article>
           </div>
         </main>

@@ -156,6 +156,86 @@ function ServiceDetailPage() {
                 </div>
               </Reveal>
             )}
+
+            {/* 4. Cocok Untuk */}
+            {service.suitableFor && service.suitableFor.length > 0 && (
+              <Reveal effect="fade-up" delay={360}>
+                <div className="detail-card">
+                  <h2 className="detail-card-title">
+                    <span>✦</span>
+                    <span>Cocok untuk Siapa?</span>
+                  </h2>
+                  <ul className="detail-list">
+                    {service.suitableFor.map((item, idx) => (
+                      <li key={idx} className="detail-list-item">
+                        <span className="detail-list-bullet">▪</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )}
+
+            {/* 5. Alur Pengerjaan */}
+            {service.workflow && service.workflow.length > 0 && (
+              <Reveal effect="fade-up" delay={380}>
+                <div className="detail-card">
+                  <h2 className="detail-card-title">
+                    <span>✦</span>
+                    <span>Alur Pengerjaan</span>
+                  </h2>
+                  <ol className="detail-list" style={{ listStyle: 'none', padding: 0 }}>
+                    {service.workflow.map((step, idx) => (
+                      <li key={idx} className="detail-list-item">
+                        <span className="detail-list-bullet">{idx + 1}.</span>
+                        <span>{step}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </Reveal>
+            )}
+
+            {/* 6. Hasil yang Diterima (Deliverables) */}
+            {service.deliverables && service.deliverables.length > 0 && (
+              <Reveal effect="fade-up" delay={400}>
+                <div className="detail-card">
+                  <h2 className="detail-card-title">
+                    <span>✦</span>
+                    <span>Hasil yang Diterima (Deliverables)</span>
+                  </h2>
+                  <ul className="detail-list">
+                    {service.deliverables.map((item, idx) => (
+                      <li key={idx} className="detail-list-item">
+                        <span className="detail-list-bullet">✓</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )}
+
+            {/* 7. Referensi & Implementasi Terkait */}
+            {service.relatedLinks && service.relatedLinks.length > 0 && (
+              <Reveal effect="fade-up" delay={410}>
+                <div className="detail-card">
+                  <h2 className="detail-card-title">
+                    <span>✦</span>
+                    <span>Contoh Implementasi &amp; Referensi</span>
+                  </h2>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '0.5rem' }}>
+                    {service.relatedLinks.map((lnk) => (
+                      <Link key={lnk.to} to={lnk.to} className="secondary-cta-btn">
+                        <span>{lnk.label}</span>
+                        <span aria-hidden="true">↗</span>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </Reveal>
+            )}
           </div>
 
           {/* Sidebar Column */}

@@ -351,49 +351,27 @@
        ======================================================== -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/website-bisnis-umkm</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/redesain-kustomisasi-web</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/seo-teknis-metadata-lokal</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/layanan/katalog-produk-menu-digital</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-  </url>
-
-  <!-- ========================================================
-       DETAIL RUTE PENGALAMAN & INISIATIF
-       ======================================================== -->
-  <url>
-    <loc>https://reskisetiawan-dev.my.id/pengalaman/aura-global</loc>
-    <lastmod>2026-10-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://reskisetiawan-dev.my.id/pengalaman/lifehub-ai</loc>
-    <lastmod>2026-10-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://reskisetiawan-dev.my.id/pengalaman/nexus-ai-office</loc>
-    <lastmod>2026-10-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
   </url>
 
   <!-- ========================================================
@@ -401,19 +379,19 @@
        ======================================================== -->
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/kecerdasan-buatan-agent</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/keamanan-siber-web</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
     <loc>https://reskisetiawan-dev.my.id/area-fokus/robotika-sistem-tertanam</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>

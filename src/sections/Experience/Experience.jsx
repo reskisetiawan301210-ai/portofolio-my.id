@@ -63,11 +63,11 @@ function Experience() {
             {(experienceData || []).map((item, index) => (
               <Reveal key={item.id} effect="fade-up" delay={120 + index * 90}>
                 <Link
-                  to={`/pengalaman/${item.slug}`}
+                  to={`/proyek/${item.slug}`}
                   className="experience-table-row"
                   onMouseEnter={() => setHoveredExp(item.slug)}
                   onMouseLeave={() => setHoveredExp(null)}
-                  aria-label={`Lihat detail pengalaman ${item.institution} - ${item.role}`}
+                  aria-label={`Lihat detail proyek ${item.institution} - ${item.role}`}
                 >
                   <div className="exp-info-left">
                     <span className="exp-number">0{index + 1}</span>
