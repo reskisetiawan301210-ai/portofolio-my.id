@@ -9,6 +9,8 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 Allow: /images/
+Allow: /images/sertifikat/
+Allow: /images/projects/
 
 User-agent: Google-Extended
 Allow: /

@@ -188,7 +188,7 @@ function generatePages() {
                 <figure class="cert-card-media" style="margin: 0 0 1rem 0;">
                   <picture>
                     <source srcset="${SITE_URL}${c.image}" type="image/webp">
-                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt)}" title="${escapeHtml(c.title)} – ${escapeHtml(c.issuer)} – Reski Setiawan" width="${c.width}" height="${c.height}" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt)}" title="${escapeHtml(c.title)} – ${escapeHtml(c.issuer)} – Reski Setiawan" width="${c.width}" height="${c.height}" loading="eager" decoding="async" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
                   </picture>
                   <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem;">Sertifikat ${escapeHtml(c.title)} diterbitkan oleh ${escapeHtml(c.issuer)} untuk Reski Setiawan</figcaption>
                 </figure>
@@ -1036,7 +1036,7 @@ function generatePages() {
     title: 'Sertifikat & Kredensial Terverifikasi – Reski Setiawan',
     description: 'Daftar 8 sertifikasi terverifikasi Reski Setiawan dari Dicoding, Fortinet, Google, Cisco, SoloLearn, freeCodeCamp, dan IBM di bidang AI, Cyber, & Web.',
     path: '/sertifikat',
-    image: '/images/certificates/dicoding-dasar-ai.webp',
+    image: '/images/sertifikat/sertifikat-dicoding-belajar-dasar-ai-reski-setiawan.webp',
     schema: certsSchema,
     contentHtml: `
       <main class="certificates-page-wrap">
@@ -1053,7 +1053,7 @@ function generatePages() {
                 <figure class="cert-card-media" style="margin: 0 0 1.25rem 0;">
                   <picture>
                     <source srcset="${SITE_URL}${c.image}" type="image/webp" />
-                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt || `Sertifikat ${c.title} - ${c.issuer} - Reski Setiawan`)}" title="${escapeHtml(c.title)} - Reski Setiawan" width="${c.width}" height="${c.height}" loading="eager" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
+                    <img src="${SITE_URL}${c.imageJpg || c.image}" alt="${escapeHtml(c.alt || `Sertifikat ${c.title} - ${c.issuer} - Reski Setiawan`)}" title="${escapeHtml(c.title)} - Reski Setiawan" width="${c.width}" height="${c.height}" loading="eager" decoding="async" style="width: 100%; height: auto; border-radius: 8px; display: block;" />
                   </picture>
                   <figcaption style="font-size: 0.85rem; color: #64748b; margin-top: 0.5rem; text-align: left;">Sertifikat Resmi ${escapeHtml(c.title)} (${escapeHtml(c.issuer)}) milik Reski Setiawan</figcaption>
                 </figure>

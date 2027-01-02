@@ -392,7 +392,7 @@ function ProjectDetailPage() {
                                     alt={isEn ? shot.altEn : shot.altId}
                                     width={shot.width}
                                     height={shot.height}
-                                    loading="lazy"
+                                    loading="eager"
                                     decoding="async"
                                     className="omni-gallery-img"
                                   />

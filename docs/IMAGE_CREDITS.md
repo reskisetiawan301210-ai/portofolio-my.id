@@ -2,7 +2,7 @@
 
 Dokumen ini mencatat sumber asli, fotografer, lisensi, dan dimensi seluruh aset fotografi eksternal yang digunakan pada bagian **Focus Areas** dan **Blog** portofolio `https://reskisetiawan-dev.my.id/`.
 
-Seluruh aset proyek asli (`public/images/projects/*`) dan seluruh 8 sertifikat asli (`public/images/certificates/*`) adalah dokumen/karya original milik **Reski Setiawan** dan tidak diganti dengan foto stok.
+Seluruh aset proyek asli (`public/images/projects/*`) dan seluruh 8 sertifikat asli (`public/images/sertifikat/*`) adalah dokumen/karya original milik **Reski Setiawan** dan tidak diganti dengan foto stok.
 
 ## Replacement Photography Registry (Phase 6)
 

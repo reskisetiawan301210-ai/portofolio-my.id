@@ -157,7 +157,7 @@ function SEO({
           name: 'Belajar Dasar AI',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/dicoding-dasar-ai.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-dicoding-belajar-dasar-ai-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Dicoding Indonesia' },
         },
         {
@@ -165,7 +165,7 @@ function SEO({
           name: 'NSE 3 Certified in Cybersecurity',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/fortinet-nse3-cybersecurity.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-fortinet-nse-3-cybersecurity-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Fortinet Training Institute' },
         },
         {
@@ -173,7 +173,7 @@ function SEO({
           name: 'FortiGate 7.6 Operator Self-Paced',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/fortinet-fortigate-operator.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-fortinet-fortigate-7-6-operator-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Fortinet Training Institute' },
         },
         {
@@ -181,7 +181,7 @@ function SEO({
           name: 'The Fundamentals of Digital Marketing',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/google-digital-marketing.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-google-coursera-digital-marketing-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Google & Coursera' },
         },
         {
@@ -189,7 +189,7 @@ function SEO({
           name: 'Introduction to Cybersecurity',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/cisco-intro-cybersecurity.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-cisco-introduction-to-cybersecurity-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'Cisco Networking Academy' },
         },
         {
@@ -197,7 +197,7 @@ function SEO({
           name: 'Python 3 Tutorial Course',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/sololearn-python-3.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-sololearn-python-3-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'SoloLearn' },
         },
         {
@@ -205,7 +205,7 @@ function SEO({
           name: 'Responsive Web Design Certification',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/freecodecamp-responsive-web-design.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-freecodecamp-responsive-web-design-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'freeCodeCamp' },
         },
         {
@@ -213,7 +213,7 @@ function SEO({
           name: 'IBM Python for Data Science, AI & Development',
           credentialCategory: 'certificate',
           url: `${siteConfig.siteUrl}/sertifikat`,
-          image: `${siteConfig.siteUrl}/images/certificates/ibm-python-data-science-ai.webp`,
+          image: `${siteConfig.siteUrl}/images/sertifikat/sertifikat-ibm-skillsbuild-python-for-data-science-ai-reski-setiawan.webp`,
           recognizedBy: { '@type': 'Organization', name: 'IBM SkillsBuild / Coursera' },
         },
       ],

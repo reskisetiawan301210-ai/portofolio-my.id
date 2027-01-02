@@ -135,7 +135,7 @@ function CertificatesPage() {
         title="Sertifikat & Kredensial Terverifikasi – Reski Setiawan"
         description="Daftar 8 sertifikasi terverifikasi Reski Setiawan dari Dicoding, Fortinet, Google, Cisco, SoloLearn, freeCodeCamp, dan IBM di bidang AI, Cyber, & Web."
         path="/sertifikat"
-        image="/images/certificates/dicoding-dasar-ai.webp"
+        image="/images/sertifikat/sertifikat-dicoding-belajar-dasar-ai-reski-setiawan.webp"
       />
 
       <div className="certificates-page-container">
@@ -215,7 +215,8 @@ function CertificatesPage() {
                       src={cert.imageJpg}
                       alt={cert.alt}
                       className="cert-card-img"
-                      loading="lazy"
+                      loading="eager"
+                      decoding="async"
                       width={cert.width}
                       height={cert.height}
                     />

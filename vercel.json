@@ -55,6 +55,46 @@
       "source": "/proyek/iot-embedded-automation",
       "destination": "/proyek/aleksa-robot-ai",
       "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/dicoding-dasar-ai.:ext",
+      "destination": "/images/sertifikat/sertifikat-dicoding-belajar-dasar-ai-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/fortinet-nse3-cybersecurity.:ext",
+      "destination": "/images/sertifikat/sertifikat-fortinet-nse-3-cybersecurity-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/fortinet-fortigate-operator.:ext",
+      "destination": "/images/sertifikat/sertifikat-fortinet-fortigate-7-6-operator-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/google-digital-marketing.:ext",
+      "destination": "/images/sertifikat/sertifikat-google-coursera-digital-marketing-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/cisco-intro-cybersecurity.:ext",
+      "destination": "/images/sertifikat/sertifikat-cisco-introduction-to-cybersecurity-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/sololearn-python-3.:ext",
+      "destination": "/images/sertifikat/sertifikat-sololearn-python-3-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/freecodecamp-responsive-web-design.:ext",
+      "destination": "/images/sertifikat/sertifikat-freecodecamp-responsive-web-design-reski-setiawan.:ext",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/certificates/ibm-python-data-science-ai.:ext",
+      "destination": "/images/sertifikat/sertifikat-ibm-skillsbuild-python-for-data-science-ai-reski-setiawan.:ext",
+      "statusCode": 301
     }
   ]
 }
